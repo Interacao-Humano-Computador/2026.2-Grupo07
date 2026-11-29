@@ -346,7 +346,7 @@ A Tabela 10 apresenta a aplicação da lista:
 | :---: | :--- | :---: | :--- |
 | **RL-01** | Objetivos e escopo no relato | **Sim** | Seção 2, itens 1 e 4: objetivos alinhados às metas de usabilidade e descrição do cenário e dos "4 frames e 3 overlays" avaliados. |
 | **RL-02** | Método e participantes no relato | **Incompleto** | Seção 2, itens 2 e 3, preveem método (OBS Studio, think-aloud) e perfil, e a Tabela 2 mostra um participante (P1). O relato não prevê informar quem conduziu as sessões. Severidade: **Baixa**. |
-| **RL-03** | Resumo dos dados coletados | **Sim** | Tabela 2: tempo total, tempo no modal de IA, taxa de conclusão, uso do botão `</> Bash` e escore SUS por participante. |
+| **RL-03** | Resumo dos dados coletados | **Sim** | Tabela 2: tempo total, tempo no modal de IA, taxa de conclusão, uso do botão `&lt;/&gt; Bash` e escore SUS por participante. |
 | **RL-04** | Lista de problemas e reprojeto | **Sim** | Tabela 3 registra cada problema com "Diretriz Específica de Reprojeto no Figma", e a Seção 2, item 8, prevê as diretrizes de reprojeto. |
 | **RL-05** | Consolidação e recorrências | **Não se aplica** | A Tarefa 1 tem um único participante (P1, Tabela 2), sem outros para buscar problemas repetidos. |
 | **RL-06** | Dados por participante | **Sim** | A Tabela 2 tem uma linha por participante (P1) com suas métricas e seu escore SUS. |
@@ -461,11 +461,11 @@ A Tabela 13 apresenta a aplicação da lista:
 | **TP-07** | Duração real vs. prevista | **Incompleto** | O artefato registra a duração do vídeo (3 min 12 s) e compara só o TCLE com a meta (48 s, para "≤ 60 segundos"). Não compara a tarefa nem a sessão com o tempo previsto. Severidade: **Média**. |
 | **TP-08** | Ambiente e equipamentos | **Sim** | Tabelas 2 e 4: OBS Studio em "1920×1080 a 60 fps", "Áudio claro e estéreo" e protótipo no Claude Design, tudo "Aprovado". |
 | **TP-09** | Funcionamento da gravação | **Sim** | Tabela 4: resolução, taxa de quadros e áudio aprovados. O vídeo do piloto está publicado (https://youtu.be/r7vN1XWerE4). |
-| **TP-10** | Clareza das tarefas | **Incompleto** | O item 6 da Tabela 5 diz que o cenário "induz diretamente o uso do botão `</> Bash`". O artefato não registra se o voluntário entendeu a tarefa sem pedir esclarecimentos. Severidade: **Média**. |
+| **TP-10** | Clareza das tarefas | **Incompleto** | O item 6 da Tabela 5 diz que o cenário "induz diretamente o uso do botão `&lt;/&gt; Bash`". O artefato não registra se o voluntário entendeu a tarefa sem pedir esclarecimentos. Severidade: **Média**. |
 | **TP-11** | Análise rápida dos dados do piloto | **Não** | O artefato não registra nenhuma análise dos dados do piloto em relação às perguntas da avaliação. A análise é só técnica (Tabela 4). Severidade: **Média**. |
 | **TP-12** | Somente os dados necessários | **Não** | O artefato não registra se o piloto foi usado para conferir quais dados coletar. Severidade: **Baixa**. |
 | **TP-13** | Novo piloto após mudanças | **Não se aplica** | Nenhuma mudança no planejamento foi feita depois do piloto: todos os parâmetros foram aprovados (Tabela 4). |
-| **TP-14** | Funcionamento do protótipo no piloto | **Sim** | Tabela 4: tempo de resposta de "1,8 segundo", botão `</> Bash`, overlay da IA e tags em lote, todos "Aprovado". O item 5 da Tabela 5 cita os 3 modais percorridos. |
+| **TP-14** | Funcionamento do protótipo no piloto | **Sim** | Tabela 4: tempo de resposta de "1,8 segundo", botão `&lt;/&gt; Bash`, overlay da IA e tags em lote, todos "Aprovado". O item 5 da Tabela 5 cita os 3 modais percorridos. |
 | **TP-15** | Perfil do participante do piloto | **Não** | O artefato não descreve o perfil do "Voluntário Piloto" nem o compara ao dos participantes reais. Severidade: **Média**. |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
@@ -490,7 +490,7 @@ A Tabela 14 apresenta a aplicação da lista:
 | :---: | :--- | :---: | :--- |
 | **TU-01** | Mesmo material para todos | **Incompleto** | O TCLE oral tem um script único para P1, P2 e P3, e "todos os participantes foram submetidos exatamente ao mesmo cenário" (Seções 2.1 e 4). O relato não registra questionário inicial. Severidade: **Baixa**. |
 | **TU-02** | Duração das tarefas e da sessão | **Sim** | Tarefa de 73 s a 103 s (Tabela 3). As sessões duram de 7 min 28 s a 10 min 11 s (Tabela 8). |
-| **TU-03** | Não interferir durante as tarefas | **Incompleto** | O avaliador atuou "exclusivamente como Facilitador" (Seção 2). Mas P1 "precisou de orientação do facilitador" no botão `</> Bash`, e P3 "necessitou de breve orientação inicial" (Tabela 5). Severidade: **Média**. |
+| **TU-03** | Não interferir durante as tarefas | **Incompleto** | O avaliador atuou "exclusivamente como Facilitador" (Seção 2). Mas P1 "precisou de orientação do facilitador" no botão `&lt;/&gt; Bash`, e P3 "necessitou de breve orientação inicial" (Tabela 5). Severidade: **Média**. |
 | **TU-04** | Registro do acompanhamento das sessões | **Sim** | Conclusão de 100% por participante (Tabela 3), ajuda registrada ("mediação pontual exigida em P1 ... e P3", Seção 5) e comentários durante a tarefa (Tabela 5). |
 | **TU-05** | Entrevista pós-teste | **Sim** | "Aplicação imediata de 6 perguntas investigativas abertas após o término da tarefa" (Seção 2). Respostas P01 a P06 na Tabela 5. |
 | **TU-06** | Pensar em voz alta | **Sim** | "Os participantes foram orientados a verbalizar continuamente em voz alta seus pensamentos" (Seção 2). |
@@ -501,7 +501,7 @@ A Tabela 14 apresenta a aplicação da lista:
 | **TU-11** | Conversa inicial | **Não** | O relato não registra conversa inicial para deixar os participantes à vontade. Severidade: **Baixa**. |
 | **TU-12** | Questionário pré-teste | **Incompleto** | A Tabela 2 traz idade, perfil e "familiaridade com Linux e fóruns", mas não diz que esses dados vieram de um questionário pré-teste. Severidade: **Baixa**. |
 | **TU-13** | Exploração livre | **Não** | O relato não registra exploração livre antes da tarefa. Severidade: **Baixa**. |
-| **TU-14** | Intervenção quando o participante trava | **Não** | Quando P1 travou no botão `</> Bash`, o facilitador ensinou o caminho ("precisou de auxílio verbal do facilitador para identificar o botão", PROB-AF-03), em vez de sugerir seguir adiante. Severidade: **Média**. |
+| **TU-14** | Intervenção quando o participante trava | **Não** | Quando P1 travou no botão `&lt;/&gt; Bash`, o facilitador ensinou o caminho ("precisou de auxílio verbal do facilitador para identificar o botão", PROB-AF-03), em vez de sugerir seguir adiante. Severidade: **Média**. |
 | **TU-15** | Dois avaliadores na sessão | **Não** | Só Vinicius Silva Araruna aparece na condução e na gravação (Tabela 1). Os outros membros só revisaram o relato depois. Severidade: **Média**. |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>

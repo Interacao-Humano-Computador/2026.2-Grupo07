@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Leonardo da Silva Lopes Júnior | [Criação e estruturação inicial do Cronograma Planejado da Etapa 1](#11-cronograma-planejado) |
+| Leonardo da Silva Lopes Júnior | [Criação e estruturação inicial do Cronograma Planejado da Etapa 1](#11-cronograma-planejado) e inclusão da inspeção de Fagan no Cronograma Executado da Etapa 8 ([Tabela 16](#82-cronograma-executado)). |
 | Daniel da Silva Batista | [Inclusão do Cronograma Executado e expansão das Etapas 2 a 8](#12-cronograma-executado) |
 | Arthur Sismene Carvalho | [Revisão técnica do cronograma planejado e executado da Etapa 1](#1-etapa-1-planejamento-do-projeto) |
 | Pedro Rocha Ferreira Lima | [Revisão e detalhamento das atividades das Etapas 2 a 8](#2-etapa-2-perfil-do-usuario-e-analise-de-tarefas) |
@@ -395,9 +395,10 @@ Na Tabela 16, tem-se o registro real de execução das atividades da oitava entr
 | Preenchimento das verificações da Etapa 4 (Grupo 07 e Grupo 06) | Início: 18/11<br>Fim: 19/11 | Daniel da Silva Batista | Início: 19/11<br>Fim: 19/11 | Pedro Rocha Ferreira Lima |
 | Planejamento da Inspeção de Fagan e elaboração das 12 Listas de Verificação | Início: 19/11<br>Fim: 22/11 | Arthur Sismene, Daniel Batista, Pedro Lima | Início: 22/11<br>Fim: 23/11 | Daniel da Silva Batista, Pedro Rocha Ferreira Lima |
 | Inspeção individual dos artefatos do grupo, gravação dos vídeos e revisão do protótipo de papel | Início: 22/11<br>Fim: 23/11 | Daniel da Silva Batista, Pedro Rocha Ferreira Lima | Início: 23/11<br>Fim: 23/11 | Daniel da Silva Batista, Pedro Rocha Ferreira Lima |
+| Condução da inspeção de Fagan dos 12 artefatos de autoria de Daniel da Silva Batista | Início: 23/11<br>Fim: 24/11 | Leonardo da Silva Lopes Júnior | Início: 24/11<br>Fim: 24/11 | Daniel da Silva Batista |
 | Inspeção cruzada dos Grupos 06 e 08, gravação dos vídeos e deploy no GitHub Pages | Início: 23/11<br>Fim: 24/11 | Arthur Sismene, Daniel Batista, Pedro Lima | Início: 24/11<br>Fim: 24/11 | Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -450,6 +451,7 @@ Na Tabela 17, tem-se o cronograma planejado para as atividades da entrega final 
 | `2.0` | 02/11/2026 | Atualização do Cronograma Executado da Etapa 5 (entrevistas, relatos individuais e apresentação gravada) e inserção do Cronograma Executado da Etapa 6 (Protótipo de Papel e Planejamento de Alta Fidelidade). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `2.1` | 13/11/2026 | Conclusão do registro da Etapa 6 e inclusão do Cronograma Executado da Etapa 7 (Protótipo de Alta Fidelidade no Lovable, 3 sessões presenciais e relato de Nível 3). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `2.2` | 25/11/2026 | Correção da numeração duplicada da Tabela 14 (D04), complementação das Tabelas 6 (Etapa 3) e 14 (atividades de Arthur e Pedro na Etapa 7) e inclusão do Cronograma Executado da Etapa 8 (Tabela 16) (D06). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
+| `2.3` | 28/11/2026 | Inclusão da condução da inspeção de Fagan dos 12 artefatos de Daniel Batista por Leonardo Lopes no Cronograma Executado da Etapa 8 (Tabela 16). | Leonardo da Silva Lopes Júnior | — |
 
 </div>
 
