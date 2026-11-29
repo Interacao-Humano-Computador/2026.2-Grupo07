@@ -7,9 +7,10 @@
 | **Daniel da Silva Batista** | Elaboração dos itens PE-01 a PE-05, recortes do livro ([Itens 01–05](#41-pe-01-identidade-da-persona)). |
 | **Arthur Sismene Carvalho** | Elaboração dos itens PE-06 a PE-10, recortes do livro ([Itens 06–10](#46-pe-06-habilidades-e-experiencia)). |
 | **Pedro Rocha Ferreira Lima** | Elaboração dos itens PE-11 a PE-15, recortes do livro ([Itens 11–15](#411-pe-11-tarefas-da-persona)). |
+| **Leonardo da Silva Lopes Júnior** | Validação metodológica dos critérios, conferência dos recortes bibliográficos e consolidação da lista para aplicação na inspeção de Fagan. |
 | **Claude (Anthropic)** | Apoio na organização da página e na extração dos recortes do livro (conforme Política de IA). |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -530,4 +531,5 @@ A Figura 15 reproduz o trecho do livro que fundamenta o item PE-15:
 | `1.0` | 21/11/2026 | Criação da lista (v1): itens PE-01 a PE-05, com fonte por página e recorte do livro; itens PE-06 a PE-20 reservados aos demais integrantes. | Daniel da Silva Batista | — |
 | `1.1` | 22/11/2026 | Adição dos itens PE-06 a PE-10: perguntas de verificação, fontes e recortes do livro. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens PE-11 a PE-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
+| `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
 </div>

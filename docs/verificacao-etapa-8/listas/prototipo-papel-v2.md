@@ -7,9 +7,10 @@
 | **Daniel da Silva Batista** | Elaboração dos itens PP-01 a PP-05, revisão dos itens da v1 e recortes do livro ([Itens 01–05](#41-pp-01-telas-desenhadas-em-papel)). |
 | **Arthur Sismene Carvalho** | Elaboração dos itens PP-06 a PP-10 (reaproveitando itens da autoinspeção do protótipo de papel e dois itens complementares do livro), com fonte por página ([Itens 06–10](#46-pp-06-affordances-dos-elementos-interativos)). |
 | **Pedro Rocha Ferreira Lima** | Elaboração dos itens PP-11 a PP-15, recortes do livro ([Itens 11–15](#411-pp-11-instrucoes-de-interacao-no-inicio)). |
+| **Leonardo da Silva Lopes Júnior** | Validação metodológica dos critérios, conferência dos recortes bibliográficos e consolidação da lista para aplicação na inspeção de Fagan. |
 | **Claude (Anthropic)** | Apoio na organização da página e na extração dos recortes do livro (conforme Política de IA). |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -580,5 +581,6 @@ As listas v1 eram as autoinspeções feitas em cada relato individual, baseadas 
 | `1.0` | 21/11/2026 | Criação da v2 da lista: itens PP-01 a PP-05 reescritos a partir da v1, com fonte por página e recorte do livro; itens PP-06 a PP-20 reservados aos demais integrantes. | Daniel da Silva Batista | — |
 | `1.1` | 22/11/2026 | Elaboração dos itens PP-06 a PP-10 (autoinspeção itens 2, 3 e 5 + dois itens complementares); recortes do livro adicionados. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens PP-11 a PP-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
+| `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

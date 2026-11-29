@@ -7,9 +7,10 @@
 | **Daniel da Silva Batista** | Elaboração dos itens SB-01 a SB-05, revisão dos itens da v1 e recortes do livro ([Itens 01–05](#41-sb-01-definicao-de-storyboard)). |
 | **Arthur Sismene Carvalho** | Elaboração dos itens SB-06 a SB-10, reescritos a partir de itens da v1 (Etapa 4) que não foram reaproveitados nos itens 01–05, com fonte por página ([Itens 06–10](#46-sb-06-arco-completo-da-historia)). |
 | **Pedro Rocha Ferreira Lima** | Elaboração dos itens SB-11 a SB-15, recortes do livro ([Itens 11–15](#411-sb-11-exploracao-de-melhorias)). |
+| **Leonardo da Silva Lopes Júnior** | Validação metodológica dos critérios, conferência dos recortes bibliográficos e consolidação da lista para aplicação na inspeção de Fagan. |
 | **Claude (Anthropic)** | Apoio na organização da página e na extração dos recortes do livro (conforme Política de IA). |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -581,5 +582,6 @@ Na v1, o exemplo de storyboard era citado como "Figura 8.3" e a seção como "8.
 | `1.0` | 21/11/2026 | Criação da v2 da lista: itens SB-01 a SB-05 reescritos a partir da v1, com fonte por página e recorte do livro; itens SB-06 a SB-20 reservados aos demais integrantes. | Daniel da Silva Batista | — |
 | `1.1` | 22/11/2026 | Elaboração dos itens SB-06 a SB-10, reescritos a partir dos itens v1 SB-08, 12, 09, 15 e 04; recortes do livro adicionados. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens SB-11 a SB-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
+| `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

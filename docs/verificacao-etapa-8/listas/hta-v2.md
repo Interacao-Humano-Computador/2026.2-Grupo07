@@ -7,9 +7,10 @@
 | **Daniel da Silva Batista** | Elaboração dos itens HTA-01 a HTA-05, revisão dos itens da v1 e recortes do livro ([Itens 01–05](#41-hta-01-o-objetivo-do-usuario-como-ponto-de-partida-da-hta)). |
 | **Arthur Sismene Carvalho** | Elaboração dos itens HTA-06 a HTA-10, reescritos a partir dos itens da v1 (Etapa 4) que não foram reaproveitados nos itens 01–05, com fonte por página ([Itens 06–10](#46-hta-06-decomposicao-hierarquica-por-niveis)). |
 | **Pedro Rocha Ferreira Lima** | Elaboração dos itens HTA-11 a HTA-15, recortes do livro ([Itens 11–15](#411-hta-11-proposito-da-analise)). |
+| **Leonardo da Silva Lopes Júnior** | Validação metodológica dos critérios, conferência dos recortes bibliográficos e consolidação da lista para aplicação na inspeção de Fagan. |
 | **Claude (Anthropic)** | Apoio na organização da página e na extração dos recortes do livro (conforme Política de IA). |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -577,5 +578,6 @@ Na v1, a tabela da HTA era citada como "Tabela 8.1"; no livro ela é a Tabela 8.
 | `1.0` | 21/11/2026 | Criação da v2 da lista: itens HTA-01 a HTA-05 reescritos a partir da v1, com fonte por página e recorte do livro; itens HTA-06 a HTA-20 reservados aos demais integrantes. | Daniel da Silva Batista | — |
 | `1.1` | 22/11/2026 | Elaboração dos itens HTA-06 a HTA-10, reescritos a partir dos itens v1 HTA-02, 03, 04, 05 e 10; recortes do livro adicionados. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens HTA-11 a HTA-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
+| `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
 
 </div>
