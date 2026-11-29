@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese das técnicas e dos integrantes que as usaram. |
+| **Leonardo da Silva Lopes Júnior** | Atualização dos integrantes na técnica de Inspeção de Fagan ([Tabela 1](#2-tecnicas-e-integrantes)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -42,7 +43,7 @@ Este artefato atende ao item 7 do Projeto Final (SALES, 2026): as técnicas usad
 | **Protótipo de papel com Computador Humano** (*Wizard of Oz*) | 5 e 6 | Relatos individuais do protótipo de papel | Daniel da Silva Batista, Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho, Leonardo da Silva Lopes Júnior |
 | **Protótipo de alta fidelidade** | 6 e 7 | Relatos individuais do protótipo de alta fidelidade | Daniel da Silva Batista, Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho, Leonardo da Silva Lopes Júnior |
 | **Teste de usabilidade com pensar em voz alta** (*Think-Aloud*) | 7 | Relatos individuais do protótipo de alta fidelidade | Daniel da Silva Batista, Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho, Leonardo da Silva Lopes Júnior |
-| **Inspeção de Fagan** | 8 | [Etapa 8](../verificacao-etapa-8/index.md) | Daniel da Silva Batista, Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho |
+| **Inspeção de Fagan** | 8 | [Etapa 8](../verificacao-etapa-8/index.md) | Daniel da Silva Batista, Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho, Leonardo da Silva Lopes Júnior |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das tabelas de contribuição dos artefatos.</p>
 
@@ -62,5 +63,6 @@ Este artefato atende ao item 7 do Projeto Final (SALES, 2026): as técnicas usad
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Inclusão de Leonardo da Silva Lopes Júnior na técnica de Inspeção de Fagan da Etapa 8. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

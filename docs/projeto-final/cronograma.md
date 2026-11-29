@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese do cronograma planejado e executado e dos recursos. |
+| **Leonardo da Silva Lopes Júnior** | Atualização do quantitativo de atividades executadas da Etapa 8 ([Tabela 1](#2-cronograma-planejado-e-executado)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -34,7 +35,7 @@ A Tabela 1 compara, para cada etapa, o período coberto pelas atividades planeja
 | [Etapa 5](../planejamento/cronograma.md#5-etapa-5-relato-dos-resultados-nivel-1-e-prototipo-de-papel) | Relato dos Resultados (Nível 1) e Protótipo de Papel | 14/10 a 27/10 | 8 | 20/10 a 26/10 | 6 |
 | [Etapa 6](../planejamento/cronograma.md#6-etapa-6-relato-do-prototipo-de-papel-e-alta-fidelidade) | Relato do Protótipo de Papel e Alta Fidelidade | 26/10 a 03/11 | 5 | 26/10 a 03/11 | 7 |
 | [Etapa 7](../planejamento/cronograma.md#7-etapa-7-relato-do-prototipo-de-alta-fidelidade) | Relato do Protótipo de Alta Fidelidade | 04/11 a 15/11 | 5 | 10/11 a 15/11 | 12 |
-| [Etapa 8](../planejamento/cronograma.md#8-etapa-8-verificacao-dos-artefatos) | Verificação dos Artefatos | 16/11 a 22/11 | 5 | 18/11 a 24/11 | 5 |
+| [Etapa 8](../planejamento/cronograma.md#8-etapa-8-verificacao-dos-artefatos) | Verificação dos Artefatos | 16/11 a 22/11 | 5 | 18/11 a 24/11 | 6 |
 | [Projeto Final](../planejamento/cronograma.md#9-projeto-final) | Projeto Final | 23/11 a 30/11 | 4 | *(em andamento)* | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir do [Cronograma](../planejamento/cronograma.md).</p>
@@ -58,5 +59,6 @@ Os recursos humanos foram os quatro integrantes, apresentados em [Equipe](../pla
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Atualização da quantidade de atividades executadas da Etapa 8 para 6 (incluindo a inspeção de Leonardo Lopes). | Leonardo da Silva Lopes Júnior | — |
 
 </div>

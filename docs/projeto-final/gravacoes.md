@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese das gravações e das verificações. |
+| **Leonardo da Silva Lopes Júnior** | Inclusão do registro da Inspeção de Fagan e do resultado de verificação da Etapa 8 ([Tabelas 1 e 2](#2-gravacoes-por-etapa)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -42,6 +43,7 @@ A Tabela 1 lista as gravações por etapa. As [Atas de Reunião](../planejamento
 | 7 | Apresentações individuais (3 vídeos) | [Vídeos das Apresentações](apresentacoes.md) | ✓ | ✓ | — | ✓ |
 | 8 | Inspeção de Fagan — Daniel (10 vídeos, um por artefato) | [Página](../verificacao-etapa-8/inspecoes/daniel-batista.md) | ✓ | — | — | — |
 | 8 | Inspeção de Fagan — Pedro | [Página](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | — | ✓ | — | — |
+| 8 | Inspeção de Fagan — Leonardo | [Página](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | — | — | — | ✓ |
 | 8 | Inspeção do Grupo 06 (Grupo -1) | [Página](../verificacao-etapa-8/inspecoes/grupo-06.md) | ✓ | ✓ | ✓ | — |
 | 8 | Inspeção do Grupo 08 (Grupo +1) | [Página](../verificacao-etapa-8/inspecoes/grupo-08.md) | ✓ | ✓ | ✓ | — |
 
@@ -66,6 +68,7 @@ A Tabela 2 resume o resultado registrado em cada verificação com lista de iten
 | 4 | [Grupo 06](../apresentacao/verificacao-etapa-4-grupo-06.md) | 27 itens: 19 Sim, 6 Incompleto, 2 Não |
 | 6 | [Grupo 05](../apresentacao/verificacao-etapa-6-grupo-05.md) | 20 itens: 6 Conforme, 8 Não conforme, 6 Não se aplica |
 | 8 | [Inspeção de Daniel (artefatos de Pedro)](../verificacao-etapa-8/inspecoes/daniel-batista.md) | 165 itens: 90 Sim, 39 Incompleto, 31 Não, 5 Não se aplica |
+| 8 | [Inspeção de Leonardo (artefatos de Daniel)](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | 180 itens: 156 Sim, 21 Incompleto, 0 Não, 3 Não se aplica |
 | 8 | [Grupo 06](../verificacao-etapa-8/inspecoes/grupo-06.md) | 180 itens: 94 Sim, 37 Incompleto, 40 Não, 9 Não se aplica |
 | 8 | [Grupo 08](../verificacao-etapa-8/inspecoes/grupo-08.md) | 180 itens: 89 Sim, 52 Incompleto, 34 Não, 5 Não se aplica |
 
@@ -87,5 +90,6 @@ Os itens **Incompleto** e **Não** foram tratados como defeitos. Nos artefatos d
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Inclusão da Inspeção de Fagan e do resultado de verificação de Leonardo da Silva Lopes Júnior na Etapa 8. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

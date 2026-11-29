@@ -4,7 +4,8 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| **Daniel da Silva Batista** | Estruturação da página; cada integrante preenche a própria seção. |
+| **Daniel da Silva Batista** | Estruturação da página; cada integrante preenche a própria seção ([Seção 2.1](#21-daniel-da-silva-batista)). |
+| **Leonardo da Silva Lopes Júnior** | Redação do relato individual de facilidades e dificuldades ([Seção 2.4](#24-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -39,9 +40,9 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 
 ### 2.4 Leonardo da Silva Lopes Júnior
 
-**Facilidades:** *(a preencher por Leonardo)*
+**Facilidades:** Tive facilidade na concepção e definição visual da interface por meio da elaboração do Guia de Estilo (cores, tipografia e componentes), na modelagem de cenários e tarefas e na rápida adaptação às ferramentas de prototipação interativa (como o Lovable). A cooperação contínua entre os integrantes da equipe e a divisão bem delimitada dos módulos também facilitaram a execução independente e integrada dos artefatos ao longo de todo o semestre.
 
-**Dificuldades:** *(a preencher por Leonardo)*
+**Dificuldades:** A maior dificuldade encontrada esteve no recrutamento e agendamento de participantes compatíveis com o perfil de usuário para a realização dos testes de usabilidade presenciais com gravação síncrona de tela e câmera dupla. Além disso, a gestão de tempo frente aos prazos sequenciais e o alto rigor metodológico exigido em etapas extensas — como a inspeção de Fagan de 180 critérios com evidências da literatura — demandaram esforço intensivo de conciliação.
 
 ## 3. Referências Bibliográficas
 
@@ -54,5 +55,6 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

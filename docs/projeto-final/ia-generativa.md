@@ -4,7 +4,8 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| **Daniel da Silva Batista** | Levantamento do uso de IA a partir das tabelas de contribuição. |
+| **Daniel da Silva Batista** | Levantamento do uso de IA a partir das tabelas de contribuição ([Seção 3.1](#31-daniel-da-silva-batista)). |
+| **Leonardo da Silva Lopes Júnior** | Redação do relato individual de uso de IA generativa, finalidade e facilidades/dificuldades ([Seção 3.4](#34-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -54,7 +55,11 @@ Comecei o projeto usando o **Gemini** e depois migrei para o **Claude**.
 
 ### 3.4 Leonardo da Silva Lopes Júnior
 
-*(a preencher por Leonardo: ferramentas usadas, finalidade, facilidades e dificuldades)*
+Utilizei principalmente o **Gemini** e a plataforma **Lovable**.
+
+- **Uso e Finalidade:** Utilizei o Gemini como ferramenta de apoio para a padronização e estruturação ágil de tabelas e marcações em Markdown no padrão acadêmico exigido, além de suporte na organização lógica de relatórios e roteiros de teste. O Lovable foi empregado na construção do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-alta-fidelidade.md) para a tarefa de Calendário Pessoal de Concursos (`TAR-08`).
+- **Facilidades:** A geração de componentes interativos e páginas funcionais pelo Lovable a partir de comandos em linguagem natural reduziu drasticamente o tempo necessário para colocar um protótipo navegável nas mãos dos voluntários para teste presencial. No caso do Gemini, a velocidade na formatação de matrizes e conferência de sintaxe Markdown foi um diferencial produtivo.
+- **Dificuldades:** No Lovable, foi necessário conduzir repetidos ajustes manuais e refinamentos de prompts para assegurar que a paleta de cores, tipografia e botões gerados aderissem estritamente ao [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md) desenvolvido. Com o Gemini, fez-se indispensável uma conferência humana rigorosa dos dados gerados para evitar pequenas inconsistências textuais e alucinações em números e referências bibliográficas.
 
 ## 4. Referências Bibliográficas
 
@@ -67,5 +72,6 @@ Comecei o projeto usando o **Gemini** e depois migrei para o **Claude**.
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Preenchimento do relato individual de uso de IA generativa por Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

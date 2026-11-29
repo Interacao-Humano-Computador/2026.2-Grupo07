@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Geração da matriz de contribuições a partir das tabelas de contribuição dos artefatos. |
+| **Leonardo da Silva Lopes Júnior** | Atualização das contribuições individuais da Etapa 8 e dos totais gerais ([Tabelas 1 e 9](#1-introducao)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -25,10 +26,10 @@ A matriz foi montada a partir da **Tabela de Contribuição** de cada artefato. 
 
 | Integrante | Elaborados | Revisados |
 | :--- | :--- | :--- |
-| Daniel da Silva Batista | 57 | 8 |
+| Daniel da Silva Batista | 57 | 9 |
 | Pedro Rocha Ferreira Lima | 50 | 11 |
 | Arthur Sismene Carvalho | 47 | 11 |
-| Leonardo da Silva Lopes Júnior | 29 | 10 |
+| Leonardo da Silva Lopes Júnior | 31 | 10 |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das Tabelas 2 a 9.</p>
 
@@ -209,7 +210,7 @@ A matriz foi montada a partir da **Tabela de Contribuição** de cada artefato. 
 
 | Artefato | Daniel | Pedro | Arthur | Leonardo |
 | :--- | :--- | :--- | :--- | :--- |
-| [Verificação — Etapa 8 (Inspeção de Fagan)](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | — |
+| [Verificação — Etapa 8 (Inspeção de Fagan)](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) | [Elaborou](../verificacao-etapa-8/index.md) |
 | [Lista de Verificação de Perfil de Usuário](../verificacao-etapa-8/listas/perfil-usuario.md) | [Elaborou](../verificacao-etapa-8/listas/perfil-usuario.md) | [Elaborou](../verificacao-etapa-8/listas/perfil-usuario.md) | [Elaborou](../verificacao-etapa-8/listas/perfil-usuario.md) | — |
 | [Lista de Verificação de Personas](../verificacao-etapa-8/listas/personas.md) | [Elaborou](../verificacao-etapa-8/listas/personas.md) | [Elaborou](../verificacao-etapa-8/listas/personas.md) | [Elaborou](../verificacao-etapa-8/listas/personas.md) | — |
 | [Lista de Verificação de Cenários](../verificacao-etapa-8/listas/cenarios.md) | [Elaborou](../verificacao-etapa-8/listas/cenarios.md) | [Elaborou](../verificacao-etapa-8/listas/cenarios.md) | [Elaborou](../verificacao-etapa-8/listas/cenarios.md) | — |
@@ -224,10 +225,11 @@ A matriz foi montada a partir da **Tabela de Contribuição** de cada artefato. 
 | [Lista de Verificação de Teste de Usabilidade](../verificacao-etapa-8/listas/teste-usabilidade.md) | [Elaborou](../verificacao-etapa-8/listas/teste-usabilidade.md) | [Elaborou](../verificacao-etapa-8/listas/teste-usabilidade.md) | [Elaborou](../verificacao-etapa-8/listas/teste-usabilidade.md) | — |
 | [Inspeção — Daniel da Silva Batista](../verificacao-etapa-8/inspecoes/daniel-batista.md) | [Elaborou](../verificacao-etapa-8/inspecoes/daniel-batista.md) | [Elaborou](../verificacao-etapa-8/inspecoes/daniel-batista.md) | — | — |
 | [Inspeção — Pedro Rocha Ferreira Lima](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | [Revisou](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | [Elaborou](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | [Elaborou](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | — |
+| [Inspeção — Leonardo da Silva Lopes Júnior](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | [Revisou](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | — | — | [Elaborou](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) |
 | [Verificação — Etapa 8 (Grupo 06 (Grupo -1))](../verificacao-etapa-8/inspecoes/grupo-06.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-06.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-06.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-06.md) | — |
 | [Verificação — Etapa 8 (Grupo 08 (Grupo +1))](../verificacao-etapa-8/inspecoes/grupo-08.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-08.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-08.md) | [Elaborou](../verificacao-etapa-8/inspecoes/grupo-08.md) | — |
-| **Total de documentos elaborados** | **16** | **17** | **16** | **0** |
-| **Total de documentos revisados** | **1** | **0** | **0** | **0** |
+| **Total de documentos elaborados** | **16** | **17** | **16** | **2** |
+| **Total de documentos revisados** | **2** | **0** | **0** | **0** |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das tabelas de contribuição dos artefatos.</p>
 
@@ -244,5 +246,6 @@ A matriz foi montada a partir da **Tabela de Contribuição** de cada artefato. 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 29/11/2026 | Atualização das contribuições da Etapa 8 (Ficha de Inspeção e índice de Leonardo Lopes) e ajuste do somatório geral. | Leonardo da Silva Lopes Júnior | — |
 
 </div>
