@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Pedro Rocha Ferreira Lima | Elaboração integral do conteúdo sobre metas de usabilidade, fundamentação teórica com recortes bibliográficos (Figuras 1 a 4), análise das situações observadas no site, aspectos de IHC e impactos para as personas, e aplicação das metas ao PCI Concursos. |
+| Pedro Rocha Ferreira Lima | Elaboração integral do conteúdo sobre metas de usabilidade, fundamentação teórica com recortes bibliográficos (Figuras 1 a 4), análise das situações observadas no site, aspectos de IHC e impactos para as personas, e aplicação das metas ao PCI Concursos ([Objeto de Análise: o Site PCI Concursos](#3-objeto-de-analise-o-site-pci-concursos)). |
 | Daniel da Silva Batista | Revisão técnica de conformidade com os modelos de tarefas e inspeção ergonômica. |
 | Arthur Sismene Carvalho | Validação das violações no contexto de simulados e acesso móvel. |
 | Leonardo da Silva Lopes Júnior | Revisão de consistência com os hábitos dos concurseiros maduros e ativos. |

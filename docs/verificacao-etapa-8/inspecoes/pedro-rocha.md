@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| **Pedro Rocha Ferreira Lima** | Inspetor: aplicação das listas de verificação aos artefatos de Arthur Sismene Carvalho, registro das respostas, das evidências e dos defeitos. |
+| **Pedro Rocha Ferreira Lima** | Inspetor: aplicação das listas de verificação aos artefatos de Arthur Sismene Carvalho, registro das respostas, das evidências e dos defeitos ([Planejamento](#1-planejamento)). |
 | **Arthur Sismene Carvalho** | Autor dos artefatos inspecionados; responsável pela correção dos defeitos (passo 5). |
 | **Daniel da Silva Batista** | Revisor: conferência da ficha e do acompanhamento das correções (passo 6). |
 | **Claude (Anthropic)** | Apoio na leitura dos artefatos e na organização da ficha (conforme Política de IA). |

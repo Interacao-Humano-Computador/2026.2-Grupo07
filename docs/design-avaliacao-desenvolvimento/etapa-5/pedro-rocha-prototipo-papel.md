@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Pedro Rocha | Concepção e desenho manual do Protótipo de Papel da TAR-04 (Cronograma de Estudo), elaboração das peças dinâmicas e post-its (listas suspensas de editais, dias e horários e etiquetas de concurso aplicadas na grade), autoinspeção analítica com lista de verificação, condução e gravação do teste-piloto e das sessões com usuários, consolidação do relato individual e propostas de reprojeto para o protótipo digital de alta fidelidade (Nível 3). |
+| Pedro Rocha | Concepção e desenho manual do Protótipo de Papel da TAR-04 (Cronograma de Estudo), elaboração das peças dinâmicas e post-its (listas suspensas de editais, dias e horários e etiquetas de concurso aplicadas na grade), autoinspeção analítica com lista de verificação, condução e gravação do teste-piloto e das sessões com usuários, consolidação do relato individual e propostas de reprojeto para o protótipo digital de alta fidelidade (Nível 3) ([Relato e Oportunidades de Reprojeto](#66-lista-de-problemas-encontrados-e-oportunidades-de-reprojeto-para-o-prototipo-de-alta-fidelidade)). |
 | Claude (Anthropic) | Auxílio na estruturação textual, organização das tabelas, modais de zoom e formatação em Markdown (conforme Política de Uso de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha (2026).</p>
@@ -32,7 +32,7 @@ A Tabela 1 apresenta o resumo do escopo individual de Pedro Rocha (Nível 2):
 | **Cenário de Uso** | [CEN-06 — (../../analise-de-requisitos/cenarios.md) |
 | **Tarefas Analisadas pelo Integrante** | [TAR-03  e [TAR-04  |
 | **Tarefa Escolhida para o Protótipo** | [TAR-04 — Montar cronograma semanal de estudo vinculando editais a dias e horários](../../analise-de-requisitos/analise-de-tarefas/hta.md) |
-| **Storyboard de Origem** | [SB-02](../storyboard/) |
+| **Storyboard de Origem** | [SB-02](pedro-rocha.md#2-storyboard-individual-sb-02) |
 | **Tipo de Artefato** | Protótipo de baixa fidelidade desenhado em papel com peças móveis e sobreposições mecânicas (*Paper Prototyping*) |
 | **Técnica de Avaliação** | Simulação mecânica com o "Computador Humano" (*Wizard of Oz*) e Protocolo de Pensar em Voz Alta (*Think-Aloud*) |
 | **Escopo da Inspeção** | Autoinspeção analítica com lista de verificação ergonômica de Nielsen (1993) e Snyder (2003) |

@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Daniel da Silva Batista | Redação do planejamento do projeto, definição das políticas de versionamento do repositório e diretrizes de uso de IA. |
+| Daniel da Silva Batista | Redação do planejamento do projeto, definição das políticas de versionamento do repositório e diretrizes de uso de IA ([Políticas do Repositório](#2-politicas-do-repositorio)). |
 | Pedro Rocha Ferreira Lima | Revisão técnica das políticas de repositório e diretrizes de integridade acadêmica. |
 | Arthur Sismene Carvalho | Revisão das diretrizes de comunicação e alinhamento metodológico com o cronograma. |
 | Leonardo da Silva Lopes Júnior | Revisão da política de branches, versionamento e estruturação de documentação. |

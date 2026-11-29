@@ -4,8 +4,8 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Arthur Sismene Carvalho, Daniel da Silva Batista, Leonardo da Silva Lopes Júnior, Pedro Rocha Ferreira Lima | Gravação e participação no vídeo de apresentação da Etapa 3. |
-| Daniel da Silva Batista | Criação da página de apresentação e incorporação do vídeo no MkDocs. |
+| Arthur Sismene Carvalho, Daniel da Silva Batista, Leonardo da Silva Lopes Júnior, Pedro Rocha Ferreira Lima | Gravação e participação no vídeo de apresentação da Etapa 3 ([Vídeo de Apresentação — Etapa 3](#1-video-de-apresentacao-etapa-3)). |
+| Daniel da Silva Batista | Criação da página de apresentação e incorporação do vídeo no MkDocs ([Vídeo de Apresentação — Etapa 3](#1-video-de-apresentacao-etapa-3)). |
 | Pedro Rocha Ferreira Lima | Revisão da página e validação do player incorporado. |
 
 <p align="center" style="margin-top: -0.8em; font-size: 0.85em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>

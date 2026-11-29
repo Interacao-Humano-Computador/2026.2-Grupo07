@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| Arthur Sismene Carvalho | Concepção do artefato, fundamentação teórica com recortes bibliográficos (Figuras 1 e 2), caracterização técnica do PCI Concursos, homologação de navegadores, definição das resoluções e dos pontos de quebra, levantamento das limitações técnicas e especificação do comportamento da interface. |
+| Arthur Sismene Carvalho | Concepção do artefato, fundamentação teórica com recortes bibliográficos (Figuras 1 e 2), caracterização técnica do PCI Concursos, homologação de navegadores, definição das resoluções e dos pontos de quebra, levantamento das limitações técnicas e especificação do comportamento da interface ([Caracterização Técnica do PCI Concursos](#3-caracterizacao-tecnica-do-pci-concursos)). |
 | Pedro Rocha Ferreira Lima | Revisão técnica. |
 | Daniel da Silva Batista | Revisão de coerência com o Guia de Estilo. |
 | Claude (Anthropic) | Auxílio na estruturação textual, e diagramação em Markdown (conforme Política de Uso de IA). |
