@@ -7,6 +7,7 @@
 | **Daniel da Silva Batista** | Planejamento da inspeção, escolha dos exemplos, inspeção e gravação conjunta ([Exemplos Inspecionados e Síntese](#2-exemplos-inspecionados-e-sintese)). |
 | **Arthur Sismene Carvalho** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Pedro Rocha Ferreira Lima** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
+| **Leonardo da Silva Lopes Júnior** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Claude (Anthropic)** | Apoio na leitura dos artefatos, no registro das evidências e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -19,7 +20,7 @@
 
 Esta página registra a inspeção, pelo Grupo 07, de artefatos do **Grupo 06 (Grupo -1)**, seguindo o método de inspeção de Fagan (1976) descrito na [página da Etapa 8](../index.md). Cada uma das 12 [listas de verificação](../index.md#33-listas-de-verificacao) do Grupo 07 foi aplicada a **um exemplo de artefato** do grupo, de um único autor sempre que o artefato é individual: são 12 inspeções e 180 itens. A inspeção do Grupo 08 está na [página correspondente](grupo-08.md).
 
-Cada item recebe uma resposta (**Sim**, **Não**, **Incompleto** ou **Não se aplica**) e a evidência encontrada no artefato. As respostas Não e Incompleto são defeitos e trazem a severidade (**Alta**, **Média** ou **Baixa**). A inspeção foi gravada pelos três integrantes ([Seção 5](#5-video-da-inspecao)).
+Cada item recebe uma resposta (**Sim**, **Não**, **Incompleto** ou **Não se aplica**) e a evidência encontrada no artefato. As respostas Não e Incompleto são defeitos e trazem a severidade (**Alta**, **Média** ou **Baixa**). A inspeção foi gravada pelos integrantes do grupo ([Seção 5](#5-video-da-inspecao)).
 
 ## 2. Exemplos Inspecionados e Síntese
 
@@ -504,7 +505,7 @@ A Tabela 14 apresenta a aplicação da lista:
 | **TU-14** | Intervenção quando o participante trava | **Não se aplica** | Ninguém travou. AF-P01 percebeu a caixa obrigatória e se recuperou sozinha (Tabela 3). |
 | **TU-15** | Dois avaliadores na sessão | **Sim** | Caio Breno de Souza Bezerra moderou, e Bruno Ferreira Dornelas observou "nas duas sessões" (Tabela 2). |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista, Arthur Sismene Carvalho, Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior (2026).</p>
 
 </div>
 
@@ -533,5 +534,6 @@ A Tabela 14 apresenta a aplicação da lista:
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 23/11/2026 | Inspeção de 12 artefatos do Grupo 06 (Grupo -1) com as listas de verificação da Etapa 8 (180 itens). | Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima | — |
+| `1.1` | 29/11/2026 | Inclusão de Leonardo da Silva Lopes Júnior na participação e autoria conjunta da inspeção. | Leonardo da Silva Lopes Júnior | — |
 
 </div>

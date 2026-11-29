@@ -44,8 +44,8 @@ A Tabela 1 lista as gravações por etapa. As [Atas de Reunião](../planejamento
 | 8 | Inspeção de Fagan — Daniel (10 vídeos, um por artefato) | [Página](../verificacao-etapa-8/inspecoes/daniel-batista.md) | ✓ | — | — | — |
 | 8 | Inspeção de Fagan — Pedro | [Página](../verificacao-etapa-8/inspecoes/pedro-rocha.md) | — | ✓ | — | — |
 | 8 | Inspeção de Fagan — Leonardo | [Página](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | — | — | — | ✓ |
-| 8 | Inspeção do Grupo 06 (Grupo -1) | [Página](../verificacao-etapa-8/inspecoes/grupo-06.md) | ✓ | ✓ | ✓ | — |
-| 8 | Inspeção do Grupo 08 (Grupo +1) | [Página](../verificacao-etapa-8/inspecoes/grupo-08.md) | ✓ | ✓ | ✓ | — |
+| 8 | Inspeção do Grupo 06 (Grupo -1) | [Página](../verificacao-etapa-8/inspecoes/grupo-06.md) | ✓ | ✓ | ✓ | ✓ |
+| 8 | Inspeção do Grupo 08 (Grupo +1) | [Página](../verificacao-etapa-8/inspecoes/grupo-08.md) | ✓ | ✓ | ✓ | ✓ |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das tabelas de contribuição das páginas de verificação e de apresentação.</p>
 
@@ -90,6 +90,6 @@ Os itens **Incompleto** e **Não** foram tratados como defeitos. Nos artefatos d
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
-| `1.1` | 29/11/2026 | Inclusão da Inspeção de Fagan e do resultado de verificação de Leonardo da Silva Lopes Júnior na Etapa 8. | Leonardo da Silva Lopes Júnior | — |
+| `1.1` | 29/11/2026 | Inclusão da Inspeção de Fagan e do resultado de verificação de Leonardo da Silva Lopes Júnior na Etapa 8, além de sua participação nas inspeções dos Grupos 06 e 08. | Leonardo da Silva Lopes Júnior | — |
 
 </div>
