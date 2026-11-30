@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| **Daniel da Silva Batista** | Planejamento da inspeção, escolha dos exemplos, inspeção e gravação conjunta ([Exemplos Inspecionados e Síntese](#2-exemplos-inspecionados-e-sintese)). |
+| **Daniel da Silva Batista** | Planejamento da inspeção, escolha dos exemplos, inspeção e gravação conjunta ([Exemplos Inspecionados e Síntese](#2-exemplos-inspecionados-e-sintese)) e marcações de tempo do vídeo ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Arthur Sismene Carvalho** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Pedro Rocha Ferreira Lima** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Leonardo da Silva Lopes Júnior** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
@@ -81,7 +81,8 @@ A Tabela 2 resume o resultado de cada inspeção:
 
 **Artefato:** [Perfil do Usuário (Perfis 1 a 3: Estudante, Moderador e Administrador)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/perfil-usuario/)  
 **Autor:** Grupo 08  
-**Lista aplicada:** [Perfil de Usuário](../listas/perfil-usuario.md)
+**Lista aplicada:** [Perfil de Usuário](../listas/perfil-usuario.md)  
+**Trecho no vídeo:** [▶ 00:24](https://youtu.be/wj-tRyoq1s8?t=24)
 
 **Visão geral:** Caracterização dos três perfis funcionais do Fórum Diolinux Plus, com tabelas de atributos e uma matriz comparativa.
 
@@ -117,7 +118,8 @@ A Tabela 3 apresenta a aplicação da lista:
 
 **Artefato:** [Personas e Elenco de Personas: Persona 1, Lucas Mendonça](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/personas/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Personas](../listas/personas.md)
+**Lista aplicada:** [Personas](../listas/personas.md)  
+**Trecho no vídeo:** [▶ 02:39](https://youtu.be/wj-tRyoq1s8?t=159)
 
 **Visão geral:** Elenco de três personas e uma antipersona do Fórum Diolinux Plus. A inspeção usa a persona primária Lucas Mendonça (Tabela 2).
 
@@ -153,7 +155,8 @@ A Tabela 4 apresenta a aplicação da lista:
 
 **Artefato:** [Cenários de Interação: Cenário 1, Postagem e Formatação de Dúvida Técnica com Markdown e Tags](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/cenarios/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Cenários](../listas/cenarios.md)
+**Lista aplicada:** [Cenários](../listas/cenarios.md)  
+**Trecho no vídeo:** [▶ 04:04](https://youtu.be/wj-tRyoq1s8?t=244)
 
 **Visão geral:** Três cenários do Fórum Diolinux Plus. A inspeção usa o Cenário 1, em que Lucas Mendonça publica uma dúvida técnica formatada em Markdown.
 
@@ -189,7 +192,8 @@ A Tabela 5 apresenta a aplicação da lista:
 
 **Artefato:** [Análise de Tarefas: HTA, GOMS e CTT (Tarefa 2, HTA da criação de eventos presenciais)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/analise-tarefas/#tarefa-2-criacao-de-eventos-presenciais-da-comunidade-gustavo-antonio)  
 **Autor:** Gustavo Antonio Rodrigues e Silva  
-**Lista aplicada:** [HTA (v2)](../listas/hta-v2.md)
+**Lista aplicada:** [HTA (v2)](../listas/hta-v2.md)  
+**Trecho no vídeo:** [▶ 05:22](https://youtu.be/wj-tRyoq1s8?t=322)
 
 **Visão geral:** HTA da tarefa de criar e publicar um evento presencial no Fórum Diolinux Plus, com diagrama (Figuras 4a e 4b) e tabela no formato da Tabela 8.4 de Barbosa e Silva (Tabela 6).
 
@@ -225,7 +229,8 @@ A Tabela 6 apresenta a aplicação da lista:
 
 **Artefato:** [Análise de Tarefas: HTA, GOMS e CTT (Tarefa 2, CTT da criação de eventos presenciais)](https://interacao-humano-computador.github.io/2026.2-Grupo08/analise-requisitos/analise-tarefas/#tarefa-2-criacao-de-eventos-presenciais-da-comunidade-gustavo-antonio)  
 **Autor:** Gustavo Antonio Rodrigues e Silva  
-**Lista aplicada:** [CTT (v2)](../listas/ctt-v2.md)
+**Lista aplicada:** [CTT (v2)](../listas/ctt-v2.md)  
+**Trecho no vídeo:** [▶ 07:15](https://youtu.be/wj-tRyoq1s8?t=435)
 
 **Visão geral:** CTT em Mermaid da tarefa de criar e publicar um evento presencial no Fórum Diolinux Plus, com interpretação dos operadores na Seção 3.1.
 
@@ -261,7 +266,8 @@ A Tabela 7 apresenta a aplicação da lista:
 
 **Artefato:** [Storyboard 2: Criação e Publicação de Evento Presencial da Comunidade (CF02)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-1/storyboard/storyboard-eventos-presenciais/)  
 **Autor:** Gustavo Antonio Rodrigues e Silva  
-**Lista aplicada:** [Storyboard (v2)](../listas/storyboard-v2.md)
+**Lista aplicada:** [Storyboard (v2)](../listas/storyboard-v2.md)  
+**Trecho no vídeo:** [▶ 08:13](https://youtu.be/wj-tRyoq1s8?t=493)
 
 **Visão geral:** Storyboard de 8 quadros desenhados à mão, com roteiro por quadro e rastreabilidade com a HTA, sobre a persona Lucas criando um meetup de Linux no Fórum Diolinux Plus.
 
@@ -297,7 +303,8 @@ A Tabela 8 apresenta a aplicação da lista:
 
 **Artefato:** [Planejamento da avaliação da prototipação de alta fidelidade (Nível 3), Tarefa 1: publicação de dúvida com Markdown e IA](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/planejamento-avaliacao/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Planejamento da Avaliação](../listas/planejamento-avaliacao.md)
+**Lista aplicada:** [Planejamento da Avaliação](../listas/planejamento-avaliacao.md)  
+**Trecho no vídeo:** [▶ 09:30](https://youtu.be/wj-tRyoq1s8?t=570)
 
 **Visão geral:** Planejamento, organizado pelo DECIDE, do teste de usabilidade do protótipo de alta fidelidade no Figma do Fórum Diolinux Plus, com detalhamento completo da Tarefa 1.
 
@@ -333,7 +340,8 @@ A Tabela 9 apresenta a aplicação da lista:
 
 **Artefato:** [Planejamento do relato dos resultados da alta fidelidade (Nível 3), Tarefa 1: publicação de tópico de dúvida](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/planejamento-relato-resultados/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Planejamento do Relato](../listas/planejamento-relato.md)
+**Lista aplicada:** [Planejamento do Relato](../listas/planejamento-relato.md)  
+**Trecho no vídeo:** [▶ 10:50](https://youtu.be/wj-tRyoq1s8?t=650)
 
 **Visão geral:** Planejamento da estrutura e das tabelas-modelo do relato dos testes de alta fidelidade no Figma do Fórum Diolinux Plus, detalhado para a Tarefa 1.
 
@@ -369,7 +377,8 @@ A Tabela 10 apresenta a aplicação da lista:
 
 **Artefato:** [Relato dos resultados da avaliação do protótipo de papel (Tarefa 2: eventos presenciais)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-2/prototipo-papel/relato-resultados-tarefa2/)  
 **Autor:** Gustavo Antonio Rodrigues e Silva  
-**Lista aplicada:** [Protótipo de Papel (v2)](../listas/prototipo-papel-v2.md)
+**Lista aplicada:** [Protótipo de Papel (v2)](../listas/prototipo-papel-v2.md)  
+**Trecho no vídeo:** [▶ 12:09](https://youtu.be/wj-tRyoq1s8?t=729)
 
 **Visão geral:** Relato de duas sessões com protótipo de papel do fluxo de criação de eventos presenciais no Fórum Diolinux Plus, com falas, problemas classificados por severidade e diretrizes para a alta fidelidade.
 
@@ -405,7 +414,8 @@ A Tabela 11 apresenta a aplicação da lista:
 
 **Artefato:** [Teste-piloto e relato dos resultados da avaliação de alta fidelidade, Tarefa 3 (agendamento de horários)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/relato-resultados-tarefa3/)  
 **Autor:** Edvaldo Soares Brasileiro Filho  
-**Lista aplicada:** [Protótipo de Alta Fidelidade (v2)](../listas/prototipo-alta-fidelidade-v2.md)
+**Lista aplicada:** [Protótipo de Alta Fidelidade (v2)](../listas/prototipo-alta-fidelidade-v2.md)  
+**Trecho no vídeo:** [▶ 13:18](https://youtu.be/wj-tRyoq1s8?t=798)
 
 **Visão geral:** Relato da avaliação com três participantes do protótipo de alta fidelidade de quatro telas (Claude Design) para agendar mentoria com autores de tópicos no Diolinux Plus; as telas estão em prototipo-alta-fidelidade-tarefa3.md.
 
@@ -441,7 +451,8 @@ A Tabela 12 apresenta a aplicação da lista:
 
 **Artefato:** [Protocolo e relato do teste-piloto de alta fidelidade (Nível 3), Tarefa 1](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/teste-piloto/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Teste-Piloto](../listas/teste-piloto.md)
+**Lista aplicada:** [Teste-Piloto](../listas/teste-piloto.md)  
+**Trecho no vídeo:** [▶ 14:16](https://youtu.be/wj-tRyoq1s8?t=856)
 
 **Visão geral:** Registro do teste-piloto instrumental do protótipo de alta fidelidade da Tarefa 1 (Claude Design), com TCLE oral, diagnóstico técnico da gravação e do protótipo e a cláusula de isolamento dos dados.
 
@@ -477,7 +488,8 @@ A Tabela 13 apresenta a aplicação da lista:
 
 **Artefato:** [Relato dos resultados da prototipação de alta fidelidade, Tarefa 1 (sessões com P1, P2 e P3)](https://interacao-humano-computador.github.io/2026.2-Grupo08/design-avaliacao-desenvolvimento/nivel-3/relato-resultados/)  
 **Autor:** Vinicius Silva Araruna  
-**Lista aplicada:** [Teste de Usabilidade](../listas/teste-usabilidade.md)
+**Lista aplicada:** [Teste de Usabilidade](../listas/teste-usabilidade.md)  
+**Trecho no vídeo:** [▶ 15:24](https://youtu.be/wj-tRyoq1s8?t=924)
 
 **Visão geral:** Relato de três sessões presenciais de teste de usabilidade do protótipo de alta fidelidade da Tarefa 1 (criar e publicar tópico no Diolinux Plus), com think-aloud, entrevista, SUS e catálogo de problemas.
 
@@ -515,6 +527,31 @@ A Tabela 14 apresenta a aplicação da lista:
 
 ## 5. Vídeo da Inspeção
 
+Como o vídeo cobre os 12 artefatos em uma única gravação (17:04), a Tabela 15 indica o minuto em que começa a inspeção de cada artefato. Cada marcação abre o vídeo diretamente naquele ponto; o mesmo link aparece no início de cada seção 3.
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 15: Marcações de Tempo do Vídeo da Inspeção</b></p>
+
+| Artefato | Início | Fim |
+| :--- | :---: | :---: |
+| [3.1 Perfil de Usuário](#31-perfil-de-usuario) | [00:24](https://youtu.be/wj-tRyoq1s8?t=24) | 02:39 |
+| [3.2 Personas](#32-personas) | [02:39](https://youtu.be/wj-tRyoq1s8?t=159) | 04:04 |
+| [3.3 Cenários](#33-cenarios) | [04:04](https://youtu.be/wj-tRyoq1s8?t=244) | 05:22 |
+| [3.4 HTA (v2)](#34-hta-v2) | [05:22](https://youtu.be/wj-tRyoq1s8?t=322) | 07:15 |
+| [3.5 CTT (v2)](#35-ctt-v2) | [07:15](https://youtu.be/wj-tRyoq1s8?t=435) | 08:13 |
+| [3.6 Storyboard (v2)](#36-storyboard-v2) | [08:13](https://youtu.be/wj-tRyoq1s8?t=493) | 09:30 |
+| [3.7 Planejamento da Avaliação](#37-planejamento-da-avaliacao) | [09:30](https://youtu.be/wj-tRyoq1s8?t=570) | 10:50 |
+| [3.8 Planejamento do Relato](#38-planejamento-do-relato) | [10:50](https://youtu.be/wj-tRyoq1s8?t=650) | 12:09 |
+| [3.9 Protótipo de Papel (v2)](#39-prototipo-de-papel-v2) | [12:09](https://youtu.be/wj-tRyoq1s8?t=729) | 13:18 |
+| [3.10 Protótipo de Alta Fidelidade (v2)](#310-prototipo-de-alta-fidelidade-v2) | [13:18](https://youtu.be/wj-tRyoq1s8?t=798) | 14:16 |
+| [3.11 Teste-Piloto](#311-teste-piloto) | [14:16](https://youtu.be/wj-tRyoq1s8?t=856) | 15:24 |
+| [3.12 Teste de Usabilidade](#312-teste-de-usabilidade) | [15:24](https://youtu.be/wj-tRyoq1s8?t=924) | 17:04 |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir do vídeo da inspeção.</p>
+
+</div>
+
 **Vídeo da inspeção:** [youtu.be/wj-tRyoq1s8](https://youtu.be/wj-tRyoq1s8)
 
 <div align="center">
@@ -535,5 +572,6 @@ A Tabela 14 apresenta a aplicação da lista:
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 23/11/2026 | Inspeção de 12 artefatos do Grupo 08 (Grupo +1) com as listas de verificação da Etapa 8 (180 itens). | Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima | — |
 | `1.1` | 29/11/2026 | Inclusão de Leonardo da Silva Lopes Júnior na participação e autoria conjunta da inspeção. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Inclusão das marcações de tempo do vídeo por artefato (Tabela 15 e link no início de cada seção 3), conforme pedido do professor. | Daniel da Silva Batista | — |
 
 </div>

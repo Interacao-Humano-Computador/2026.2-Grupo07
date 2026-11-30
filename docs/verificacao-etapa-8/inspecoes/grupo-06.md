@@ -4,7 +4,7 @@
 
 | Membro | Contribuição |
 | :--- | :--- |
-| **Daniel da Silva Batista** | Planejamento da inspeção, escolha dos exemplos, inspeção e gravação conjunta ([Exemplos Inspecionados e Síntese](#2-exemplos-inspecionados-e-sintese)). |
+| **Daniel da Silva Batista** | Planejamento da inspeção, escolha dos exemplos, inspeção e gravação conjunta ([Exemplos Inspecionados e Síntese](#2-exemplos-inspecionados-e-sintese)) e marcações de tempo do vídeo ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Arthur Sismene Carvalho** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Pedro Rocha Ferreira Lima** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
 | **Leonardo da Silva Lopes Júnior** | Inspeção e gravação conjunta ([Vídeo da Inspeção](#5-video-da-inspecao)). |
@@ -81,7 +81,8 @@ A Tabela 2 resume o resultado de cada inspeção:
 
 **Artefato:** [Perfil 2: Professor (perfil documental da Oficina Legislativa na Escola)](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-2/individual/bruno/perfil-2/perfil-usuario/)  
 **Autor:** Bruno Ferreira Dornelas  
-**Lista aplicada:** [Perfil de Usuário](../listas/perfil-usuario.md)
+**Lista aplicada:** [Perfil de Usuário](../listas/perfil-usuario.md)  
+**Trecho no vídeo:** [▶ 00:13](https://youtu.be/Jt9ZStE8VqY?t=13)
 
 **Visão geral:** Perfil do papel docente que organiza a participação de uma turma na Oficina Legislativa do e-Cidadania, construído só por análise documental.
 
@@ -117,7 +118,8 @@ A Tabela 3 apresenta a aplicação da lista:
 
 **Artefato:** [Persona Lucas Mendes](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-2/individual/bruno/persona/)  
 **Autor:** Bruno Ferreira Dornelas  
-**Lista aplicada:** [Personas](../listas/personas.md)
+**Lista aplicada:** [Personas](../listas/personas.md)  
+**Trecho no vídeo:** [▶ 04:28](https://youtu.be/Jt9ZStE8VqY?t=268)
 
 **Visão geral:** Persona do cidadão leigo que usa o Portal do Senado de forma esporádica para entender a situação de projetos de lei, construída a partir da sessão com P1.
 
@@ -153,7 +155,8 @@ A Tabela 4 apresenta a aplicação da lista:
 
 **Artefato:** [Cenário: Na busca por drone, notícias de 2013 aparecem entre as de 2026](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-2/individual/caio/cenario/)  
 **Autor:** Caio Breno de Souza Bezerra  
-**Lista aplicada:** [Cenários](../listas/cenarios.md)
+**Lista aplicada:** [Cenários](../listas/cenarios.md)  
+**Trecho no vídeo:** [▶ 09:16](https://youtu.be/Jt9ZStE8VqY?t=556)
 
 **Visão geral:** Cenário de problema em que a persona Renata Moreira levanta no Portal do Senado as notícias do setor aeroespacial para um anuário.
 
@@ -189,7 +192,8 @@ A Tabela 5 apresenta a aplicação da lista:
 
 **Artefato:** [Análise de tarefas: participação em audiência pública interativa (HTA de Letícia Oliveira, enviar pergunta técnica a orador)](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-4/individual/heitor/analise-tarefas/)  
 **Autor:** Heitor Pinheiro Gonçalves das Chagas  
-**Lista aplicada:** [HTA (v2)](../listas/hta-v2.md)
+**Lista aplicada:** [HTA (v2)](../listas/hta-v2.md)  
+**Trecho no vídeo:** [▶ 13:30](https://youtu.be/Jt9ZStE8VqY?t=810)
 
 **Visão geral:** HTA em diagrama SVG e tabela da tarefa de enviar pergunta técnica a um orador em audiência ao vivo do e-Cidadania, com diagnóstico e propostas de reprojeto.
 
@@ -225,7 +229,8 @@ A Tabela 6 apresenta a aplicação da lista:
 
 **Artefato:** [Modelagem da tarefa: agendar participação em plenária (CTT)](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-5/individual/luis/modelagem-tarefas/)  
 **Autor:** Luís Henrique Arruda Luna  
-**Lista aplicada:** [CTT (v2)](../listas/ctt-v2.md)
+**Lista aplicada:** [CTT (v2)](../listas/ctt-v2.md)  
+**Trecho no vídeo:** [▶ 17:43](https://youtu.be/Jt9ZStE8VqY?t=1063)
 
 **Visão geral:** Modelagem preliminar, em HTA e CTT textual, da tarefa proposta de localizar uma plenária e solicitar uma vaga no Portal do Senado.
 
@@ -261,7 +266,8 @@ A Tabela 7 apresenta a aplicação da lista:
 
 **Artefato:** [Storyboard: Marta agenda visita institucional ao Senado Federal](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-4/individual/israel/storyboard/)  
 **Autor:** Israel Soares de Paiva  
-**Lista aplicada:** [Storyboard (v2)](../listas/storyboard-v2.md)
+**Lista aplicada:** [Storyboard (v2)](../listas/storyboard-v2.md)  
+**Trecho no vídeo:** [▶ 23:45](https://youtu.be/Jt9ZStE8VqY?t=1425)
 
 **Visão geral:** Storyboard de 7 quadros desenhados à mão, com narrativa por cena e rastreabilidade com a HTA, sobre a persona Marta agendando uma visita ao Senado pelo portal.
 
@@ -297,7 +303,8 @@ A Tabela 8 apresenta a aplicação da lista:
 
 **Artefato:** [Planejamento da avaliação do protótipo de alta fidelidade (complementos de ideias legislativas)](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-6/individual/bruno/planejamento-avaliacao-alta-fidelidade/)  
 **Autor:** Bruno Ferreira Dornelas  
-**Lista aplicada:** [Planejamento da Avaliação](../listas/planejamento-avaliacao.md)
+**Lista aplicada:** [Planejamento da Avaliação](../listas/planejamento-avaliacao.md)  
+**Trecho no vídeo:** [▶ 28:12](https://youtu.be/Jt9ZStE8VqY?t=1692)
 
 **Visão geral:** Planejamento individual, organizado pelo DECIDE, do teste de usabilidade presencial e moderado do protótipo de alta fidelidade de complementos de ideias legislativas.
 
@@ -333,7 +340,8 @@ A Tabela 9 apresenta a aplicação da lista:
 
 **Artefato:** [Planejamento do relato dos resultados da avaliação da análise de tarefas (preparar e enviar uma ideia legislativa)](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-4/caio/planejamento-relato-analise-tarefas/)  
 **Autor:** Caio Breno de Souza Bezerra  
-**Lista aplicada:** [Planejamento do Relato](../listas/planejamento-relato.md)
+**Lista aplicada:** [Planejamento do Relato](../listas/planejamento-relato.md)  
+**Trecho no vídeo:** [▶ 31:47](https://youtu.be/Jt9ZStE8VqY?t=1907)
 
 **Visão geral:** Planejamento de como relatar a avaliação da HTA e da CTT da autoria de uma ideia legislativa, feita com um participante do perfil Proponente.
 
@@ -369,7 +377,8 @@ A Tabela 10 apresenta a aplicação da lista:
 
 **Artefato:** [Relato da avaliação do protótipo de papel: participação em audiência pública interativa](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-6/individual/heitor/relato-prototipo-papel/)  
 **Autor:** Heitor Pinheiro Gonçalves das Chagas  
-**Lista aplicada:** [Protótipo de Papel (v2)](../listas/prototipo-papel-v2.md)
+**Lista aplicada:** [Protótipo de Papel (v2)](../listas/prototipo-papel-v2.md)  
+**Trecho no vídeo:** [▶ 33:20](https://youtu.be/Jt9ZStE8VqY?t=2000)
 
 **Visão geral:** Relato de três sessões com protótipo de papel do envio de pergunta a orador em audiência interativa do e-Cidadania, com tarefas, problemas, correções e encaminhamentos.
 
@@ -405,7 +414,8 @@ A Tabela 11 apresenta a aplicação da lista:
 
 **Artefato:** [Relato da avaliação de alta fidelidade, protótipo AF-1.0 de solicitação de vaga em plenária](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-7/individual/luis/relato-alta-fidelidade/)  
 **Autor:** Luís Henrique Arruda Luna  
-**Lista aplicada:** [Protótipo de Alta Fidelidade (v2)](../listas/prototipo-alta-fidelidade-v2.md)
+**Lista aplicada:** [Protótipo de Alta Fidelidade (v2)](../listas/prototipo-alta-fidelidade-v2.md)  
+**Trecho no vídeo:** [▶ 34:23](https://youtu.be/Jt9ZStE8VqY?t=2063)
 
 **Visão geral:** Relato do teste moderado presencial do protótipo AF-1.0 (Figma) de solicitação de vaga em plenária do Senado, com uma participante (AF-P01).
 
@@ -441,7 +451,8 @@ A Tabela 12 apresenta a aplicação da lista:
 
 **Artefato:** [Relato da avaliação de alta fidelidade, teste-piloto AF-PILOTO01 do agendamento de visita ao Senado](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-7/individual/israel/relato-alta-fidelidade/)  
 **Autor:** Israel Soares de Paiva  
-**Lista aplicada:** [Teste-Piloto](../listas/teste-piloto.md)
+**Lista aplicada:** [Teste-Piloto](../listas/teste-piloto.md)  
+**Trecho no vídeo:** [▶ 35:30](https://youtu.be/Jt9ZStE8VqY?t=2130)
 
 **Visão geral:** Relato da avaliação do protótipo AF-1.0 de agendamento de visita, que registra o teste-piloto com AF-PILOTO01 apenas nas Tabelas 2 e 3.
 
@@ -477,7 +488,8 @@ A Tabela 13 apresenta a aplicação da lista:
 
 **Artefato:** [Relato da avaliação de alta fidelidade, sessões com AF-P01 e AF-P02 no protótipo AF-1.2 de ideia legislativa](https://interacao-humano-computador.github.io/2026.2-Grupo06/entrega-7/individual/caio/relato-alta-fidelidade/)  
 **Autor:** Caio Breno de Souza Bezerra  
-**Lista aplicada:** [Teste de Usabilidade](../listas/teste-usabilidade.md)
+**Lista aplicada:** [Teste de Usabilidade](../listas/teste-usabilidade.md)  
+**Trecho no vídeo:** [▶ 37:13](https://youtu.be/Jt9ZStE8VqY?t=2233)
 
 **Visão geral:** Relato de duas sessões presenciais de teste de usabilidade do protótipo AF-1.2 de envio e acompanhamento de ideia legislativa, com quatro tarefas e nota de satisfação ao final.
 
@@ -515,6 +527,31 @@ A Tabela 14 apresenta a aplicação da lista:
 
 ## 5. Vídeo da Inspeção
 
+Como o vídeo cobre os 12 artefatos em uma única gravação (38:42), a Tabela 15 indica o minuto em que começa a inspeção de cada artefato. Cada marcação abre o vídeo diretamente naquele ponto; o mesmo link aparece no início de cada seção 3.
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 15: Marcações de Tempo do Vídeo da Inspeção</b></p>
+
+| Artefato | Início | Fim |
+| :--- | :---: | :---: |
+| [3.1 Perfil de Usuário](#31-perfil-de-usuario) | [00:13](https://youtu.be/Jt9ZStE8VqY?t=13) | 04:28 |
+| [3.2 Personas](#32-personas) | [04:28](https://youtu.be/Jt9ZStE8VqY?t=268) | 09:16 |
+| [3.3 Cenários](#33-cenarios) | [09:16](https://youtu.be/Jt9ZStE8VqY?t=556) | 13:30 |
+| [3.4 HTA (v2)](#34-hta-v2) | [13:30](https://youtu.be/Jt9ZStE8VqY?t=810) | 17:43 |
+| [3.5 CTT (v2)](#35-ctt-v2) | [17:43](https://youtu.be/Jt9ZStE8VqY?t=1063) | 23:45 |
+| [3.6 Storyboard (v2)](#36-storyboard-v2) | [23:45](https://youtu.be/Jt9ZStE8VqY?t=1425) | 28:12 |
+| [3.7 Planejamento da Avaliação](#37-planejamento-da-avaliacao) | [28:12](https://youtu.be/Jt9ZStE8VqY?t=1692) | 31:47 |
+| [3.8 Planejamento do Relato](#38-planejamento-do-relato) | [31:47](https://youtu.be/Jt9ZStE8VqY?t=1907) | 33:20 |
+| [3.9 Protótipo de Papel (v2)](#39-prototipo-de-papel-v2) | [33:20](https://youtu.be/Jt9ZStE8VqY?t=2000) | 34:23 |
+| [3.10 Protótipo de Alta Fidelidade (v2)](#310-prototipo-de-alta-fidelidade-v2) | [34:23](https://youtu.be/Jt9ZStE8VqY?t=2063) | 35:30 |
+| [3.11 Teste-Piloto](#311-teste-piloto) | [35:30](https://youtu.be/Jt9ZStE8VqY?t=2130) | 37:13 |
+| [3.12 Teste de Usabilidade](#312-teste-de-usabilidade) | [37:13](https://youtu.be/Jt9ZStE8VqY?t=2233) | 38:42 |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir do vídeo da inspeção.</p>
+
+</div>
+
 **Vídeo da inspeção:** [youtu.be/Jt9ZStE8VqY](https://youtu.be/Jt9ZStE8VqY)
 
 <div align="center">
@@ -535,5 +572,6 @@ A Tabela 14 apresenta a aplicação da lista:
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 23/11/2026 | Inspeção de 12 artefatos do Grupo 06 (Grupo -1) com as listas de verificação da Etapa 8 (180 itens). | Daniel da Silva Batista, Arthur Sismene Carvalho e Pedro Rocha Ferreira Lima | — |
 | `1.1` | 29/11/2026 | Inclusão de Leonardo da Silva Lopes Júnior na participação e autoria conjunta da inspeção. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Inclusão das marcações de tempo do vídeo por artefato (Tabela 15 e link no início de cada seção 3), conforme pedido do professor. | Daniel da Silva Batista | — |
 
 </div>
