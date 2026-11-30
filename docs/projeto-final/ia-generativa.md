@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Levantamento do uso de IA a partir das tabelas de contribuição ([Seção 3.1](#31-daniel-da-silva-batista)). |
+| **Arthur Sismene Carvalho** | Redação do relato individual de uso de IA generativa, finalidade e facilidades/dificuldades ([Seção 3.3](#33-arthur-sismene-carvalho)). |
 | **Leonardo da Silva Lopes Júnior** | Redação do relato individual de uso de IA generativa, finalidade e facilidades/dificuldades ([Seção 3.4](#34-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
@@ -51,7 +52,11 @@ Comecei o projeto usando o **Gemini** e depois migrei para o **Claude**.
 
 ### 3.3 Arthur Sismene Carvalho
 
-*(a preencher por Arthur: ferramentas usadas, finalidade, facilidades e dificuldades)*
+Utilizei principalmente o **Claude (Anthropic)** e a plataforma **Lovable**.
+
+- **Uso e Finalidade:** Usei o Claude no apoio à organização e à redação dos artefatos, na estruturação das páginas e no levantamento dos recortes bibliográficos do livro com fonte por página — em especial na Etapa 8, na elaboração dos itens 06–10 das listas de verificação. O Lovable foi empregado na construção do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho-alta-fidelidade.md) da minha tarefa, a partir do protótipo de papel.
+- **Facilidades:** O Claude agilizou a leitura do repositório, a localização dos recortes do livro e a padronização das páginas. O Lovable permitiu colocar um protótipo navegável e publicado em pouco tempo, testável com usuários reais.
+- **Dificuldades:** Com o Claude, foi necessária a conferência humana dos resultados — hiperlinks e âncoras apontando para seções erradas e citações a revisar. No Lovable, no início foi difícil fazer o protótipo gerado seguir o [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md): cores, tipografia e componentes exigiram vários ajustes de prompt.
 
 ### 3.4 Leonardo da Silva Lopes Júnior
 
@@ -73,5 +78,6 @@ Utilizei principalmente o **Gemini** e a plataforma **Lovable**.
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de uso de IA generativa por Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Preenchimento do relato individual de uso de IA generativa por Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
 
 </div>

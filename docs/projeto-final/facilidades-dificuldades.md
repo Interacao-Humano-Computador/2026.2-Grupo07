@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Estruturação da página; cada integrante preenche a própria seção ([Seção 2.1](#21-daniel-da-silva-batista)). |
+| **Arthur Sismene Carvalho** | Redação do relato individual de facilidades e dificuldades ([Seção 2.3](#23-arthur-sismene-carvalho)). |
 | **Leonardo da Silva Lopes Júnior** | Redação do relato individual de facilidades e dificuldades ([Seção 2.4](#24-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
@@ -34,9 +35,9 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 
 ### 2.3 Arthur Sismene Carvalho
 
-**Facilidades:** *(a preencher por Arthur)*
+**Facilidades:** Tive facilidade na parte analítica e de requisitos do projeto — a modelagem das Tarefas 05 e 06 em HTA e CTT (incluindo a TAR-06 como tarefa não suportada), a Análise Documental `DOC-03` (INEP, ABRES e IBGE), com o levantamento da lacuna de estágios do portal, e a construção da Persona 3 e dos Cenários 05 e 06. Também me adaptei rapidamente à plataforma Lovable na construção do protótipo de alta fidelidade e à condução de entrevistas e testes-piloto com usuários.
 
-**Dificuldades:** *(a preencher por Arthur)*
+**Dificuldades:** A maior dificuldade foi o recrutamento de participantes dentro do Perfil 1 para os testes de usabilidade — em algumas sessões só consegui voluntários fora da persona-alvo, o que me obrigou a reduzir a avaliação a um participante e a documentar a ressalva metodológica correspondente. Somaram-se a isso o rigor metodológico da Etapa 8 (elaboração dos itens 06–10 das listas de verificação, com recorte e fonte por página do livro) e a gestão do tempo diante dos prazos sequenciais.
 
 ### 2.4 Leonardo da Silva Lopes Júnior
 
@@ -56,5 +57,6 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
 
 </div>
