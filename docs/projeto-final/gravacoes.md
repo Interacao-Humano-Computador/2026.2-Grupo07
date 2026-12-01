@@ -6,6 +6,8 @@
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese das gravações e das verificações. |
 | **Leonardo da Silva Lopes Júnior** | Inclusão do registro da Inspeção de Fagan e do resultado de verificação da Etapa 8 ([Tabelas 1 e 2](#2-gravacoes-por-etapa)). |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -46,6 +48,7 @@ A Tabela 1 lista as gravações por etapa. As [Atas de Reunião](../planejamento
 | 8 | Inspeção de Fagan — Leonardo | [Página](../verificacao-etapa-8/inspecoes/leonardo-lopes.md) | — | — | — | ✓ |
 | 8 | Inspeção do Grupo 06 (Grupo -1) | [Página](../verificacao-etapa-8/inspecoes/grupo-06.md) | ✓ | ✓ | ✓ | ✓ |
 | 8 | Inspeção do Grupo 08 (Grupo +1) | [Página](../verificacao-etapa-8/inspecoes/grupo-08.md) | ✓ | ✓ | ✓ | ✓ |
+| Final | Apresentação do Projeto Final | [Vídeo](https://youtu.be/y3lgYXwRPbo) | ✓ | ✓ | ✓ | ✓ |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das tabelas de contribuição das páginas de verificação e de apresentação.</p>
 
@@ -91,5 +94,7 @@ Os itens **Incompleto** e **Não** foram tratados como defeitos. Nos artefatos d
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Inclusão da Inspeção de Fagan e do resultado de verificação de Leonardo da Silva Lopes Júnior na Etapa 8, além de sua participação nas inspeções dos Grupos 06 e 08. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima e Arthur Sismene Carvalho |
+| `1.3` | 30/11/2026 | Inclusão da gravação da apresentação final. | Daniel da Silva Batista | — |
 
 </div>

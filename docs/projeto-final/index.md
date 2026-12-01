@@ -5,6 +5,9 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Estruturação da entrega final e do checklist dos itens. |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
+| **Leonardo da Silva Lopes Júnior** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -15,7 +18,7 @@
 
 ## 1. Introdução
 
-O Projeto Final consolida o trabalho do Grupo 07 sobre o reprojeto do portal **PCI Concursos** e atende aos 14 tópicos pedidos no plano de ensino (SALES, 2026). A apresentação final será gravada em vídeo e incluída em [Vídeos das Apresentações](apresentacoes.md).
+O Projeto Final consolida o trabalho do Grupo 07 sobre o reprojeto do portal **PCI Concursos** e atende aos 14 tópicos pedidos no plano de ensino (SALES, 2026). A [apresentação final](https://youtu.be/y3lgYXwRPbo) foi gravada em vídeo pelos quatro integrantes e está em [Vídeos das Apresentações](apresentacoes.md#3-apresentacao-final).
 
 ## 2. Tópicos do Projeto Final
 
@@ -56,5 +59,7 @@ A Tabela 1 indica a página de cada tópico. Os tópicos 6 e 11 têm o mesmo enu
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho e Leonardo da Silva Lopes Júnior |
+| `1.2` | 30/11/2026 | Inclusão do link da apresentação final. | Daniel da Silva Batista | — |
 
 </div>

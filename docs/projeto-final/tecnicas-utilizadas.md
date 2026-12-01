@@ -6,6 +6,8 @@
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese das técnicas e dos integrantes que as usaram. |
 | **Leonardo da Silva Lopes Júnior** | Atualização dos integrantes na técnica de Inspeção de Fagan ([Tabela 1](#2-tecnicas-e-integrantes)). |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -64,5 +66,6 @@ Este artefato atende ao item 7 do Projeto Final (SALES, 2026): as técnicas usad
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Inclusão de Leonardo da Silva Lopes Júnior na técnica de Inspeção de Fagan da Etapa 8. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima e Arthur Sismene Carvalho |
 
 </div>

@@ -6,6 +6,8 @@
 | :--- | :--- |
 | **Daniel da Silva Batista** | Geração da matriz de contribuições a partir das tabelas de contribuição dos artefatos. |
 | **Leonardo da Silva Lopes Júnior** | Atualização das contribuições individuais da Etapa 8 e dos totais gerais ([Tabelas 1 e 9](#1-introducao)). |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -247,5 +249,6 @@ A matriz foi montada a partir da **Tabela de Contribuição** de cada artefato. 
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Atualização das contribuições da Etapa 8 (atribuição de elaboração das 12 listas de verificação, Ficha de Inspeção, verificações dos Grupos 06 e 08 para Leonardo Lopes) e ajuste do somatório geral para 45 documentos. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima e Arthur Sismene Carvalho |
 
 </div>

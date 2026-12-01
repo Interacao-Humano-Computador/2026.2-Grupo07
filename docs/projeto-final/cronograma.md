@@ -6,6 +6,8 @@
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese do cronograma planejado e executado e dos recursos. |
 | **Leonardo da Silva Lopes Júnior** | Atualização do quantitativo de atividades executadas da Etapa 8 ([Tabela 1](#2-cronograma-planejado-e-executado)). |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -60,5 +62,6 @@ Os recursos humanos foram os quatro integrantes, apresentados em [Equipe](../pla
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Atualização da quantidade de atividades executadas da Etapa 8 para 6 (incluindo a inspeção de Leonardo Lopes). | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima e Arthur Sismene Carvalho |
 
 </div>

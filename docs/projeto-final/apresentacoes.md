@@ -5,6 +5,9 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Redação da síntese dos vídeos das apresentações. |
+| **Pedro Rocha Ferreira Lima** | Revisão do conteúdo da página. |
+| **Arthur Sismene Carvalho** | Revisão do conteúdo da página. |
+| **Leonardo da Silva Lopes Júnior** | Revisão do conteúdo da página. |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
@@ -35,7 +38,7 @@ Este artefato atende ao item 12 do Projeto Final (SALES, 2026) e lista os vídeo
 | 7 | [Apresentação 7 — Daniel](../apresentacao/apresentacao-7/daniel-batista.md) | ✓ | — | — | — |
 | 7 | [Apresentação 7 — Leonardo](../apresentacao/apresentacao-7/leonardo-lopes.md) | — | — | — | ✓ |
 | 7 | [Apresentação 7 — Pedro](../apresentacao/apresentacao-7/pedro-rocha.md) | — | ✓ | — | — |
-| Final | *(a gravar)* | ✓ | ✓ | ✓ | ✓ |
+| Final | [Apresentação Final](https://youtu.be/y3lgYXwRPbo) | ✓ | ✓ | ✓ | ✓ |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026), a partir das tabelas de contribuição das páginas de apresentação.</p>
 
@@ -45,7 +48,13 @@ As Etapas 2 e 8 não têm página de apresentação no repositório: na Etapa 8,
 
 ## 3. Apresentação Final
 
-**Vídeo da apresentação final:** *(a gravar)*
+**Vídeo da apresentação final:** [youtu.be/y3lgYXwRPbo](https://youtu.be/y3lgYXwRPbo) (21min03s, com os quatro integrantes)
+
+<div align="center">
+
+<iframe width="720" height="405" src="https://www.youtube.com/embed/y3lgYXwRPbo" title="Apresentação Projeto Final - Grupo 07" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="border: 1px solid #d0d7de; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 16px auto; display: block;"></iframe>
+
+</div>
 
 ## 4. Referências Bibliográficas
 
@@ -58,5 +67,7 @@ As Etapas 2 e 8 não têm página de apresentação no repositório: na Etapa 8,
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
+| `1.1` | 30/11/2026 | Revisão do conteúdo da página e inclusão dos revisores na Tabela de Contribuição. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho e Leonardo da Silva Lopes Júnior |
+| `1.2` | 30/11/2026 | Inclusão do vídeo da apresentação final. | Daniel da Silva Batista | — |
 
 </div>
