@@ -5,7 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Estruturação da Etapa 8, descrição do método de inspeção de Fagan e planejamento da verificação (escopo, papéis, composição das listas e cronograma) ([Método de Inspeção de Fagan](#2-metodo-de-inspecao-de-fagan)). |
-| **Arthur Sismene Carvalho** | Elaboração dos itens 06 a 10 das 5 listas v2 (HTA, CTT, Storyboard, Protótipo de Papel e Protótipo de Alta Fidelidade); recortes do livro a inserir ([Composição das Listas de Verificação](#31-composicao-das-listas-de-verificacao)). |
+| **Arthur Sismene Carvalho** | Elaboração dos itens 06 a 10 das 12 listas de verificação, com os recortes do livro ([Composição das Listas de Verificação](#31-composicao-das-listas-de-verificacao)). |
 | **Pedro Rocha Ferreira Lima** | Elaboração dos itens 11 a 15 das 12 listas de verificação ([Composição das Listas de Verificação](#31-composicao-das-listas-de-verificacao)). |
 | **Leonardo da Silva Lopes Júnior** | Validação metodológica e consolidação das 12 listas de verificação, condução da inspeção de Fagan sobre os 12 artefatos de autoria de Daniel da Silva Batista, participação nas inspeções dos Grupos 06 e 08 e elaboração da respectiva ficha de inspeção ([Fichas de Inspeção](#34-fichas-de-inspecao)). |
 | **Claude (Anthropic)** | Apoio na organização da página (conforme Política de IA). |
@@ -140,5 +140,6 @@ A Tabela 3 apresenta o cronograma da verificação:
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 21/11/2026 | Criação da página da Etapa 8: método de inspeção de Fagan, planejamento da verificação e catálogo das listas de verificação. | Daniel da Silva Batista | — |
 | `1.1` | 24/11/2026 | Inclusão das fichas de inspeção de Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior e atualização das contribuições. | Leonardo da Silva Lopes Júnior | — |
+| `1.2` | 30/11/2026 | Atualização da contribuição de Arthur Sismene Carvalho: itens 06–10 das 12 listas, com os recortes do livro. | Arthur Sismene Carvalho | — |
 
 </div>

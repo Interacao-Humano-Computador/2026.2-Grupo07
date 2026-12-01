@@ -55,7 +55,7 @@ A Tabela 1 consolida os 15 itens de verificação da Lista de Verificação de P
 | **RL-06** | O planejamento prevê que o relato registre os dados de cada participante individualmente (e não apenas médias ou totais agregados), para que seja possível identificar padrões e exceções entre os participantes? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 303) |
 | **RL-07** | O planejamento prevê que o relato apresente o perfil de cada participante, para que o leitor possa verificar se ele é representativo do perfil de usuário alvo do sistema? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 303) |
 | **RL-08** | O planejamento prevê que o relato apresente a interpretação dos avaliadores sobre os dados — o que eles significam para a qualidade do artefato — e não apenas os números e observações brutas? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 303) |
-| **RL-09** | O planejamento prevê que o relato apresente os problemas encontrados com indicação de gravidade — crítico (impede a tarefa), grave (causa grande dificuldade) ou leve (causa pequeno incômodo) — para orientar as decisões de reprojeto? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 303) |
+| **RL-09** | O planejamento prevê que o relato apresente os problemas encontrados com indicação de gravidade — crítico (impede a tarefa), grave (causa grande dificuldade) ou leve (causa pequeno incômodo) — para orientar as decisões de reprojeto? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 308) |
 | **RL-10** | O planejamento prevê que o relato registre evidências concretas — como citações dos participantes ou descrições de comportamento observado — que fundamentem cada problema identificado? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 303) |
 | **RL-11** | O planejamento prevê que o relato retome cada pergunta da avaliação, dizendo se ela foi respondida ou por que não foi? | Pedro Rocha Ferreira Lima | BARBOSA et al. (2021, p. 303) |
 | **RL-12** | O planejamento prevê ressalvas sobre o alcance dos resultados (por exemplo, que eles apontam tendências e não certezas)? | Pedro Rocha Ferreira Lima | BARBOSA et al. (2021, p. 303) |
@@ -321,7 +321,7 @@ A Tabela 10 apresenta o item RL-09:
 | :--- | :--- |
 | **Pergunta** | O planejamento prevê que o relato apresente os problemas encontrados com indicação de gravidade — crítico (impede a tarefa), grave (causa grande dificuldade) ou leve (causa pequeno incômodo) — para orientar as decisões de reprojeto? |
 | **Autor** | Arthur Sismene Carvalho |
-| **Fonte** | BARBOSA et al. (2021, p. 303) |
+| **Fonte** | BARBOSA et al. (2021, p. 308) |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 
@@ -335,7 +335,7 @@ A Figura 9 reproduz o trecho do livro que fundamenta o item RL-09:
 
 <img src="../../../assets/images/verificacao-etapa-8-sismene/rl-09.png" alt="Trecho do livro que fundamenta o item RL-09" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
 
-<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 303).</p>
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 308).</p>
 
 </div>
 
@@ -351,7 +351,7 @@ A Tabela 11 apresenta o item RL-10:
 | :--- | :--- |
 | **Pergunta** | O planejamento prevê que o relato registre evidências concretas — como citações dos participantes ou descrições de comportamento observado — que fundamentem cada problema identificado? |
 | **Autor** | Arthur Sismene Carvalho |
-| **Fonte** | BARBOSA et al. (2021, p. 303) |
+| **Fonte** | BARBOSA et al. (2021, p. 326) |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 
@@ -365,7 +365,7 @@ A Figura 10 reproduz o trecho do livro que fundamenta o item RL-10:
 
 <img src="../../../assets/images/verificacao-etapa-8-sismene/rl-10.png" alt="Trecho do livro que fundamenta o item RL-10" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
 
-<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 303).</p>
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 326).</p>
 
 </div>
 
@@ -535,4 +535,5 @@ A Figura 15 reproduz o trecho do livro que fundamenta o item RL-15:
 | `1.1` | 22/11/2026 | Adição dos itens RL-06 a RL-10: perguntas de verificação, fontes e recortes do livro. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens RL-11 a RL-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
 | `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
+| `1.4` | 30/11/2026 | Correção dos recortes dos itens RL-09 e RL-10, que não condiziam com a pergunta, e atualização das fontes: RL-09 → BARBOSA et al. (2021, p. 308), escala de severidade (Subseção 12.1.1); RL-10 → p. 326, análise qualitativa das evidências (Subseção 12.2.1). | Arthur Sismene Carvalho | — |
 </div>

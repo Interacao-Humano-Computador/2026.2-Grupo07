@@ -52,7 +52,7 @@ A Tabela 1 consolida os 15 itens de verificação da Lista de Verificação de P
 | **PP-03** | Durante as sessões, uma pessoa da equipe simulou o sistema (trocando as folhas e as peças de papel a cada ação do participante, sem orientá-lo) enquanto outra pessoa apenas observava e anotava os problemas? | Daniel da Silva Batista | BARBOSA et al. (2021, p. 340) |
 | **PP-04** | O relato lista os problemas encontrados em cada sessão e as correções simples feitas no protótipo antes da sessão seguinte? | Daniel da Silva Batista | BARBOSA et al. (2021, p. 342) |
 | **PP-05** | Os problemas que não foram corrigidos estão priorizados pela gravidade (o quanto atrapalharam a tarefa) e pela frequência (quantos participantes tiveram o problema), com uma sugestão de correção para cada um? | Daniel da Silva Batista | BARBOSA et al. (2021, p. 342) |
-| **PP-06** | Os elementos interativos do protótipo (campos, botões e caixas de seleção) deixam claro, pela aparência, o que a pessoa pode fazer com cada um (a forma do elemento sugere a ação)? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 341) |
+| **PP-06** | Os elementos interativos do protótipo (campos, botões e caixas de seleção) deixam claro, pela aparência, o que a pessoa pode fazer com cada um (a forma do elemento sugere a ação)? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 40) |
 | **PP-07** | A sequência de telas em papel cobre o fluxo completo das tarefas principais do projeto, do início ao fim (por exemplo, da busca à exportação), sem telas faltando? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 340) |
 | **PP-08** | O protótipo foi construído de forma que a interface se comunique sozinha — tudo o que o usuário precisa saber para completar as tarefas está representado nas telas, sem que o avaliador precise dar explicações durante a sessão? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 341) |
 | **PP-09** | Os participantes das sessões têm o perfil do público-alvo do sistema e não fizeram parte da criação do protótipo? | Arthur Sismene Carvalho | BARBOSA et al. (2021, p. 340) |
@@ -236,7 +236,7 @@ A Tabela 7 apresenta o item PP-06:
 | :--- | :--- |
 | **Pergunta** | Os elementos interativos do protótipo (campos, botões e caixas de seleção) deixam claro, pela aparência, o que a pessoa pode fazer com cada um (a forma do elemento sugere a ação)? |
 | **Autor** | Arthur Sismene Carvalho |
-| **Fonte** | BARBOSA et al. (2021, p. 341) |
+| **Fonte** | BARBOSA et al. (2021, p. 40) |
 | **Origem na v1** | Item 2 |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
@@ -251,7 +251,7 @@ A Figura 6 reproduz o trecho do livro que fundamenta o item PP-06:
 
 <img src="../../../assets/images/verificacao-etapa-8-sismene/pp-06.png" alt="Trecho do livro que fundamenta o item PP-06" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
 
-<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 341).</p>
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 40).</p>
 
 </div>
 
@@ -582,5 +582,6 @@ As listas v1 eram as autoinspeções feitas em cada relato individual, baseadas 
 | `1.1` | 22/11/2026 | Elaboração dos itens PP-06 a PP-10 (autoinspeção itens 2, 3 e 5 + dois itens complementares); recortes do livro adicionados. | Arthur Sismene Carvalho | — |
 | `1.2` | 22/11/2026 | Elaboração dos itens PP-11 a PP-15, com fonte por página e recorte do livro. | Pedro Rocha Ferreira Lima | — |
 | `1.3` | 29/11/2026 | Validação metodológica dos critérios, conferência bibliográfica e consolidação da lista para inspeção de Fagan. | Leonardo da Silva Lopes Júnior | — |
+| `1.4` | 30/11/2026 | Correção do recorte do item PP-06, que não condizia com a pergunta, e atualização da fonte para a Subseção 3.1.3 (Affordance): BARBOSA et al. (2021, p. 40). | Arthur Sismene Carvalho | — |
 
 </div>
