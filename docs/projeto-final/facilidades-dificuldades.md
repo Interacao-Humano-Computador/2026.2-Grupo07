@@ -24,9 +24,9 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 
 ### 2.1 Daniel da Silva Batista
 
-**Facilidades:** Depois que a equipe pegou o ritmo das entregas, consegui me adequar bem à organização do tempo e manter a regularidade nas etapas seguintes.
+**Facilidades:** Depois que a equipe pegou o ritmo das entregas, consegui me adequar bem à organização do tempo e manter a regularidade nas etapas seguintes. Tive facilidade na parte de planejamento e organização do projeto, como o [Planejamento do Projeto](../planejamento/planejamento-do-projeto.md), o [Cronograma](../planejamento/cronograma.md) e o [Processo de Design](../planejamento/processo-de-design.md) da Etapa 1, e depois no planejamento da [inspeção de Fagan](../verificacao-etapa-8/index.md) da Etapa 8. Também consegui conduzir bem as sessões com usuários reais: a [entrevista USR-01](../analise-de-requisitos/perfil-de-usuario.md#7-registro-e-comprovacao-das-entrevistas-gravadas), as sessões do [protótipo de papel](../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-prototipo-papel.md) e o teste-piloto e as três sessões presenciais do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-alta-fidelidade.md).
 
-**Dificuldades:** A maior dificuldade foi a adequação do tempo, principalmente no início, quando a equipe ainda estava pegando o ritmo. Recrutar usuários para as entrevistas exigiu organização, e tive dificuldade na gestão do tempo entre as atividades até me adaptar.
+**Dificuldades:** A maior dificuldade foi a adequação do tempo, principalmente no início, quando a equipe ainda estava pegando o ritmo das entregas e eu ainda estava aprendendo a dividir o tempo entre as atividades. Recrutar usuários dentro do Perfil 1 (Candidato/Concurseiro) para as entrevistas e os testes também exigiu organização, porque era preciso encontrar participantes disponíveis e fora do círculo próximo. Nas sessões, acumulei os papéis de moderador e anotador, o que exigiu atenção redobrada. Na modelagem da [HTA](../analise-de-requisitos/analise-de-tarefas/hta.md) e da [CTT](../analise-de-requisitos/analise-de-tarefas/ctt.md), a primeira versão do diagrama não seguia a notação do livro e precisou ser refeita depois da recomendação do professor.
 
 ### 2.2 Pedro Rocha Ferreira Lima
 
@@ -60,5 +60,6 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 | `1.2` | 30/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
 | `1.3` | 30/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Pedro Rocha Ferreira Lima. | Pedro Rocha Ferreira Lima | — |
+| `1.4` | 30/11/2026 | Ampliação do relato individual de facilidades e dificuldades de Daniel da Silva Batista. | Daniel da Silva Batista | — |
 
 </div>

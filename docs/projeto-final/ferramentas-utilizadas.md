@@ -32,7 +32,6 @@ Este artefato atende aos itens 6 e 11 do Projeto Final, que têm o mesmo enuncia
 | **Microsoft Teams** | 1 a 8 | Reuniões síncronas e gravação de sessões remotas | [Atas](../planejamento/ata-reuniao.md), [Teste-Piloto](../design-avaliacao-desenvolvimento/teste-piloto.md), entrevistas |
 | **Google Workspace** | 1 a 8 | Edição colaborativa de rascunhos e formulários | Rascunhos dos artefatos |
 | **Mermaid** | 2 e 5 | Diagramas de HTA e CTT dentro das páginas | [HTA](../analise-de-requisitos/analise-de-tarefas/hta.md), [CTT](../analise-de-requisitos/analise-de-tarefas/ctt.md), relatos do Nível 1 |
-| **Papel, caneta e post-its** | 5 e 6 | Protótipos de papel e peças móveis | Relatos do protótipo de papel |
 | **Lovable** | 6 e 7 | Construção dos protótipos interativos de alta fidelidade | Relatos do protótipo de alta fidelidade |
 | **YouTube** | 1 e 3 a 8 | Publicação dos vídeos de apresentação, verificação, sessões e inspeção | [Vídeos das Apresentações](apresentacoes.md), [Gravações](gravacoes.md) |
 | **PyMuPDF** | 8 | Recortes das páginas do livro usados como fonte dos itens das listas de verificação | [Listas da Etapa 8](../verificacao-etapa-8/index.md) |
