@@ -417,13 +417,14 @@ Seguindo a escala de severidade de Nielsen (1993), cada oportunidade de reprojet
 
 <div align="center" markdown="1">
 
-| Versão | Data | Descrição | Autor(es) | Revisor(es) |
-| :---: | :---: | :--- | :---: | :---: |
-| `1.0` | 03/11/2026 | Criação da página: escopo individual, autoinspeção analítica e estrutura do relato dos resultados. | Arthur Sismene Carvalho | *(a preencher)* |
-| `1.1` | 03/11/2026 | Inclusão das fotografias do protótipo de papel executado, descrição das quatro peças móveis e registro do cuidado de condução decorrente do formato em folha única. | Arthur Sismene Carvalho | *(a preencher)* |
-| `1.2` | 03/11/2026 | Padronização visual conforme as demais páginas do projeto; redução da avaliação a um participante (Sessão S03); preenchimento do teste-piloto, do desempenho nas tarefas, da síntese de confronto (Tabela 9) e do cronograma de reprojeto (Tabela 10). | Arthur Sismene Carvalho | *(a preencher)* |
-| `1.3` | 03/11/2026 | Inclusão dos registros audiovisuais do teste-piloto e da sessão S03 (players incorporados) e consolidação dos resultados reais da entrevista — Tabela 8, síntese pós-teste e revisão das oportunidades/validações (Tabelas 9 e 10) com base na transcrição, com destaque ao equívoco de leitura da cor vermelha. | Arthur Sismene Carvalho | *(a preencher)* |
-| `1.4` | 04/11/2026 as 00:30 | Identificação do participante real (Marcos, 59 anos, trabalhador) e registro transparente de que está fora do Perfil 1 / da persona PER-03, com a ressalva metodológica correspondente (Seção 6.7). | Arthur Sismene Carvalho | *(a preencher)* |
+| Versão | Data | Descrição | Autor(es) |
+| :---: | :---: | :--- | :---: |
+| `1.0` | 03/11/2026 | Criação da página: escopo individual, autoinspeção analítica e estrutura do relato dos resultados. | Arthur Sismene Carvalho |
+| `1.1` | 03/11/2026 | Inclusão das fotografias do protótipo de papel executado, descrição das quatro peças móveis e registro do cuidado de condução decorrente do formato em folha única. | Arthur Sismene Carvalho |
+| `1.2` | 03/11/2026 | Padronização visual conforme as demais páginas do projeto; redução da avaliação a um participante (Sessão S03); preenchimento do teste-piloto, do desempenho nas tarefas, da síntese de confronto (Tabela 9) e do cronograma de reprojeto (Tabela 10). | Arthur Sismene Carvalho |
+| `1.3` | 03/11/2026 | Inclusão dos registros audiovisuais do teste-piloto e da sessão S03 (players incorporados) e consolidação dos resultados reais da entrevista — Tabela 8, síntese pós-teste e revisão das oportunidades/validações (Tabelas 9 e 10) com base na transcrição, com destaque ao equívoco de leitura da cor vermelha. | Arthur Sismene Carvalho |
+| `1.4` | 04/11/2026 as 00:30 | Identificação do participante real (Marcos, 59 anos, trabalhador) e registro transparente de que está fora do Perfil 1 / da persona PER-03, com a ressalva metodológica correspondente (Seção 6.7). | Arthur Sismene Carvalho |
+| `1.5` | 30/11/2026 | Padronização do histórico conforme o padrão do grupo: remoção da coluna de revisor. | Arthur Sismene Carvalho |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 
