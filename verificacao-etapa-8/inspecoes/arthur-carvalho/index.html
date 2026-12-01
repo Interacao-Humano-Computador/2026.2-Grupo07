@@ -1,0 +1,6281 @@
+
+<!doctype html>
+<html lang="pt" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentação do projeto da disciplina de Interação Humano-Computador (FGA-UnB) - Análise e Reprojeto do PCI Concursos">
+      
+      
+        <meta name="author" content="Equipe Grupo 07 - IHC">
+      
+      
+        <link rel="canonical" href="https://Interacao-Humano-Computador.github.io/2026.2-Grupo07/verificacao-etapa-8/inspecoes/arthur-carvalho/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+    
+    
+      
+        <title>Arthur carvalho - IHC - PCI Concursos</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <script>
+    // Intercept attachShadow BEFORE bundle runs to keep shadowRoot open
+    (function() {
+      var orig = Element.prototype.attachShadow;
+      Element.prototype.attachShadow = function(init) {
+        if (init && init.mode === 'closed') {
+          init.mode = 'open';
+        }
+        return orig.call(this, init);
+      };
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#inspecao-arthur-sismene-carvalho" class="md-skip">
+          Pular para conteúdo
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabeçalho">
+    <a href="../../.." title="IHC - PCI Concursos" class="md-header__button md-logo" aria-label="IHC - PCI Concursos" data-md-component="logo">
+      
+  <img src="../../../assets/images/pci_logo_white.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IHC - PCI Concursos
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Arthur carvalho
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="red"  aria-label="Mudar para o Modo Escuro (Alto Contraste)"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Mudar para o Modo Escuro (Alto Contraste)" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 6H7c-3.31 0-6 2.69-6 6s2.69 6 6 6h10c3.31 0 6-2.69 6-6s-2.69-6-6-6m0 10H7c-2.21 0-4-1.79-4-4s1.79-4 4-4h10c2.21 0 4 1.79 4 4s-1.79 4-4 4M7 9c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="red"  aria-label="Mudar para o Modo Claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Mudar para o Modo Claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 7H7a5 5 0 0 0-5 5 5 5 0 0 0 5 5h10a5 5 0 0 0 5-5 5 5 0 0 0-5-5m0 8a3 3 0 0 1-3-3 3 3 0 0 1 3-3 3 3 0 0 1 3 3 3 3 0 0 1-3 3"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Buscar" placeholder="Buscar" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Pesquisar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpar" aria-label="Limpar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando busca
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Abas" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Início
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../planejamento/membros/" class="md-tabs__link">
+          
+  
+  
+  Planejamento
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../analise-de-requisitos/aspectos-eticos/" class="md-tabs__link">
+          
+  
+  
+  Análise de Requisitos
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../design-avaliacao-desenvolvimento/caracteristicas-da-plataforma/" class="md-tabs__link">
+          
+  
+  
+  Design e Avaliação
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../design-avaliacao-desenvolvimento/planejamento-avaliacao-analise-de-tarefas/" class="md-tabs__link">
+          
+  
+  
+  Desenvolvimento
+
+        </a>
+      </li>
+    
+  
+
+    
+  
+
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../apresentacao/grupo-08/" class="md-tabs__link">
+          
+  
+  
+  Verificação
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../apresentacao/apresentacao-1/" class="md-tabs__link">
+          
+  
+  
+  Apresentações
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../projeto-final/" class="md-tabs__link">
+          
+  
+  
+  Projeto Final
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navegação" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IHC - PCI Concursos" class="md-nav__button md-logo" aria-label="IHC - PCI Concursos" data-md-component="logo">
+      
+  <img src="../../../assets/images/pci_logo_white.png" alt="logo">
+
+    </a>
+    IHC - PCI Concursos
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Início
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Planejamento
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/membros/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Equipe
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/planejamento-do-projeto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Projeto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/heatmap/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Heatmap de Disponibilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/ferramentas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ferramentas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/cronograma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cronograma
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/processo-de-design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Processo de Design
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/sites-avaliados/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sites Avaliados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/site-escolhido/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Site Selecionado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../planejamento/ata-reuniao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Atas de Reunião
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análise de Requisitos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Análise de Requisitos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/aspectos-eticos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Aspectos Éticos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/perfil-de-usuario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Perfil do Usuário
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/personas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Personas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/cenarios/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cenários
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análise de Tarefas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Análise de Tarefas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/analise-de-tarefas/hta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HTA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/analise-de-tarefas/ctt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CTT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design e Avaliação
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Design e Avaliação
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Princípios e Metas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Princípios e Metas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/caracteristicas-da-plataforma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Características da Plataforma
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../analise-de-requisitos/principios-gerais-de-projeto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Princípios Gerais de Projeto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/guia-de-estilo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guia de Estilo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/metas-de-usabilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Metas de Usabilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Desenvolvimento
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Desenvolvimento
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_1" id="__nav_5_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nível 1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nível 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_1_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_1_1" id="__nav_5_1_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análise de Tarefas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Análise de Tarefas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/planejamento-avaliacao-analise-de-tarefas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento da Avaliação da Análise de Tarefas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/resultado-analise-de-tarefas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Relato da Análise de Tarefas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_1_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_1_2" id="__nav_5_1_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Storyboard
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Storyboard
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../avaliacao/planejamento-avaliacao-storyboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento da Avaliação do Storyboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/planejamento-relato-resultados-storyboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Relato dos Resultados do Storyboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/teste-piloto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento e Execução do Teste-Piloto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/listas-verificacao-etapa-4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Listas de Verificação para Inspeção
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_1_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_1_5" id="__nav_5_1_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relato dos Resultados do Storyboard e da Análise de Tarefas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_1_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_1_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Relato dos Resultados do Storyboard e da Análise de Tarefas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/daniel-batista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arthur Sismene Carvalho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leonardo da Silva Lopes Júnior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nível 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nível 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_1" id="__nav_5_2_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protótipo de Papel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_2_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Protótipo de Papel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/planejamento-avaliacao-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento da Avaliação do Protótipo de Papel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/planejamento-relato-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Relato dos Resultados do Protótipo de Papel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_2_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2_1_3" id="__nav_5_2_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relato dos Resultados do Protótipo de Papel (Individual)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_2_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Relato dos Resultados do Protótipo de Papel (Individual)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arthur Sismene Carvalho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leonardo da Silva Lopes Júnior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Nível 3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Nível 3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3_1" id="__nav_5_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protótipo de Alta Fidelidade
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_5_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Protótipo de Alta Fidelidade
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/planejamento-avaliacao-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento da Avaliação do Protótipo de Alta Fidelidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/planejamento-relato-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Relato dos Resultados da Avaliação do Protótipo de Alta Fidelidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5_3_1_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3_1_3" id="__nav_5_3_1_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Relato dos Resultados do Protótipo de Alta Fidelidade (Individual)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="4" aria-labelledby="__nav_5_3_1_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3_1_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Relato dos Resultados do Protótipo de Alta Fidelidade (Individual)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arthur Sismene Carvalho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leonardo da Silva Lopes Júnior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verificação
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Verificação
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/grupo-08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 1 – Grupo 08 (Grupo +1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/grupo-06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 2 – Grupo 06 (Grupo -1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/verificacao-etapa-3-grupo-07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 3 – Grupo 07 (Autoavaliação)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/verificacao-etapa-3-grupo-08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 3 – Grupo 08 (Grupo +1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/verificacao-etapa-4-grupo-07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 4 – Grupo 07 (Autoavaliação)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/verificacao-etapa-4-grupo-06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 4 – Grupo 06 (Grupo -1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/verificacao-etapa-6-grupo-05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 6 – Grupo 05
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../grupo-06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 8 – Grupo 06 (Grupo -1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../grupo-08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 8 – Grupo 08 (Grupo +1)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_10" id="__nav_6_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Etapa 8 – Inspeção de Fagan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Etapa 8 – Inspeção de Fagan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Método e Planejamento
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_10_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_10_2" id="__nav_6_10_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Listas de Verificação
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_10_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_10_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Listas de Verificação
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/hta-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HTA (v2)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/ctt-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CTT (v2)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/storyboard-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Storyboard (v2)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/prototipo-papel-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protótipo de Papel (v2)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/prototipo-alta-fidelidade-v2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protótipo de Alta Fidelidade (v2)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/planejamento-avaliacao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento da Avaliação
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/planejamento-relato/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Planejamento do Relato
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/teste-piloto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teste-Piloto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/teste-usabilidade/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Teste de Usabilidade
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/perfil-usuario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Perfil de Usuário
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/personas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Personas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../listas/cenarios/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cenários
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6_10_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_10_3" id="__nav_6_10_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inspeções
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_6_10_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_10_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Inspeções
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../daniel-batista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pedro-rocha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../leonardo-lopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leonardo da Silva Lopes Júnior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentações
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apresentações
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_4" id="__nav_7_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 5
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apresentação 5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-5/arthur-carvalho/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Arthur Sismene Carvalho
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-5/daniel-batista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-5/pedro-rocha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_5" id="__nav_7_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 6
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apresentação 6
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-6/daniel-batista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_6" id="__nav_7_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apresentação 7
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apresentação 7
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-7/daniel-batista/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Daniel da Silva Batista
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-7/leonardo-lopes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Leonardo da Silva Lopes Júnior
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../apresentacao/apresentacao-7/pedro-rocha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pedro Rocha Ferreira Lima
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Projeto Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Projeto Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visão Geral
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/site-selecionado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Site Selecionado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/ciclo-de-vida/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Ciclo de Vida Utilizado
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/cronograma/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Planejamento dos Recursos e das Entregas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/execucao-projeto/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Execução do Projeto
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/resultados-execucao/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Resultados Alcançados
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/ferramentas-utilizadas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6 e 11. Ferramentas Utilizadas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/tecnicas-utilizadas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Técnicas Utilizadas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/contribuicoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Contribuições por Integrante
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/avaliacoes-prototipos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Avaliações dos Protótipos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/gravacoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Gravações de Verificações, Reuniões e Apresentações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/apresentacoes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Vídeos das Apresentações
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/facilidades-dificuldades/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Facilidades e Dificuldades
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../projeto-final/ia-generativa/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Ferramentas de IA Generativa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Índice">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Índice
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-planejamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Planejamento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-visao-geral" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Visão Geral
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-preparacao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Preparação
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-inspecao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Inspeção
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Inspeção">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-perfil-do-usuario" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Perfil do Usuário
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-persona-per-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 Persona PER-04
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43-cenarios-cen-07-e-cen-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 Cenários CEN-07 e CEN-08
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-hta-das-tar-07-e-tar-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 HTA das TAR-07 e TAR-08
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#45-ctt-das-tar-07-e-tar-08" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5 CTT das TAR-07 e TAR-08
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#46-storyboard-sb-04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6 Storyboard SB-04
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#47-relato-do-prototipo-de-papel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7 Relato do Protótipo de Papel
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#48-relato-do-prototipo-de-alta-fidelidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8 Relato do Protótipo de Alta Fidelidade
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#49-teste-piloto-relato-do-prototipo-de-alta-fidelidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9 Teste-Piloto (Relato do Protótipo de Alta Fidelidade)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#410-teste-de-usabilidade-relato-do-prototipo-de-alta-fidelidade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10 Teste de Usabilidade (Relato do Protótipo de Alta Fidelidade)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#411-sintese-da-inspecao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11 Síntese da Inspeção
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-correcao" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Correção
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-acompanhamento" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Acompanhamento
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-referencias-bibliograficas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Referências Bibliográficas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-historico-de-versoes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Histórico de Versões
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div align="center">
+<p align="center"><b>Tabela de Contribuição</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Membro</th>
+<th style="text-align: left;">Contribuição</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Arthur Sismene Carvalho</strong></td>
+<td style="text-align: left;">Inspetor: aplicação das listas de verificação aos artefatos de Leonardo da Silva Lopes Júnior, registro das respostas, das evidências e dos defeitos (<a href="#1-planejamento">Planejamento</a>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Leonardo da Silva Lopes Júnior</strong></td>
+<td style="text-align: left;">Autor dos artefatos inspecionados; responsável pela correção dos defeitos (passo 5) (<a href="#5-correcao">Correção</a>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Claude (Anthropic)</strong></td>
+<td style="text-align: left;">Apoio na leitura dos artefatos e na organização da ficha (conforme Política de IA).</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h1 id="inspecao-arthur-sismene-carvalho">Inspeção — Arthur Sismene Carvalho</h1>
+<p>Esta ficha registra a inspeção feita por Arthur Sismene Carvalho sobre os <strong>artefatos de autoria de Leonardo da Silva Lopes Júnior</strong>, conduzida segundo os seis passos do método de inspeção de Fagan (FAGAN, 1976) descritos na <a href="../../">página da Etapa 8</a>. Foram aplicados todos os itens de cada lista: 01 a 05 (Daniel da Silva Batista), 06 a 10 (Arthur Sismene Carvalho) e 11 a 15 (Pedro Rocha Ferreira Lima).</p>
+<h2 id="1-planejamento">1. Planejamento</h2>
+<p>A Tabela 1 apresenta os dados da inspeção:</p>
+<div align="center">
+<p align="center"><b>Tabela 1: Dados da Inspeção</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Campo</th>
+<th style="text-align: left;">Registro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Autor dos artefatos</strong></td>
+<td style="text-align: left;">Leonardo da Silva Lopes Júnior</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Inspetor</strong></td>
+<td style="text-align: left;">Arthur Sismene Carvalho</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Data da inspeção</strong></td>
+<td style="text-align: left;">30/11/2026</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Versão inspecionada</strong></td>
+<td style="text-align: left;">GitHub Pages publicado a partir do commit <code>69fddf5</code> da branch <code>main</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Critério de entrada</strong></td>
+<td style="text-align: left;">Artefato publicado no GitHub Pages e lista de verificação correspondente disponível</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<p>A Tabela 2 apresenta os artefatos inspecionados e a lista de verificação aplicada a cada um. Nos documentos coletivos, a inspeção recai sobre a parte de autoria do Leonardo. As listas de Teste-Piloto e de Teste de Usabilidade foram aplicadas ao relato de alta fidelidade, onde o piloto e as sessões foram executados e registrados.</p>
+<div align="center">
+<p align="center"><b>Tabela 2: Artefatos Inspecionados e Listas Aplicadas</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Nº</th>
+<th style="text-align: left;">Artefato (parte de autoria do Leonardo)</th>
+<th style="text-align: left;">Lista de verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><a href="../../../analise-de-requisitos/perfil-de-usuario/#54-analise-documental-04-responsavel-leonardo-da-silva-lopes-junior">Perfil do Usuário</a> — Análise Documental DOC-04</td>
+<td style="text-align: left;"><a href="../../listas/perfil-usuario/">Perfil de Usuário</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><a href="../../../analise-de-requisitos/personas/#44-persona-4-renata-cristina-freitas-responsavel-leonardo-da-silva-lopes-junior">Personas</a> — PER-04 (Renata Cristina Freitas)</td>
+<td style="text-align: left;"><a href="../../listas/personas/">Personas</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><a href="../../../analise-de-requisitos/cenarios/#47-cenario-07-acesso-rapido-a-videoaulas-de-disciplinas-basicas-no-intervalo-de-almoco-cen-07">Cenários</a> — CEN-07 e CEN-08</td>
+<td style="text-align: left;"><a href="../../listas/cenarios/">Cenários</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><a href="../../../analise-de-requisitos/analise-de-tarefas/hta/#61-tarefa-07-acessar-videoaulas-e-dicas-didaticas-de-disciplinas-tar-07">HTA</a> — TAR-07 e TAR-08</td>
+<td style="text-align: left;"><a href="../../listas/hta-v2/">HTA v2</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><a href="../../../analise-de-requisitos/analise-de-tarefas/ctt/#61-tarefa-07-acessar-videoaulas-e-dicas-didaticas-de-disciplinas-tar-07">CTT</a> — TAR-07 e TAR-08</td>
+<td style="text-align: left;"><a href="../../listas/ctt-v2/">CTT v2</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes/#2-storyboard-individual-sb-04">Storyboard SB-04</a></td>
+<td style="text-align: left;"><a href="../../listas/storyboard-v2/">Storyboard v2</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: left;"><a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-prototipo-papel/">Relato do Protótipo de Papel</a></td>
+<td style="text-align: left;"><a href="../../listas/prototipo-papel-v2/">Protótipo de Papel v2</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">8</td>
+<td style="text-align: left;"><a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-alta-fidelidade/">Relato do Protótipo de Alta Fidelidade</a></td>
+<td style="text-align: left;"><a href="../../listas/prototipo-alta-fidelidade-v2/">Protótipo de Alta Fidelidade v2</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-alta-fidelidade/#4-teste-piloto-do-prototipo-de-alta-fidelidade-presencial">Relato do Protótipo de Alta Fidelidade — Teste-Piloto</a></td>
+<td style="text-align: left;"><a href="../../listas/teste-piloto/">Teste-Piloto</a></td>
+</tr>
+<tr>
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><a href="../../../design-avaliacao-desenvolvimento/etapa-5/leonardo-lopes-alta-fidelidade/#5-avaliacao-empirica-com-usuarios-reais-sessoes-presenciais">Relato do Protótipo de Alta Fidelidade — Sessões com usuários</a></td>
+<td style="text-align: left;"><a href="../../listas/teste-usabilidade/">Teste de Usabilidade</a></td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<blockquote>
+<p><strong>Nota:</strong> das 12 listas de verificação da Etapa 8, foram aplicadas 10. A <a href="../../listas/planejamento-avaliacao/">Lista de Verificação de Planejamento da Avaliação</a> não foi aplicada porque Leonardo da Silva Lopes Júnior não é autor de nenhum planejamento da avaliação (DECIDE): os quatro planejamentos foram elaborados por Daniel da Silva Batista e Arthur Sismene Carvalho. A <a href="../../listas/planejamento-relato/">Lista de Verificação de Planejamento do Relato</a> não foi aplicada porque os planejamentos dos relatos dos resultados da análise de tarefas e dos protótipos foram elaborados por Daniel da Silva Batista, e Leonardo atuou neles apenas como revisor. Pelo método de Fagan, a inspeção recai somente sobre os artefatos de autoria do inspecionado.</p>
+</blockquote>
+<h2 id="2-visao-geral">2. Visão Geral</h2>
+<p>A inspeção de cada artefato é apresentada em uma subseção da <a href="#4-inspecao">Seção 4</a>. No início de cada subseção, o inspetor descreve brevemente o artefato: o que ele é, qual tarefa cobre e onde está publicado.</p>
+<blockquote>
+<p><strong>Nota sobre os vídeos:</strong> não foi possível gravar os vídeos de inspeção para esta ficha. A inspeção foi conduzida por leitura direta dos artefatos publicados no GitHub Pages com o apoio das listas de verificação.</p>
+</blockquote>
+<h2 id="3-preparacao">3. Preparação</h2>
+<p>Antes da inspeção, o inspetor leu cada artefato com a lista de verificação correspondente e anotou as evidências e os possíveis defeitos. O resultado da preparação é o preenchimento das tabelas da Seção 4.</p>
+<h2 id="4-inspecao">4. Inspeção</h2>
+<p>Cada item recebe uma das respostas definidas nas listas: <strong>Sim</strong>, <strong>Não</strong> ou <strong>Incompleto</strong>. Quando a situação descrita pelo item não ocorre no artefato, registra-se <strong>Não se aplica</strong>, com a justificativa. Toda resposta "Não" ou "Incompleto" é um defeito, descrito na própria observação do item com a sua severidade. A <a href="#411-sintese-da-inspecao">Seção 4.11</a> consolida as respostas.</p>
+<h3 id="41-perfil-do-usuario">4.1 Perfil do Usuário</h3>
+<p><strong>Visão geral:</strong> Análise Documental DOC-04 sobre hábitos de consumo de videoaulas e gestão de prazos de concursos, com base na TIC Domicílios (Cetic.br), Censo EAD.BR (ABED) e Comscore. Fundamenta as tarefas TAR-07 e TAR-08 e a persona PER-04.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 3 apresenta a inspeção do Perfil do Usuário com a <a href="../../listas/perfil-usuario/">Lista de Verificação de Perfil de Usuário</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 3: Inspeção do Perfil do Usuário</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>PU-01</strong></td>
+<td style="text-align: left;">Características objetivas dos usuários</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 e a Tabela 1 do perfil descrevem faixa etária, escolaridade, ocupação, experiência tecnológica e frequência de acesso para cada perfil.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-02</strong></td>
+<td style="text-align: left;">Coleta com usuários reais</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">A sessão USR-04 de Leonardo foi registrada como "N/A (Método Sem Usuário)" na Tabela 5 do perfil: a coleta se apoia exclusivamente na análise documental DOC-04, sem entrevista nem questionário com usuários reais. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-03</strong></td>
+<td style="text-align: left;">Agrupamento e proporção dos perfis</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os três perfis estão agrupados com proporções estimadas e prioridade de design atribuída ao Perfil 1.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-04</strong></td>
+<td style="text-align: left;">Relação dos usuários com a tecnologia</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 detalha uso diário de smartphones, hábitos com navegadores, leitores de PDF e calendários digitais (68% usam agendas móveis).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-05</strong></td>
+<td style="text-align: left;">Perfil como base do recrutamento</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os participantes das avaliações de alta fidelidade do Leonardo pertencem ao Perfil 1 (Tabela 5 de <code>leonardo-lopes-alta-fidelidade.md</code>).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-06</strong></td>
+<td style="text-align: left;">Atitude em relação à tecnologia</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 registra atitude positiva frente a ferramentas digitais e uso frequente de navegadores, e-mail corporativo e calendários.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-07</strong></td>
+<td style="text-align: left;">Domínio com o sistema</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A DOC-04 indica que concurseiros acessam o portal com frequência semanal/mensal, mas não discrimina o tempo histórico de uso do PCI Concursos em meses/anos. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-08</strong></td>
+<td style="text-align: left;">Cargo e responsabilidades</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Ocupações (estudantes, profissionais CLT em dupla jornada) e motivações estão mapeadas na DOC-04 e na Tabela 1.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-09</strong></td>
+<td style="text-align: left;">Domínio com o computador</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 classifica o domínio tecnológico como intermediário/avançado para navegação e pesquisa documental.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-10</strong></td>
+<td style="text-align: left;">Objetivos dos usuários</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 distingue objetivos (aprovação, controle de prazos) das tarefas operacionais (filtrar editais, pagar boleto).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-11</strong></td>
+<td style="text-align: left;">Revisão do perfil</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">O perfil foi refinado com o questionário quantitativo e dados da DOC-04, mas a parte do Leonardo não incorporou dados de pesquisa direta com usuários (USR-04 não foi feita). Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-12</strong></td>
+<td style="text-align: left;">Características prioritárias</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O foco da DOC-04 é direcionado à disponibilidade de tempo, hábitos de microaprendizagem e gestão de prazos de boletos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-13</strong></td>
+<td style="text-align: left;">Conhecimento do domínio</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A DOC-04 caracteriza concurseiros iniciantes e avançados com base nos dados da TIC Domicílios e do Censo EAD.BR.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-14</strong></td>
+<td style="text-align: left;">Usuários fora dos perfis</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A DOC-04 não explicita quantos usuários do questionário ficaram fora dos três perfis definidos. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PU-15</strong></td>
+<td style="text-align: left;">Faixas comparáveis entre perfis</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Tabela 1 compara os perfis com faixas de idade, escolaridade e frequência de acesso padronizadas.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="42-persona-per-04">4.2 Persona PER-04</h3>
+<p><strong>Visão geral:</strong> Renata Cristina Freitas, 31 anos, assistente administrativa CLT em Águas Claras-DF, que estuda em intervalos de almoço e precisa de calendário integrado com alertas de boleto.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 4 apresenta a inspeção da persona PER-04 com a <a href="../../listas/personas/">Lista de Verificação de Personas</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 4: Inspeção da Persona PER-04</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>PE-01</strong></td>
+<td style="text-align: left;">Identidade da persona</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Nome, idade, escolaridade, ocupação e cidade estão presentes, mas a persona não tem foto. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-02</strong></td>
+<td style="text-align: left;">Status da persona</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Classificada como "Persona Primária" (representante do Perfil 2).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-03</strong></td>
+<td style="text-align: left;">Objetivos diferentes de tarefas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Seção 4.4.1 lista objetivos (aprovação em cargo público, estudo ágil, controle de prazos), separados das tarefas operacionais.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-04</strong></td>
+<td style="text-align: left;">Tamanho do elenco de personas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O elenco tem 4 personas, duas primárias (Tabela 1 de <code>personas.md</code>).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-05</strong></td>
+<td style="text-align: left;">Personas baseadas em dados reais</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Modelada a partir da Análise Documental DOC-04 (TIC Domicílios, Censo EAD.BR e Comscore).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-06</strong></td>
+<td style="text-align: left;">Habilidades e experiência</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Seção 4.4.2 descreve a fluência digital, as ferramentas usadas (navegadores, e-mail, planilhas, Google Agenda) e o hábito de estudo fragmentado.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-07</strong></td>
+<td style="text-align: left;">Relacionamentos</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">A persona não descreve com quem Renata se relaciona (colegas de trabalho, família, grupo de estudos) ao usar o sistema. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-08</strong></td>
+<td style="text-align: left;">Necessidades da persona</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Seções 4.4.1 e 4.4.3 trazem necessidades (calendário integrado, alertas de boleto) e dores (desorganização pedagógica, poluição visual).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-09</strong></td>
+<td style="text-align: left;">Citação representativa</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Citação de abertura: "Como eu trabalho o dia todo, meu estudo precisa ser objetivo…".</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-10</strong></td>
+<td style="text-align: left;">Uso nas decisões de design</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A PER-04 é referência dos CEN-07 e CEN-08, das HTAs e CTTs das TAR-07 e TAR-08, do SB-04 e dos protótipos de papel e alta fidelidade.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-11</strong></td>
+<td style="text-align: left;">Tarefas da persona</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A PER-04 informa a frequência de acesso (diária, intervalos de almoço), mas não lista as tarefas com a importância relativa de cada uma. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-12</strong></td>
+<td style="text-align: left;">Expectativas da persona</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">A persona não descreve como Renata imagina que o sistema funciona nem como organiza as informações mentalmente. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-13</strong></td>
+<td style="text-align: left;">Persona por tipo de usuário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O elenco cobre os Perfis 1 e 2; a PER-04 representa o Perfil 2 (Concurseiro Ativo / Adulto e Maduro).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-14</strong></td>
+<td style="text-align: left;">Tipos de objetivo</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Os objetivos da PER-04 não são separados por tipo (pessoais, práticos, corporativos). Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PE-15</strong></td>
+<td style="text-align: left;">Objetivos verdadeiros</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">"Conquistar aprovação em cargo público" é um fim verdadeiro, mas "estudo ágil por meio de videoaulas" descreve um meio, não um objetivo. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="43-cenarios-cen-07-e-cen-08">4.3 Cenários CEN-07 e CEN-08</h3>
+<p><strong>Visão geral:</strong> CEN-07 narra Renata acessando videoaulas no intervalo de almoço pelo smartphone. CEN-08 narra Renata organizando prazos de dois concursos no Calendário Pessoal.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 5 apresenta a inspeção dos cenários CEN-07 e CEN-08 com a <a href="../../listas/cenarios/">Lista de Verificação de Cenários</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 5: Inspeção dos Cenários CEN-07 e CEN-08</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>CE-01</strong></td>
+<td style="text-align: left;">Cenário como narrativa</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Ambos narram situações completas com ambiente, ator, objetivos, ações e avaliação, estruturados segundo Carroll (2000).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-02</strong></td>
+<td style="text-align: left;">Título, atores e situação inicial</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Títulos descritivos, Renata como atora e ambiente/contexto inicial detalhados em ambos os cenários.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-03</strong></td>
+<td style="text-align: left;">Personas como atores</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O ator é a persona PER-04 em ambos os cenários.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-04</strong></td>
+<td style="text-align: left;">Elementos do cenário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Tabelas 8 e 9 de <code>cenarios.md</code> apresentam os sete elementos formais (ambiente, atores, objetivos, planejamento, ações, eventos e avaliação).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-05</strong></td>
+<td style="text-align: left;">Cenários para as tarefas principais</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O CEN-07 é vinculado à TAR-07, o CEN-08 à TAR-08, e essa correspondência é mantida nos storyboards e protótipos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-06</strong></td>
+<td style="text-align: left;">Objetos e contexto</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">CEN-07: copa da empresa, 12h35, smartphone 6.4" com 4G. CEN-08: sala de apartamento, 20h45, notebook. Objetos (portal, player, calendário) descritos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-07</strong></td>
+<td style="text-align: left;">Restrições do ator</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">CEN-07: 45 minutos de almoço, ruído ambiente, tela pequena. CEN-08: jornada de 44h, boleto vencendo em 48h, risco de choque de provas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-08</strong></td>
+<td style="text-align: left;">Enredo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As ações de ambos os cenários formam sequências encadeadas até o objetivo.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-09</strong></td>
+<td style="text-align: left;">Uso dos cenários no design</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O CEN-08 fundamenta o SB-04, os protótipos de papel e de alta fidelidade; a TAR-07 (CEN-07) fundamenta a HTA e o CTT correspondentes.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-10</strong></td>
+<td style="text-align: left;">Tipos de cenário</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Ambos são cenários de problema/atividade; não há cenários de informação nem de interação para as mesmas tarefas. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-11</strong></td>
+<td style="text-align: left;">Avaliação pelo ator</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A linha "Avaliação" descreve como Renata percebe o resultado em ambos os cenários.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-12</strong></td>
+<td style="text-align: left;">Planejamento do ator</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A linha "Planejamento" descreve o que Renata decide fazer e em que ordem.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-13</strong></td>
+<td style="text-align: left;">Problemas revelados pelo cenário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A linha "Eventos" aponta problemas do portal atual (anúncios invasivos no CEN-07, dispersão de PDFs no CEN-08).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-14</strong></td>
+<td style="text-align: left;">Situações de exceção</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">O CEN-08 trata de choques de data e boleto vencendo, mas o CEN-07 não prevê situações de exceção (queda de conexão, player indisponível). Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CE-15</strong></td>
+<td style="text-align: left;">Um caminho por cenário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cada cenário tem um ator, um objetivo principal e um único caminho de ações.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="44-hta-das-tar-07-e-tar-08">4.4 HTA das TAR-07 e TAR-08</h3>
+<p><strong>Visão geral:</strong> Decompõe a TAR-07 (acessar videoaulas) e a TAR-08 (gerenciar Calendário Pessoal de Concursos) em subobjetivos e operações, com diagrama e tabela de problemas e recomendações.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 6 apresenta a inspeção da HTA das TAR-07 e TAR-08 com a <a href="../../listas/hta-v2/">Lista de Verificação de HTA — v2</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 6: Inspeção da HTA das TAR-07 e TAR-08</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>HTA-01</strong></td>
+<td style="text-align: left;">Objetivo do usuário como ponto de partida</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">TAR-07: "0. Acessar videoaulas e dicas didáticas de disciplinas". TAR-08: "0. Organizar e acompanhar múltiplos certames no Calendário Pessoal de Concursos".</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-02</strong></td>
+<td style="text-align: left;">Plano em cada objetivo decomposto</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Ambas as HTAs trazem planos explícitos em todos os objetivos compostos (ex.: Plano 0 de TAR-07: <code>1&gt;2&gt;3&gt;4</code>; Plano 0 de TAR-08: <code>1&gt;2; monitorar 3 e 4; se desejado, 5</code>).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-03</strong></td>
+<td style="text-align: left;">Relações entre subobjetivos</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Notação canônica: sequência (<code>&gt;</code>), seleção (<code>/</code>), paralelismo (<code>+</code>) e condições de ativação.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-04</strong></td>
+<td style="text-align: left;">Entrada, ação e feedback das operações</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Tabelas 8 e 9 de <code>hta.md</code> trazem problemas e recomendações com evidências de entrada (circunstância), ação e feedback de cada operação.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-05</strong></td>
+<td style="text-align: left;">Critério de parada da decomposição</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A decomposição é adequada (opera no nível de ações cognitivas e interativas), mas não explica formalmente o critério que determinou onde parar. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-06</strong></td>
+<td style="text-align: left;">Decomposição hierárquica por níveis</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">TAR-07: objetivo 0 se divide em 1–5, com subnós 1.1–5.2. TAR-08: objetivo 0 se divide em 1–5, com subnós 1.1–5.2.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-07</strong></td>
+<td style="text-align: left;">Cobertura e exclusividade dos subobjetivos</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os subobjetivos não se sobrepõem e cobrem o ciclo completo de cada tarefa: navegação, seleção, controle/reprodução, e complementos na TAR-07; cadastro, visualização, monitoramento, conflitos e exportação na TAR-08.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-08</strong></td>
+<td style="text-align: left;">Distinção visual entre objetivos e operações</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">TAR-07 usa diagrama SVG com convenção canônica de Barbosa et al. (2021); TAR-08 usa diagrama Mermaid com distinção equivalente.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-09</strong></td>
+<td style="text-align: left;">Numeração posicional das caixas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Numeração decimal contínua fiel à posição na árvore em ambas as HTAs.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-10</strong></td>
+<td style="text-align: left;">Representação complementar em tabela</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Tabelas 8 e 9 trazem objetivos/operações, planos, problemas e recomendações de usabilidade.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-11</strong></td>
+<td style="text-align: left;">Propósito da análise</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Seções 6.1 e 6.2 explicam o propósito: identificar problemas de usabilidade do portal e orientar o reprojeto com base na DOC-04 e na PER-04.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-12</strong></td>
+<td style="text-align: left;">Validação da decomposição</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A TAR-08 foi avaliada com 2 participantes na alta fidelidade, mas a TAR-07 não teve protótipo nem teste com usuários: a decomposição da TAR-07 não foi validada empiricamente. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-13</strong></td>
+<td style="text-align: left;">Operações críticas</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Os problemas são descritos com recomendações, mas não há destaque explícito de quais operações são mais críticas para o sucesso da tarefa. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-14</strong></td>
+<td style="text-align: left;">Caminhos alternativos para o mesmo objetivo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">TAR-07: plano 4 (<code>1/2</code>) para adaptação ao ambiente. TAR-08: plano 2 (<code>1/2</code>) para alternância entre visualizações.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>HTA-15</strong></td>
+<td style="text-align: left;">Tipo de erro humano</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Os problemas das Tabelas 8 e 9 descrevem falhas do sistema, mas não classificam o tipo de erro humano envolvido (deslize, engano etc.). Severidade: <strong>Baixa</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="45-ctt-das-tar-07-e-tar-08">4.5 CTT das TAR-07 e TAR-08</h3>
+<p><strong>Visão geral:</strong> Modela as TAR-07 e TAR-08 em árvore CTT, com o tipo de cada tarefa e os operadores temporais entre elas.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 7 apresenta a inspeção do CTT das TAR-07 e TAR-08 com a <a href="../../listas/ctt-v2/">Lista de Verificação de CTT — v2</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 7: Inspeção do CTT das TAR-07 e TAR-08</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>CTT-01</strong></td>
+<td style="text-align: left;">Os quatro tipos de tarefa</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cada nó tem tipo definido (abstrata, interação, sistema ou usuário) nas Tabelas 9 e 10 e nas Figuras 7 e 8 de <code>ctt.md</code>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-02</strong></td>
+<td style="text-align: left;">Tarefa abstrata como composição</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As raízes e os nós com subtarefas são abstratos em ambas as árvores; nenhuma tarefa abstrata é nó-folha.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-03</strong></td>
+<td style="text-align: left;">Operador entre tarefas vizinhas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A coluna "Operador Subsequente" registra o operador entre cada tarefa e a seguinte em ambas as tabelas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-04</strong></td>
+<td style="text-align: left;">Ativação com passagem de informação</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;"><code>[]&gt;&gt;</code> usado na TAR-07 (catálogo → seleção) e na TAR-08 (seleção de certame → calendário).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-05</strong></td>
+<td style="text-align: left;">Desativação e suspensão/retomada</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A autoinspeção do Leonardo (Tabela 5, item 8 de <code>leonardo-lopes.md</code>) identificou a ausência de <code>[&gt;</code> no CTT da TAR-08 para representar fechar modal ou remover concurso. Defeito autoidentificado mas não corrigido. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-06</strong></td>
+<td style="text-align: left;">Operador de escolha entre caminhos alternativos</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O operador <code>[]</code> rege a alternância entre visualização de Linha do Tempo e Grade Mensal na TAR-08.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-07</strong></td>
+<td style="text-align: left;">Operador de concorrência sem comunicação</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;"><code>|||</code> usado na TAR-07 (stream + assimilação) e na TAR-08 (monitoramento de boleto + verificação de choque).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-08</strong></td>
+<td style="text-align: left;">Operador de concorrência com comunicação</td>
+<td style="text-align: center;"><strong>Não se aplica</strong></td>
+<td style="text-align: left;">Nenhuma das duas tarefas tem tarefas paralelas que troquem informação mutuamente.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-09</strong></td>
+<td style="text-align: left;">Operador de independência de ordem</td>
+<td style="text-align: center;"><strong>Não se aplica</strong></td>
+<td style="text-align: left;">Não há tarefas de ordem livre sem sobreposição temporal nas TAR-07 e TAR-08.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-10</strong></td>
+<td style="text-align: left;">Exceções e erros em material complementar</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Tabelas 8 e 9 da HTA documentam problemas e fluxos de contingência para boleto expirado e choque de turnos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-11</strong></td>
+<td style="text-align: left;">Leitura hierárquica da árvore</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As raízes abstratas se desdobram nos subníveis, e cada nível se completa com a conclusão do inferior.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-12</strong></td>
+<td style="text-align: left;">Divisão de papéis entre pessoa e sistema</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A coluna "Tipo CTT" separa tarefas de usuário, do sistema e de interação com clareza em ambas as tabelas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-13</strong></td>
+<td style="text-align: left;">Fidelidade à notação</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os operadores (<code>&gt;&gt;</code>, <code>[]&gt;&gt;</code>, <code>|||</code>, <code>[]</code>, <code>[&gt;</code>) seguem a notação de Barbosa et al. (2021) e Paternò (1999).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-14</strong></td>
+<td style="text-align: left;">Posição dos operadores</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A coluna "Operador Subsequente" registra cada operador entre a tarefa e a seguinte em ambas as tabelas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>CTT-15</strong></td>
+<td style="text-align: left;">Nome das tarefas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os nomes descrevem ações com verbo e objeto (ex.: "Navegar até o repositório de Aulas", "Selecionar marcos desejados e definir antecedência de notificações push").</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="46-storyboard-sb-04">4.6 Storyboard SB-04</h3>
+<p><strong>Visão geral:</strong> Seis quadros desenhados à mão mostrando Renata organizando prazos de concursos no Calendário Pessoal do PCI Concursos.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 8 apresenta a inspeção do storyboard SB-04 com a <a href="../../listas/storyboard-v2/">Lista de Verificação de Storyboard — v2</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 8: Inspeção do Storyboard SB-04</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>SB-01</strong></td>
+<td style="text-align: left;">Definição de storyboard</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Seis quadros mostram Renata passando da frustração com post-its para o controle de prazos pelo Calendário Pessoal (Figura 1 e Tabela 2 de <code>leonardo-lopes.md</code>).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-02</strong></td>
+<td style="text-align: left;">Storyboard usado com o cenário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O SB-04 ilustra o CEN-08 (gerenciar Calendário Pessoal), e ambos tratam da mesma tarefa TAR-08 sem divergência.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-03</strong></td>
+<td style="text-align: left;">Detalhes que o storyboard acrescenta</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os quadros mostram onde Renata está (mesa de trabalho, casa, ponto de ônibus), os aparelhos (notebook, smartphone) e as expressões emocionais.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-04</strong></td>
+<td style="text-align: left;">Baixa fidelidade e esboços</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Desenhado à mão livre em papel, com traços simples.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-05</strong></td>
+<td style="text-align: left;">Simulação da interação com usuários</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O SB-04 foi avaliado apenas por autoinspeção (Vídeo 2 de <code>leonardo-lopes.md</code>), sem simulação com usuários externos. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-06</strong></td>
+<td style="text-align: left;">Arco completo da história</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Começa na frustração (quadro 1), passa pela descoberta (quadro 3), uso da ferramenta (quadro 4), alerta no celular (quadro 5) e termina com foco nos estudos (quadro 6).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-07</strong></td>
+<td style="text-align: left;">Legenda descritiva em cada quadro</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cada quadro tem legenda manuscrita, transcrita na Tabela 2 com descrições detalhadas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-08</strong></td>
+<td style="text-align: left;">Um passo por quadro</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cada quadro representa um momento distinto da jornada, sem condensação excessiva.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-09</strong></td>
+<td style="text-align: left;">Walkthrough com os quadros</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Os quadros mostram Renata operando o sistema (notebook no quadro 4, smartphone no quadro 5), mas as telas não detalham os elementos de interface que permitam simular cliques. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-10</strong></td>
+<td style="text-align: left;">Esboço de ação, não fluxograma</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os quadros mostram Renata em contexto (mesa, ponto de ônibus), não um fluxograma de passos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-11</strong></td>
+<td style="text-align: left;">Exploração de melhorias</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os quadros 1 e 2 mostram o problema atual (post-its, desespero); os quadros 4 a 6 mostram a solução proposta, permitindo comparação.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-12</strong></td>
+<td style="text-align: left;">Pontos de atrito</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os quadros 1 e 2 retratam atrito: frustração com papéis dispersos e desespero ao constatar choque de provas e boleto vencendo.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-13</strong></td>
+<td style="text-align: left;">Registro das mudanças</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O SB-04 não foi avaliado com usuários, logo não há registro de mudanças decorrentes de feedback. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-14</strong></td>
+<td style="text-align: left;">Momento de elaboração</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O SB-04 foi feito na Etapa 5, antes dos protótipos de papel e de alta fidelidade.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>SB-15</strong></td>
+<td style="text-align: left;">Caráter exploratório</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">O artefato menciona "verificar visualmente o modelo conceitual da TAR-08", mas não deixa explícito que o storyboard é exploratório e não fará parte do produto final. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="47-relato-do-prototipo-de-papel">4.7 Relato do Protótipo de Papel</h3>
+<p><strong>Visão geral:</strong> Protótipo de papel do Calendário Pessoal de Concursos (Área Pessoal e Calendário com linha do tempo, grade mensal e cartões de alerta).</p>
+<blockquote>
+<p><strong>Nota:</strong> na data da inspeção, as Seções 3 (Teste-Piloto e Avaliação com Usuários) e 4 (Síntese dos Resultados e Reprojeto) estavam marcadas como "em elaboração" e "aguardando", respectivamente: não foram conduzidos testes com usuários para o protótipo de papel.</p>
+</blockquote>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 9 apresenta a inspeção do relato do protótipo de papel com a <a href="../../listas/prototipo-papel-v2/">Lista de Verificação de Protótipo de Papel — v2</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 9: Inspeção do Relato do Protótipo de Papel</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>PP-01</strong></td>
+<td style="text-align: left;">Telas desenhadas em papel</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Duas telas desenhadas à mão em papel A4 com fotos publicadas (Figuras 1 e 2 de <code>leonardo-lopes-prototipo-papel.md</code>).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-02</strong></td>
+<td style="text-align: left;">Peças móveis do protótipo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cartão de conflito de turno e post-it de alerta de 48h para boleto são descritos como componentes sobrepostos pelo simulador mecânico.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-03</strong></td>
+<td style="text-align: left;">Papéis dos avaliadores na simulação</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">A Seção 3 está marcada como "em elaboração": nenhuma sessão de simulação com Computador Humano foi conduzida. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-04</strong></td>
+<td style="text-align: left;">Problemas e correções entre sessões</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões realizadas, não há registro de problemas encontrados nem correções entre sessões. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-05</strong></td>
+<td style="text-align: left;">Priorização dos problemas não resolvidos</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem resultados, não há priorização de problemas. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-06</strong></td>
+<td style="text-align: left;">Affordances dos elementos interativos</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Cards com ícones de estrela, seletores de status e botão <code>[ + Adicionar novos concursos ]</code> com affordance visual (Tela 1).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-07</strong></td>
+<td style="text-align: left;">Cobertura do fluxo completo de tarefas</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">As 2 telas cobrem a área pessoal (Tela 1) e o calendário com alertas (Tela 2), mas não mostram o fluxo de exportação para Google Agenda nem o modal de edital previsto na TAR-08. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-08</strong></td>
+<td style="text-align: left;">Interface autoexplicativa na sessão</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As telas trazem cabeçalhos, rótulos e ícones que orientam a navegação sem instrução adicional.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-09</strong></td>
+<td style="text-align: left;">Perfil dos participantes das sessões</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Nenhum participante foi recrutado para o protótipo de papel. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-10</strong></td>
+<td style="text-align: left;">Tarefas apresentadas como cenários</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões, não houve apresentação de tarefas aos participantes. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-11</strong></td>
+<td style="text-align: left;">Instruções de interação no início</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões, não houve instruções de interação. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-12</strong></td>
+<td style="text-align: left;">Reincidência dos problemas</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões, não há registro de reincidência. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-13</strong></td>
+<td style="text-align: left;">Qualidade de uso prejudicada</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem avaliação, não há levantamento de problemas de usabilidade. Severidade: <strong>Alta</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-14</strong></td>
+<td style="text-align: left;">Partes desenhadas na sessão</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões, nenhuma parte foi desenhada durante a interação. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>PP-15</strong></td>
+<td style="text-align: left;">Entrevista ao final da sessão</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Sem sessões, não houve entrevista. Severidade: <strong>Média</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="48-relato-do-prototipo-de-alta-fidelidade">4.8 Relato do Protótipo de Alta Fidelidade</h3>
+<p><strong>Visão geral:</strong> Protótipo navegável do Calendário Pessoal de Concursos feito no Lovable, com 5 telas (área pessoal, modal de edital, calendário com timeline e grade mensal, alertas de boleto e conflito de turno) e sua avaliação com 2 participantes.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 10 apresenta a inspeção do relato do protótipo de alta fidelidade com a <a href="../../listas/prototipo-alta-fidelidade-v2/">Lista de Verificação de Protótipo de Alta Fidelidade — v2</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 10: Inspeção do Relato do Protótipo de Alta Fidelidade</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>AF-01</strong></td>
+<td style="text-align: left;">Definição de protótipo de alta fidelidade</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Telas completas no Lovable com identidade visual do portal (azul <code>#003B8E</code>), tipografia, badges semânticos e modais (Figuras 1 a 5).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-02</strong></td>
+<td style="text-align: left;">Grau de funcionalidade do protótipo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Protótipo navegável publicado no Lovable com abas, modais, chips de filtro e alertas interativos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-03</strong></td>
+<td style="text-align: left;">Testes empíricos com o protótipo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Duas sessões presenciais com participantes do Perfil 1 (Tabela 5 e Vídeos 2 a 5).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-04</strong></td>
+<td style="text-align: left;">Design iterativo entre os níveis</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Tabela 2 de <code>leonardo-lopes-alta-fidelidade.md</code> rastreia, item a item, a evolução do papel para o digital (VAL-PP01, VAL-PP02, OPO-PP01, OPO-PP02, REP-L03).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-05</strong></td>
+<td style="text-align: left;">Registro das decisões de design</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Tabela 2 e a autoinspeção (Tabela 3) documentam as decisões e seus motivos.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-06</strong></td>
+<td style="text-align: left;">Visibilidade do estado do sistema</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Banner de sincronização do Google Agenda (<code>12 datas sincronizadas</code>), selos <code>FEITO</code> na timeline, badges de prazo nos cards e contagens regressivas.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-07</strong></td>
+<td style="text-align: left;">Controle e liberdade do usuário</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Botão <code>✕</code> nos modais, tecla ESC mapeada, chips de filtro por concurso e link para desconectar sincronização.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-08</strong></td>
+<td style="text-align: left;">Correspondência com o mundo real</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Nomes reais de órgãos (TJDFT, Correios, Câmara), datas reais e metáfora de calendário mensal familiar.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-09</strong></td>
+<td style="text-align: left;">Prevenção de erros e feedback</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Post-it amarelo com contagem regressiva de 31h para boleto e card alaranjado de conflito de turno previnem perda de prazos e dupla inscrição.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-10</strong></td>
+<td style="text-align: left;">Estética e design minimalista</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Layout limpo com hierarquia cromática (azul, verde, amarelo, laranja, vermelho), mas a Tela 3 concentra muita informação simultânea (timeline + grade + banner + chips) sem separação clara de áreas. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-11</strong></td>
+<td style="text-align: left;">Aderência ao guia de estilo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A autoinspeção (item 1 da Tabela 3) confirma o uso da identidade visual do portal e do Guia de Estilo.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-12</strong></td>
+<td style="text-align: left;">Vocabulário consistente</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As telas usam os mesmos termos (edital, boleto, prova, inscrição, calendário) de forma uniforme.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-13</strong></td>
+<td style="text-align: left;">Comparação com as metas de usabilidade</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A Seção 6.4 cita eficácia, eficiência, aprendizado e satisfação, mas os resultados (100% de sucesso autônomo) não são comparados com valores-meta esperados. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-14</strong></td>
+<td style="text-align: left;">Dados plausíveis</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Órgãos reais (TJDFT, Correios, Câmara), valores de taxa (R$ 130,00), remunerações e datas do calendário real de novembro e dezembro de 2026.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>AF-15</strong></td>
+<td style="text-align: left;">Largura ou profundidade do protótipo</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Seção 6.6 define as limitações do protótipo e as recomendações futuras (<code>.ics</code>, filtro por quitação, alertas push).</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="49-teste-piloto-relato-do-prototipo-de-alta-fidelidade">4.9 Teste-Piloto (Relato do Protótipo de Alta Fidelidade)</h3>
+<p><strong>Visão geral:</strong> Ensaio da avaliação do protótipo de alta fidelidade, feito em 14/11/2026, antes das sessões com participantes.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 11 apresenta a inspeção do teste-piloto com a <a href="../../listas/teste-piloto/">Lista de Verificação de Teste-Piloto</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 11: Inspeção do Teste-Piloto</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>TP-01</strong></td>
+<td style="text-align: left;">Realização do teste-piloto</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O piloto foi realizado em 14/11/2026, com duração de 4 min 20 s, antes das sessões definitivas (Tabela 4 e Vídeo 1).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-02</strong></td>
+<td style="text-align: left;">O que o teste-piloto verifica</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O relato informa que o piloto calibrou o roteiro, cronometrou o tempo e verificou a captação de áudio, vídeo e tela (Seção 4).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-03</strong></td>
+<td style="text-align: left;">Correções após o teste-piloto</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Não há registro dos problemas encontrados no piloto nem dos ajustes feitos depois dele. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-04</strong></td>
+<td style="text-align: left;">Descarte dos dados do piloto</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Declaração formal de descarte dos dados conforme Barbosa e Silva (2021, p. 300).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-05</strong></td>
+<td style="text-align: left;">Participante do teste-piloto</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O participante do piloto não é identificado na Tabela 4, então não é possível confirmar se é de fora da equipe. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-06</strong></td>
+<td style="text-align: left;">Termo de consentimento no piloto</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O relato não registra que o participante do piloto leu e aceitou o TCLE. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-07</strong></td>
+<td style="text-align: left;">Duração real vs. prevista</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A duração real (4 min 20 s) está registrada, mas não é comparada com a duração prevista no planejamento. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-08</strong></td>
+<td style="text-align: left;">Ambiente e equipamentos</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Modalidade presencial com notebook, navegação no Lovable e captação de tela/câmera descritos na Tabela 4.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-09</strong></td>
+<td style="text-align: left;">Funcionamento da gravação</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A gravação do piloto foi feita e está publicada no YouTube (Vídeo 1).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-10</strong></td>
+<td style="text-align: left;">Clareza das tarefas</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Não há registro de se o participante do piloto entendeu as tarefas e os materiais sem pedir esclarecimentos. Severidade: <strong>Média</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-11</strong></td>
+<td style="text-align: left;">Análise rápida dos dados do piloto</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O relato não registra análise dos dados do piloto. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-12</strong></td>
+<td style="text-align: left;">Somente os dados necessários</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O relato não registra se o piloto serviu para conferir quais dados são realmente necessários. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-13</strong></td>
+<td style="text-align: left;">Novo piloto após mudanças</td>
+<td style="text-align: center;"><strong>Não se aplica</strong></td>
+<td style="text-align: left;">O relato não registra mudanças no planejamento depois do piloto.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-14</strong></td>
+<td style="text-align: left;">Funcionamento do protótipo no piloto</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">A Seção 4 diz que o piloto verificou a fluidez dos modais do Lovable, mas não registra explicitamente se tudo funcionou. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TP-15</strong></td>
+<td style="text-align: left;">Perfil do participante do piloto</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O participante do piloto não é identificado nem caracterizado. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="410-teste-de-usabilidade-relato-do-prototipo-de-alta-fidelidade">4.10 Teste de Usabilidade (Relato do Protótipo de Alta Fidelidade)</h3>
+<p><strong>Visão geral:</strong> Duas sessões presenciais em que participantes do Perfil 1 operaram o Calendário Pessoal de Concursos no protótipo Lovable com Think-Aloud.</p>
+<p><strong>Vídeo da inspeção:</strong> <em>(não gravado)</em></p>
+<p>A Tabela 12 apresenta a inspeção das sessões com usuários com a <a href="../../listas/teste-usabilidade/">Lista de Verificação de Teste de Usabilidade</a>:</p>
+<div align="center">
+<p align="center"><b>Tabela 12: Inspeção das Sessões com Usuários</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Item</th>
+<th style="text-align: left;">Verificação</th>
+<th style="text-align: center;">Resposta</th>
+<th style="text-align: left;">Evidência / Observação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>TU-01</strong></td>
+<td style="text-align: left;">Mesmo material para todos</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Ambos receberam as mesmas instruções e tarefas (Tabelas 7 e 8), mas não há questionário padronizado nem descrição escrita das tarefas, e o TCLE foi dado em vídeo nos dois casos. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-02</strong></td>
+<td style="text-align: left;">Duração das tarefas e da sessão</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Sessões de 3 min 03 s a 4 min 11 s (Tabela 6), com tempo por tarefa registrado nas Tabelas 7 e 8.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-03</strong></td>
+<td style="text-align: left;">Não interferir durante as tarefas</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">O avaliador apenas observou; os participantes completaram as 3 tarefas com total autonomia.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-04</strong></td>
+<td style="text-align: left;">Registro do acompanhamento das sessões</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Tabelas 7 e 8 registram, por tarefa, a instrução, a ação executada, o resultado (sucesso autônomo) e o tempo.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-05</strong></td>
+<td style="text-align: left;">Entrevista pós-teste</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Síntese pós-teste de cada participante nas Seções 5.3.1 e 5.3.2.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-06</strong></td>
+<td style="text-align: left;">Pensar em voz alta</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Protocolo de Think-Aloud mencionado na Seção 5.1 e evidenciado nas falas registradas nas Tabelas 7 e 8.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-07</strong></td>
+<td style="text-align: left;">Registro de dificuldades</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">As tabelas registram ações e falas, mas não expressões faciais, gestos de frustração ou confusão. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-08</strong></td>
+<td style="text-align: left;">Objeto da avaliação</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">A Seção 5.1 reitera que "o objeto do teste é o protótipo e nunca a capacidade do participante".</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-09</strong></td>
+<td style="text-align: left;">Perguntas abertas pós-teste</td>
+<td style="text-align: center;"><strong>Incompleto</strong></td>
+<td style="text-align: left;">Há síntese pós-teste de cada participante, mas o relato não lista as perguntas específicas feitas ao final. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-10</strong></td>
+<td style="text-align: left;">Tempo por tarefa</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">As Tabelas 7 e 8 registram o tempo de execução de cada tarefa (~28 s a ~48 s).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-11</strong></td>
+<td style="text-align: left;">Conversa inicial</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">O relato não registra conversa inicial com os participantes antes das tarefas. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-12</strong></td>
+<td style="text-align: left;">Questionário pré-teste</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">Não houve questionário pré-teste para verificar o perfil dos participantes antes das tarefas. Severidade: <strong>Baixa</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-13</strong></td>
+<td style="text-align: left;">Exploração livre</td>
+<td style="text-align: center;"><strong>Sim</strong></td>
+<td style="text-align: left;">Os participantes exploraram o protótipo livremente com Think-Aloud (Seção 5.3).</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-14</strong></td>
+<td style="text-align: left;">Intervenção quando o participante trava</td>
+<td style="text-align: center;"><strong>Não se aplica</strong></td>
+<td style="text-align: left;">Nenhum participante travou ou demonstrou constrangimento; ambos concluíram de forma autônoma.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>TU-15</strong></td>
+<td style="text-align: left;">Dois avaliadores na sessão</td>
+<td style="text-align: center;"><strong>Não</strong></td>
+<td style="text-align: left;">As Seções 5.1 e 6.5 registram um único avaliador (Leonardo) conduzindo as sessões. Severidade: <strong>Média</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h3 id="411-sintese-da-inspecao">4.11 Síntese da Inspeção</h3>
+<p>A Tabela 13 consolida o resultado da inspeção:</p>
+<div align="center">
+<p align="center"><b>Tabela 13: Síntese das Respostas</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Artefato</th>
+<th style="text-align: center;">Sim</th>
+<th style="text-align: center;">Incompleto</th>
+<th style="text-align: center;">Não</th>
+<th style="text-align: center;">Não se aplica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Perfil do Usuário</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Persona PER-04</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cenários CEN-07 e CEN-08</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">HTA das TAR-07 e TAR-08</td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">CTT das TAR-07 e TAR-08</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: left;">Storyboard SB-04</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Relato do Protótipo de Papel</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Relato do Protótipo de Alta Fidelidade</td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Teste-Piloto</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Teste de Usabilidade</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Total (150 itens)</strong></td>
+<td style="text-align: center;"><strong>95</strong></td>
+<td style="text-align: center;"><strong>22</strong></td>
+<td style="text-align: center;"><strong>28</strong></td>
+<td style="text-align: center;"><strong>4</strong></td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<p>A severidade de cada defeito segue a escala de três níveis usada nos planejamentos de relato do grupo: <strong>Alta</strong> (compromete a validade do artefato), <strong>Média</strong> (o artefato continua válido, mas a falha se propaga para outros artefatos) e <strong>Baixa</strong> (ajuste de forma). Ela é indicada na observação de cada item com resposta "Não" ou "Incompleto".</p>
+<h2 id="5-correcao">5. Correção</h2>
+<blockquote>
+<p><strong>Nota:</strong> a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na <a href="#4-inspecao">Seção 4</a>, na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.</p>
+</blockquote>
+<p>O autor corrige os itens com resposta "Não" ou "Incompleto" e registra, para cada um, o link da correção (commit ou pull request) na Tabela 14.</p>
+<div align="center">
+<p align="center"><b>Tabela 14: Correção dos Defeitos</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Defeito</th>
+<th style="text-align: left;">Responsável</th>
+<th style="text-align: left;">Correção (link)</th>
+<th style="text-align: center;">Situação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Itens com resposta Não ou Incompleto</td>
+<td style="text-align: left;">Leonardo da Silva Lopes Júnior</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: center;">Pendente</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h2 id="6-acompanhamento">6. Acompanhamento</h2>
+<blockquote>
+<p><strong>Nota:</strong> a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na <a href="#4-inspecao">Seção 4</a>, na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.</p>
+</blockquote>
+<p>O inspetor confere se cada correção resolveu o defeito correspondente. Defeitos de severidade Alta exigem nova inspeção do item; os demais podem ser aceitos pela conferência do inspetor. A decisão final é registrada na Tabela 15.</p>
+<div align="center">
+<p align="center"><b>Tabela 15: Acompanhamento</b></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Defeito</th>
+<th style="text-align: left;">Conferido por</th>
+<th style="text-align: center;">Data</th>
+<th style="text-align: center;">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Itens com resposta Não ou Incompleto</td>
+<td style="text-align: left;">Arthur Sismene Carvalho</td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;">Pendente</td>
+</tr>
+</tbody>
+</table>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
+</div>
+<h2 id="7-referencias-bibliograficas">7. Referências Bibliográficas</h2>
+<blockquote>
+<p>[1] BARBOSA, Simone D. J.; SILVA, Bruno S. da; SILVEIRA, Milene S.; GASPARINI, Isabela; DARIN, Ticianne; BARBOSA, Gabriel D. J. <em>Interação Humano-Computador e Experiência do Usuário</em>. 1. ed. Autopublicação, 2021. ISBN: 978-65-00-19677-1.<br />
+[2] FAGAN, Michael E. Design and code inspections to reduce errors in program development. <em>IBM Systems Journal</em>, v. 15, n. 3, p. 182-211, 1976.<br />
+[3] SALES, André Barros de. <em>Plano de ensino FIHC 022026 – Turma 01</em>. Brasília: FCTE/UnB, 2026.</p>
+</blockquote>
+<h2 id="8-historico-de-versoes">8. Histórico de Versões</h2>
+<div align="center">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Versão</th>
+<th style="text-align: center;">Data</th>
+<th style="text-align: left;">Descrição</th>
+<th style="text-align: center;">Autor(es)</th>
+<th style="text-align: center;">Revisor(es)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><code>1.0</code></td>
+<td style="text-align: center;">30/11/2026</td>
+<td style="text-align: left;">Inspeção dos artefatos de Leonardo da Silva Lopes Júnior com 10 listas de verificação (150 itens): 50 defeitos registrados (22 Incompleto + 28 Não).</td>
+<td style="text-align: center;">Arthur Sismene Carvalho</td>
+<td style="text-align: center;">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Voltar para o topo
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado para \u00e1rea de transfer\u00eancia", "clipboard.copy": "Copiar para \u00e1rea de transfer\u00eancia", "search.result.more.one": "mais 1 nesta p\u00e1gina", "search.result.more.other": "# mais nesta p\u00e1gina", "search.result.none": "Nenhum documento encontrado", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Digite para iniciar a busca", "search.result.term.missing": "Ausente", "select.version": "Selecione a vers\u00e3o"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.c21346df.min.js"></script>
+      
+        <script src="../../../javascripts/extra.js"></script>
+      
+    
+  </body>
+</html>
