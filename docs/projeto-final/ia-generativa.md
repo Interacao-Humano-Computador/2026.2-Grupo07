@@ -42,14 +42,15 @@ A coluna "Artefatos" conta as tabelas de contribuição em que a ferramenta apar
 
 ### 3.1 Daniel da Silva Batista
 
-Comecei o projeto usando o **Gemini** e depois migrei para o **Claude**.
+Utilizei o **Gemini**, o **Claude (Anthropic)** e a plataforma **Lovable**. Comecei o projeto com o Gemini e, na Etapa 8, migrei para o Claude.
 
-- **Facilidades:** a IA ajudou muito na formatação das páginas no MkDocs, em que eu tinha dificuldade, e na geração dos diagramas de [HTA](../analise-de-requisitos/analise-de-tarefas/hta.md) e [CTT](../analise-de-requisitos/analise-de-tarefas/ctt.md). Usei o **Lovable** para construir o [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-alta-fidelidade.md).
-- **Dificuldades:** no início, o diagrama gerado não estava de acordo com a notação do livro e foi adaptado depois da recomendação do professor. No Lovable, foi difícil, no começo, fazer o protótipo seguir o Guia de Estilo.
+- **Uso e Finalidade:** Usei o Gemini nas Etapas 1 a 7 para a estruturação textual e a formatação das páginas em Markdown no MkDocs, na organização das tabelas e na geração dos diagramas de [HTA](../analise-de-requisitos/analise-de-tarefas/hta.md) e [CTT](../analise-de-requisitos/analise-de-tarefas/ctt.md). Na Etapa 8 e no Projeto Final, usei o Claude para ler os artefatos do repositório, registrar as evidências das [inspeções](../verificacao-etapa-8/index.md), extrair os recortes do livro das listas de verificação e conferir hiperlinks e âncoras. O Lovable foi empregado na construção do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/daniel-batista-alta-fidelidade.md) das Tarefas 01 e 02, a partir do protótipo de papel.
+- **Facilidades:** A IA ajudou muito na formatação das páginas no MkDocs, em que eu tinha dificuldade, e agilizou a montagem de tabelas e diagramas. O Claude facilitou a leitura do repositório inteiro e a conferência de links entre as páginas. O Lovable permitiu colocar um protótipo navegável e publicado em pouco tempo, testado presencialmente com usuários reais.
+- **Dificuldades:** No início, o diagrama gerado não seguia a notação do livro e foi adaptado depois da recomendação do professor. Com o Gemini e o Claude, foi necessária a conferência humana dos resultados, como tabelas, textos e hiperlinks apontando para seções erradas. No Lovable, foi difícil, no começo, fazer o protótipo gerado seguir o [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md): cores, tipografia e componentes exigiram vários ajustes de prompt.
 
 ### 3.2 Pedro Rocha Ferreira Lima
 
-Foram utilizados Claudem, Gemini e a IA do Lovable.
+Utilizei o **Claude (Anthropic)**, o **Gemini** e a plataforma **Lovable**.
 
 - **Uso e Finalidade:** Usei o Claude para resumir conteúdos, localizar tópicos e palavras-chave nos materiais de apoio da disciplina e gerar diagramas. Nos artefatos, ele apoiou a localização das referências das [Metas de Usabilidade](../design-avaliacao-desenvolvimento/metas-de-usabilidade.md), a estruturação textual e a extração dos recortes bibliográficos do [planejamento do relato da Análise de Tarefas](../design-avaliacao-desenvolvimento/resultado-analise-de-tarefas.md), e a organização das tabelas, os modais de zoom e a formatação em Markdown dos relatos do [protótipo de papel](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md) e de [alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md). Na Etapa 8, apoiou a organização das páginas e a extração dos recortes do livro nas listas de verificação, em que elaborei os itens 11–15, além da leitura dos artefatos e da organização da minha [ficha de inspeção](../verificacao-etapa-8/inspecoes/pedro-rocha.md). O Gemini foi usado na correção ortográfica e em questões textuais. O Lovable foi empregado na versão inicial do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md) da minha tarefa (TAR-04 — Cronograma de Estudo), com base no [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md) e a partir do protótipo de papel.
 - **Facilidades:** O Claude agilizou a busca de conceitos e trechos do livro para fundamentar os artefatos, a leitura dos materiais extensos e a padronização das páginas. O Gemini facilitou a revisão ortográfica e deixou os textos mais claros. O Lovable permitiu transformar o protótipo de papel em uma versão navegável e publicada em pouco tempo, usada no teste-piloto e nas três sessões com usuários.
@@ -85,5 +86,6 @@ Utilizei principalmente o **Gemini** e a plataforma **Lovable**.
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de uso de IA generativa por Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 | `1.2` | 30/11/2026 | Preenchimento do relato individual de uso de IA generativa por Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
 | `1.3` | 30/11/2026 | Preenchimento do relato individual de uso de IA generativa por Pedro Rocha Ferreira Lima. | Pedro Rocha Ferreira Lima | — |
+| `1.4` | 30/11/2026 | Padronização do relato individual de uso de IA generativa de Daniel da Silva Batista (Uso e Finalidade, Facilidades e Dificuldades). | Daniel da Silva Batista | — |
 
 </div>
