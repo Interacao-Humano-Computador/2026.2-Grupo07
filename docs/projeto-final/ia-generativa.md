@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Levantamento do uso de IA a partir das tabelas de contribuição ([Seção 3.1](#31-daniel-da-silva-batista)). |
+| **Pedro Rocha Ferreira Lima** | Redação do relato individual de facilidades e dificuldades ([Seção 3.2](#32-pedro-rocha-ferreira-lima)). |
 | **Arthur Sismene Carvalho** | Redação do relato individual de uso de IA generativa, finalidade e facilidades/dificuldades ([Seção 3.3](#33-arthur-sismene-carvalho)). |
 | **Leonardo da Silva Lopes Júnior** | Redação do relato individual de uso de IA generativa, finalidade e facilidades/dificuldades ([Seção 3.4](#34-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
@@ -48,7 +49,11 @@ Comecei o projeto usando o **Gemini** e depois migrei para o **Claude**.
 
 ### 3.2 Pedro Rocha Ferreira Lima
 
-*(a preencher por Pedro: ferramentas usadas, finalidade, facilidades e dificuldades)*
+Foram utilizados Claudem, Gemini e a IA do Lovable.
+
+- **Uso e Finalidade:** Usei o Claude para resumir conteúdos, localizar tópicos e palavras-chave nos materiais de apoio da disciplina e gerar diagramas. Nos artefatos, ele apoiou a localização das referências das [Metas de Usabilidade](../design-avaliacao-desenvolvimento/metas-de-usabilidade.md), a estruturação textual e a extração dos recortes bibliográficos do [planejamento do relato da Análise de Tarefas](../design-avaliacao-desenvolvimento/resultado-analise-de-tarefas.md), e a organização das tabelas, os modais de zoom e a formatação em Markdown dos relatos do [protótipo de papel](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md) e de [alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md). Na Etapa 8, apoiou a organização das páginas e a extração dos recortes do livro nas listas de verificação, em que elaborei os itens 11–15, além da leitura dos artefatos e da organização da minha [ficha de inspeção](../verificacao-etapa-8/inspecoes/pedro-rocha.md). O Gemini foi usado na correção ortográfica e em questões textuais. O Lovable foi empregado na versão inicial do [protótipo de alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md) da minha tarefa (TAR-04 — Cronograma de Estudo), com base no [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md) e a partir do protótipo de papel.
+- **Facilidades:** O Claude agilizou a busca de conceitos e trechos do livro para fundamentar os artefatos, a leitura dos materiais extensos e a padronização das páginas. O Gemini facilitou a revisão ortográfica e deixou os textos mais claros. O Lovable permitiu transformar o protótipo de papel em uma versão navegável e publicada em pouco tempo, usada no teste-piloto e nas três sessões com usuários.
+- **Dificuldades:** Com o Claude, foi necessário conferir no material original os resumos, as citações e as páginas indicadas, além de revisar os diagramas quanto à notação da disciplina. Com o Gemini, algumas sugestões alteravam o sentido ou os termos técnicos de IHC e precisaram ser ajustadas. No Lovable, a versão inicial exigiu revisão para manter a fidelidade ao protótipo de papel e ao [Guia de Estilo](../design-avaliacao-desenvolvimento/guia-de-estilo.md), e ainda ficaram limitações, como a grade de 24 horas, que deixa os blocos noturnos fora da área visível, e os botões *Limpar* e *Limpar cronograma*, com nomes e estilo parecidos.
 
 ### 3.3 Arthur Sismene Carvalho
 
@@ -79,5 +84,6 @@ Utilizei principalmente o **Gemini** e a plataforma **Lovable**.
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de uso de IA generativa por Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 | `1.2` | 30/11/2026 | Preenchimento do relato individual de uso de IA generativa por Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
+| `1.3` | 30/11/2026 | Preenchimento do relato individual de uso de IA generativa por Pedro Rocha Ferreira Lima. | Pedro Rocha Ferreira Lima | — |
 
 </div>

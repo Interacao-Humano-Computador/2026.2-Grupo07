@@ -5,6 +5,7 @@
 | Membro | Contribuição |
 | :--- | :--- |
 | **Daniel da Silva Batista** | Estruturação da página; cada integrante preenche a própria seção ([Seção 2.1](#21-daniel-da-silva-batista)). |
+| **Pedro Rocha Ferreira Lima** | Redação do relato individual de facilidades e dificuldades ([Seção 2.2](#22-pedro-rocha-ferreira-lima)). |
 | **Arthur Sismene Carvalho** | Redação do relato individual de facilidades e dificuldades ([Seção 2.3](#23-arthur-sismene-carvalho)). |
 | **Leonardo da Silva Lopes Júnior** | Redação do relato individual de facilidades e dificuldades ([Seção 2.4](#24-leonardo-da-silva-lopes-junior)). |
 | **Claude (Anthropic)** | Apoio no levantamento dos artefatos do repositório e na organização da página (conforme Política de IA). |
@@ -29,9 +30,9 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 
 ### 2.2 Pedro Rocha Ferreira Lima
 
-**Facilidades:** *(a preencher por Pedro)*
+**Facilidades:** Tive facilidade principalmente nas partes práticas da disciplina como as entrevistas, protótipos, storyboard etc, acredito que consegui absorver bem oque o professor queria e também nas listas de verificação.
 
-**Dificuldades:** *(a preencher por Pedro)*
+**Dificuldades:** Dificuldade inicial para entender o padrão da disciplina e quais eram os focos principais, após isso consegui me adequador ao estilo de avaliação e exigência do professsor, alguns conteúdos do livro demorei a compreender algumas coisas também.
 
 ### 2.3 Arthur Sismene Carvalho
 
@@ -58,5 +59,6 @@ Este artefato atende ao item 13 do Projeto Final (SALES, 2026). Cada integrante 
 | `1.0` | 27/11/2026 | Criação do documento. | Daniel da Silva Batista | — |
 | `1.1` | 29/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Leonardo da Silva Lopes Júnior. | Leonardo da Silva Lopes Júnior | — |
 | `1.2` | 30/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Arthur Sismene Carvalho. | Arthur Sismene Carvalho | — |
+| `1.3` | 30/11/2026 | Preenchimento do relato individual de facilidades e dificuldades de Pedro Rocha Ferreira Lima. | Pedro Rocha Ferreira Lima | — |
 
 </div>
