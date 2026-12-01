@@ -106,6 +106,7 @@ A inspeção de cada conjunto de artefatos é registrada em uma ficha própria, 
 * [Daniel da Silva Batista](inspecoes/daniel-batista.md): inspeção dos artefatos de Pedro Rocha Ferreira Lima.
 * [Pedro Rocha Ferreira Lima](inspecoes/pedro-rocha.md): inspeção dos artefatos de Arthur Sismene Carvalho.
 * [Leonardo da Silva Lopes Júnior](inspecoes/leonardo-lopes.md): inspeção dos artefatos de Daniel da Silva Batista.
+* [Arthur Sismene Carvalho](inspecoes/arthur-carvalho.md): inspeção dos artefatos de Leonardo da Silva Lopes Júnior.
 * [Grupo 06 (Grupo -1)](inspecoes/grupo-06.md): inspeção de um exemplo de cada artefato do Grupo 06, com as 12 listas.
 * [Grupo 08 (Grupo +1)](inspecoes/grupo-08.md): inspeção de um exemplo de cada artefato do Grupo 08, com as 12 listas.
 
@@ -141,5 +142,6 @@ A Tabela 3 apresenta o cronograma da verificação:
 | `1.0` | 21/11/2026 | Criação da página da Etapa 8: método de inspeção de Fagan, planejamento da verificação e catálogo das listas de verificação. | Daniel da Silva Batista | — |
 | `1.1` | 24/11/2026 | Inclusão das fichas de inspeção de Pedro Rocha Ferreira Lima e Leonardo da Silva Lopes Júnior e atualização das contribuições. | Leonardo da Silva Lopes Júnior | — |
 | `1.2` | 30/11/2026 | Atualização da contribuição de Arthur Sismene Carvalho: itens 06–10 das 12 listas, com os recortes do livro. | Arthur Sismene Carvalho | — |
+| `1.3` | 01/12/2026 | Inclusão da ficha de inspeção de Arthur Sismene Carvalho (artefatos de Leonardo da Silva Lopes Júnior). | Arthur Sismene Carvalho | — |
 
 </div>
