@@ -258,6 +258,10 @@ A decomposição hierárquica é ilustrada na Figura 3, e a especificação deta
 
 A Tarefa 04 compreende o planejamento proativo da rotina de estudos do concurseiro, atividade essencial identificada na Análise Documental (`DOC-02`), segundo a qual a dispersão de disciplinas entre múltiplos editais concorrentes exige organização disciplinada do tempo de revisão. Centrada na persona **Lucas Ferreira Rocha (`PER-02`)**, a tarefa foi estruturada com alto dinamismo interativo: o candidato seleciona as disciplinas de interesse e define sua meta diária de estudo, o sistema distribui automaticamente os blocos de revisão conforme a carga horária disponível informada, sinaliza conflitos de horário com possibilidade de ajuste manual por arrastar e soltar, e exporta o cronograma final diretamente para sua agenda digital (.ics / Google Agenda).
 
+**Propósito da análise:** esta análise foi feita para orientar o reprojeto do portal, que não oferece ferramenta de planejamento de estudos, e para descobrir em que passos da montagem do cronograma o candidato tem maior chance de errar.
+
+**Critério de parada:** a decomposição parou quando o risco de erro da operação foi julgado aceitável ou quando a origem do problema já estava identificada e podia receber uma recomendação (BARBOSA et al., 2021, p. 192). Microações, como cliques e movimentos do ponteiro, não foram detalhadas por não mudarem as recomendações.
+
 A decomposição hierárquica é ilustrada na Figura 4, e sua especificação analítica é descrita na Tabela 5.
 
 #### Diagrama de Decomposição HTA (Figura 4)
@@ -282,24 +286,87 @@ A decomposição hierárquica é ilustrada na Figura 4, e sua especificação an
 
 <p align="center"><b>Tabela 5: Análise HTA da Tarefa 04</b></p>
 
-| Objetivos / Operações | Relações / Planos | Problemas Identificados | Recomendações de Usabilidade |
-| :--- | :--- | :--- | :--- |
-| **0. Criar cronograma personalizado de estudo** | **Plano `0.` (`1>2>3`):** Executar 1, 2 e 3 em sequência. | O portal atual não oferece ferramenta de planejamento de estudos, obrigando o concurseiro a montar cronogramas manualmente em planilhas avulsas, sem considerar a carga horária real disponível. | Projetar componente de Cronograma Inteligente de Estudos com distribuição automática de blocos de revisão e sincronização com agenda digital (`RF-DOC-04`). |
-| **1. Selecionar disciplinas e definir meta diária de estudo** | Operação funcional | Inexistência de qualquer mecanismo de priorização de disciplinas conforme o edital de interesse do candidato. | Disponibilizar formulário de seleção de disciplinas (extraídas do conteúdo programático do certame) com campo de meta diária de horas de estudo. |
-| **2. Organizar blocos de revisão** | **Plano `2.` (`1+2`):** Executar 2.1 e 2.2 em qualquer ordem (`+`). | Falta de visualização estruturada de como o tempo disponível deve ser distribuído entre as disciplinas selecionadas. | Implementar algoritmo de geração automática de blocos de revisão balanceados por disciplina e nível de prioridade. |
-| **2.1 Checar carga horária disponível e meta diária** | Operação cognitiva | O candidato não tem clareza de quantas horas semanais efetivamente possui livres para estudar. | Exibir painel de disponibilidade semanal com soma automática das horas livres informadas. |
-| **2.2 Verificar conflitos de horário** | **Plano `2.2.` (`1/2`):** Manter a distribuição sugerida pelo sistema **ou** ajustá-la manualmente (`/`), conforme preferência do candidato. | Cronogramas gerados automaticamente podem colidir com compromissos pessoais já existentes do concurseiro. | Sinalizar em destaque visual os blocos com conflito de horário e permitir reorganização imediata. |
-| **2.2.1 Manter distribuição sugerida pelo sistema** | Operação de interface | Falta de confiança do usuário na distribuição automática sem entender os critérios aplicados. | Exibir tooltip explicativo com a lógica de priorização usada na distribuição automática (ex.: peso da disciplina no edital). |
-| **2.2.2 Ajustar manualmente os blocos de estudo** | Operação funcional | Ferramentas de calendário tradicionais exigem muitos cliques para reorganizar um único bloco de estudo. | Disponibilizar edição por arrastar e soltar (*drag-and-drop*) dos blocos de revisão na grade semanal. |
-| **3. Configurar lembretes e sincronizar cronograma** | **Plano `3.` (`1>2`):** Executar 3.1 e depois 3.2 (`>`). | **Funcionalidade Ausente no Portal:** Não há como transformar o cronograma gerado em lembretes automáticos nem exportá-lo para aplicativos de agenda. | Construir configurador de lembretes por bloco de estudo e exportador de eventos padrão RFC 5545 (`.ics`). |
-| **3.1 Definir horário de início e duração dos blocos** | Operação funcional | Candidatos abandonam o cronograma por falta de lembretes no horário certo de iniciar cada sessão de estudo. | Permitir configuração de horário de início e duração de cada bloco, com antecedência de notificação (15min, 30min). |
-| **3.2 Exportar cronograma (.ics) com alertas de 24h e 2h** | Operação funcional | Necessidade de transcrever manualmente todos os blocos de estudo para a agenda do smartphone. | Disponibilizar botão de exportação com geração automática de alertas programados para 24h e 2h antes de cada bloco. |
+| Objetivos / Operações | Relações / Planos | Entrada (*input*) | *Feedback* | Problemas Identificados | Recomendações de Usabilidade |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **0. Criar cronograma personalizado de estudo** | **Plano `0.` (`1>2>3`):** Executar 1, 2 e 3 em sequência. | Interesse em um ou mais editais e horas livres na semana | Cronograma completo visível na grade e exportado | O portal atual não oferece ferramenta de planejamento de estudos, obrigando o concurseiro a montar cronogramas manualmente em planilhas avulsas, sem considerar a carga horária real disponível. | Projetar componente de Cronograma Inteligente de Estudos com distribuição automática de blocos de revisão e sincronização com agenda digital (`RF-DOC-04`). |
+| **1. Selecionar disciplinas e definir meta diária de estudo** | Operação funcional | Edital escolhido e formulário de disciplinas aberto | Disciplinas marcadas e meta diária exibidas na tela | Inexistência de qualquer mecanismo de priorização de disciplinas conforme o edital de interesse do candidato. | Disponibilizar formulário de seleção de disciplinas (extraídas do conteúdo programático do certame) com campo de meta diária de horas de estudo. |
+| **2. Organizar blocos de revisão** | **Plano `2.` (`1>2`):** Executar 2.1 e depois 2.2 (`>`). | Disciplinas e meta diária informadas | Blocos distribuídos na grade semanal | Falta de visualização estruturada de como o tempo disponível deve ser distribuído entre as disciplinas selecionadas. | Implementar algoritmo de geração automática de blocos de revisão balanceados por disciplina e nível de prioridade. |
+| **2.1 Checar carga horária disponível e meta diária** | Operação cognitiva | Blocos sugeridos exibidos | Soma das horas livres comparada com a meta diária | O candidato não tem clareza de quantas horas semanais efetivamente possui livres para estudar. | Exibir painel de disponibilidade semanal com soma automática das horas livres informadas. |
+| **2.2 Verificar conflitos de horário** | **Plano `2.2.` (`1/2`):** Manter a distribuição sugerida pelo sistema **ou** ajustá-la manualmente (`/`), conforme preferência do candidato. | Carga horária conferida | Conflitos destacados ou grade sem conflitos | Cronogramas gerados automaticamente podem colidir com compromissos pessoais já existentes do concurseiro. | Sinalizar em destaque visual os blocos com conflito de horário e permitir reorganização imediata. |
+| **2.2.1 Manter distribuição sugerida pelo sistema** | Operação de interface | Grade sugerida considerada adequada | Distribuição confirmada na grade | Falta de confiança do usuário na distribuição automática sem entender os critérios aplicados. | Exibir tooltip explicativo com a lógica de priorização usada na distribuição automática (ex.: peso da disciplina no edital). |
+| **2.2.2 Ajustar manualmente os blocos de estudo** | Operação funcional | Bloco em conflito ou fora da preferência | Bloco na nova posição e destaque de conflito removido | Ferramentas de calendário tradicionais exigem muitos cliques para reorganizar um único bloco de estudo. | Disponibilizar edição por arrastar e soltar (*drag-and-drop*) dos blocos de revisão na grade semanal. |
+| **3. Configurar lembretes e sincronizar cronograma** | **Plano `3.` (`1>2`):** Executar 3.1 e depois 3.2 (`>`). | Grade definida | Lembretes ativos e arquivo exportado | **Funcionalidade Ausente no Portal:** Não há como transformar o cronograma gerado em lembretes automáticos nem exportá-lo para aplicativos de agenda. | Construir configurador de lembretes por bloco de estudo e exportador de eventos padrão RFC 5545 (`.ics`). |
+| **3.1 Definir horário de início e duração dos blocos** | Operação funcional | Bloco selecionado para receber lembrete | Horário e duração exibidos no bloco | Candidatos abandonam o cronograma por falta de lembretes no horário certo de iniciar cada sessão de estudo. | Permitir configuração de horário de início e duração de cada bloco, com antecedência de notificação (15min, 30min). |
+| **3.2 Exportar cronograma (.ics) com alertas de 24h e 2h** | Operação funcional | Horários definidos e comando de exportação acionado | Arquivo `.ics` gerado e aviso de conclusão | Necessidade de transcrever manualmente todos os blocos de estudo para a agenda do smartphone. | Disponibilizar botão de exportação com geração automática de alertas programados para 24h e 2h antes de cada bloco. |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026), com base na Análise Documental DOC-02 e na Persona PER-02.</p>
 
 </div>
 
 ---
+
+##### Operações Críticas e Tipos de Erro
+
+A Tabela 5.1 indica, para cada operação, a probabilidade e o custo da falha e o tipo de erro humano que está por trás do problema. As operações **críticas** são as que têm pelo menos um dos dois fatores (p ou c) alto:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 5.1: Operações Críticas e Tipos de Erro da Tarefa 04</b></p>
+
+| Operação | Probabilidade de falha (p) | Custo da falha (c) | Crítica? | Tipo de erro (Reason, 1991) | Exemplo de erro |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1. Selecionar disciplinas e definir meta diária | Média | Alto | **Sim** | Conhecimento | Definir uma meta que não cabe na semana por não conhecer o peso das disciplinas |
+| 2.1 Checar carga horária disponível e meta diária | Alta | Alto | **Sim** | Conhecimento | Superestimar as horas livres |
+| 2.2.1 Manter distribuição sugerida | Média | Médio | Não | Regra | Aceitar a sugestão sem conferir compromissos já assumidos |
+| 2.2.2 Ajustar manualmente os blocos | Alta | Médio | **Sim** | Habilidade | Soltar o bloco na célula vizinha ou sobre um horário ocupado |
+| 3.1 Definir horário de início e duração | Média | Médio | Não | Habilidade | Escolher o horário errado na lista |
+| 3.2 Exportar cronograma (.ics) | Baixa | Médio | Não | Regra | Exportar antes de terminar os ajustes |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026), com base em Barbosa et al. (2021, p. 192-193). Estimativas qualitativas do autor, não medidas com usuários.</p>
+
+</div>
+
+As Figuras 4.1 a 4.4 reproduzem os trechos do livro usados nesta correção:
+
+<div align="center">
+
+<p align="center"><b>Figura 4.1: Referência Bibliográfica — Plano e Operação</b></p>
+
+<img src="../../../assets/images/correcoes-etapa-8-pedro/hta-plano-operacao-p191.png" alt="Trecho de Barbosa et al. (2021, p. 191) sobre planos e operações" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 191).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 4.2: Referência Bibliográfica — Entrada, Ação e Feedback</b></p>
+
+<img src="../../../assets/images/correcoes-etapa-8-pedro/hta-entrada-feedback-p191.png" alt="Trecho de Barbosa et al. (2021, p. 191) sobre entrada, ação e feedback das operações" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 191).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 4.3: Referência Bibliográfica — Critério de Parada</b></p>
+
+<img src="../../../assets/images/correcoes-etapa-8-pedro/hta-criterio-parada-p192.png" alt="Trecho de Barbosa et al. (2021, p. 192) sobre o critério de parada" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 192).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 4.4: Referência Bibliográfica — Operações Significativas e Erro Humano</b></p>
+
+<img src="../../../assets/images/correcoes-etapa-8-pedro/hta-erro-humano-p193.png" alt="Trecho de Barbosa et al. (2021, p. 193) sobre operações significativas e tipos de erro humano" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 193).</p>
+
+</div>
 
 ---
 
@@ -592,5 +659,6 @@ flowchart TD
 | `1.5` | 09/10/2026 | Atendimento às OBS da avaliação docente: inclusão da Tabela 1 com legenda e notação formal da HTA (objetivos, planos e operações), consolidação da matriz em 8 tarefas completas dos 4 membros ativos, correção do cabeçalho da Tabela de Contribuição, padronização visual dos diagramas no estilo de Barbosa & Silva (2010) eliminando tons rosados e adequação das Referências Bibliográficas (ABNT). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho |
 | `1.6` | 22/10/2026 | Remodelagem formal da Tarefa 08 (TAR-08) em HTA: substituição do formulário de alertas assíncronos pela funcionalidade interativa de Calendário Pessoal de Concursos (Tabela 2, Seção 6.2, diagrama Mermaid e Tabela 9), atendendo ao feedback docente sobre interatividade do sistema. | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
 | `1.7` | 25/10/2026 | Remodelagem formal da Tarefa 04 (TAR-04) em HTA: substituição da timeline de acompanhamento de certame pela funcionalidade de Criação de Cronograma Personalizado de Estudo (Tabela 2, Seção 4.2, Figura 4 e Tabela 5), com distribuição automática de blocos de revisão, detecção de conflitos de horário e sincronização de lembretes. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
+| `1.8` | 30/11/2026 | Correção dos defeitos da inspeção da Etapa 8 na TAR-04 (HTA-03, HTA-04, HTA-05, HTA-10, HTA-11, HTA-13 e HTA-15): plano 2 como sequência, entrada e feedback, critério de parada, propósito, operações críticas e tipos de erro. | Pedro Rocha Ferreira Lima | — |
 
 </div>

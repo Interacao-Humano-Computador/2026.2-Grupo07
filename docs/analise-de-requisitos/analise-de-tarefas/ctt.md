@@ -291,6 +291,9 @@ A árvore de tarefas CTT é apresentada na Figura 4, e sua especificação forma
 | **Distribuir e verificar conflitos** | Abstrata | `>>` | Exame visual da distribuição proposta e identificação de sobreposições com compromissos pessoais. |
 | **Avaliar carga horária disponível** | Usuário | `\|\|\|` | Julgamento cognitivo sobre a viabilidade do volume de horas semanais destinado a cada disciplina. |
 | **Checar meta diária de estudo** | Usuário | `>>` | Avaliação da aderência dos blocos sugeridos à meta diária definida previamente. |
+| **Decidir sobre a distribuição** | Abstrata | - | Escolha entre aceitar a distribuição sugerida e ajustá-la, correspondente ao plano 2.2 (`1/2`) da HTA. |
+| **Manter distribuição sugerida** | Interação | `[]` | Confirmação da distribuição proposta. Ao iniciar esta tarefa, o ajuste manual deixa de estar disponível naquele ciclo. |
+| **Ajustar manualmente** | Abstrata | - | Alternativa à tarefa anterior, com a edição dos blocos na grade. |
 | **Acionar ajuste manual de blocos** | Interação | `[]>>` | Acionamento da edição por arrastar e soltar (*drag-and-drop*) de um bloco em conflito de horário. |
 | **Exibir editor de blocos de estudo** | Sistema | - | Apresentação da grade semanal editável com realce visual dos blocos reposicionados. |
 | **Configurar lembretes e sincronizar** | Abstrata | - | Subtarefa de automatização de notificações e integração do cronograma com a agenda pessoal do concurseiro. |
@@ -300,6 +303,18 @@ A árvore de tarefas CTT é apresentada na Figura 4, e sua especificação forma
 | **Emitir arquivo de cronograma** | Sistema | - | Emissão de arquivo `.ics` com alarmes preventivos de 24 horas e 2 horas de antecedência de cada bloco. |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+A Figura 4.1 reproduz a definição do operador de escolha, usado entre "Manter distribuição sugerida" e "Ajustar manualmente":
+
+<div align="center">
+
+<p align="center"><b>Figura 4.1: Referência Bibliográfica — Operador de Escolha</b></p>
+
+<img src="../../../assets/images/correcoes-etapa-8-pedro/ctt-escolha-p200.png" alt="Trecho de Barbosa et al. (2021, p. 200) sobre o operador de escolha" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 200).</p>
 
 </div>
 
@@ -638,5 +653,6 @@ flowchart TD
 | `1.5` | 09/10/2026 | Atendimento às OBS da avaliação docente: consolidação da matriz em exatamente 8 tarefas dos 4 integrantes ativos, padronização visual dos diagramas CTT no estilo do livro (Barbosa e Silva, 2010) eliminando tons rosados, correção do cabeçalho da Tabela de Contribuição e adequação de Referências Bibliográficas (ABNT). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima, Arthur Sismene Carvalho |
 | `1.6` | 22/10/2026 | Remodelagem formal da Tarefa 08 (TAR-08) no CTT: modelagem da árvore de tarefas do Calendário Pessoal de Concursos com operadores temporais formais (>>, []>>, [], |||) e tabela de especificação de nós (Tabela 10), atendendo ao feedback docente. | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
 | `1.7` | 25/10/2026 | Remodelagem formal da Tarefa 04 (TAR-04) no CTT: substituição da árvore de timeline de acompanhamento de certame pela árvore de Criação de Cronograma Personalizado de Estudo (Figura 4 e Tabela 6), com operadores temporais formais (`>>`, `[]>>`, `\|\|\|`) para distribuição de blocos de revisão e sincronização de lembretes. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
+| `1.8` | 30/11/2026 | Correção do defeito CTT-06 da inspeção da Etapa 8 na TAR-04: inclusão da escolha (`[]`) entre manter a distribuição sugerida e ajustá-la manualmente (Figura 4 e Tabela 6). | Pedro Rocha Ferreira Lima | — |
 
 </div>

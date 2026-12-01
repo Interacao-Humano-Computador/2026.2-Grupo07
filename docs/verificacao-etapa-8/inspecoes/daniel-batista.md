@@ -46,7 +46,7 @@ A Tabela 2 apresenta os artefatos inspecionados e a lista de verificação aplic
 | :---: | :--- | :--- |
 | 1 | [Perfil do Usuário](../../analise-de-requisitos/perfil-de-usuario.md) — síntese dos três perfis e entrevista USR-02 | [Perfil de Usuário](../listas/perfil-usuario.md) |
 | 2 | [Personas](../../analise-de-requisitos/personas.md) — PER-02 (Lucas Ferreira Rocha) | [Personas](../listas/personas.md) |
-| 3 | [Cenários](../../analise-de-requisitos/cenarios.md#44-cenario-04-acompanhamento-de-timeline-de-fases-com-simulador-de-prazos-recursais-e-sincronizacao-cen-04) — CEN-04 | [Cenários](../listas/cenarios.md) |
+| 3 | [Cenários](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) — CEN-04 | [Cenários](../listas/cenarios.md) |
 | 4 | [HTA](../../analise-de-requisitos/analise-de-tarefas/hta.md) — TAR-04 | [HTA v2](../listas/hta-v2.md) |
 | 5 | [CTT](../../analise-de-requisitos/analise-de-tarefas/ctt.md) — TAR-04 | [CTT v2](../listas/ctt-v2.md) |
 | 6 | [Planejamento do Relato da Análise de Tarefas](../../design-avaliacao-desenvolvimento/resultado-analise-de-tarefas.md) | [Planejamento do Relato](../listas/planejamento-relato.md) |
@@ -541,25 +541,96 @@ A severidade de cada defeito segue a escala de três níveis usada nos planejame
 
 ## 5. Correção
 
-> **Nota:** a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na [Seção 4](#4-inspecao), na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.
+> **Nota:** as correções foram feitas em 30/11/2026. Os 70 defeitos e a resposta original do inspetor continuam na [Seção 4](#4-inspecao). O que dependia de algo que não ocorreu nas sessões foi registrado como **limitação**, sem inclusão de dados posteriores.
 
-O autor corrige os itens com resposta "Não" ou "Incompleto" e registra, para cada um, o link da correção (commit ou pull request) na Tabela 15.
+A Tabela 15 registra a correção de cada defeito: **Corrigido** (o artefato passou a atender ao item), **Parcial** (atende em parte), **Limitação registrada** (não pode ser corrigido sem nova coleta) e **Pendente** (ainda depende do autor).
 
 <div align="center" markdown="1">
 
 <p align="center"><b>Tabela 15: Correção dos Defeitos</b></p>
 
-| Defeito | Responsável | Correção (link) | Situação |
-| :---: | :--- | :--- | :---: |
-| Itens com resposta Não ou Incompleto | Pedro Rocha Ferreira Lima | — | Pendente |
+| Item | Responsável | Correção | Situação | Observação |
+| :---: | :--- | :--- | :---: | :--- |
+| **PU-02** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Limitação registrada | A entrevista USR-02 não foi realizada |
+| **PU-03** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Parcial | Só há a proporção na amostra de sessões |
+| **PU-14** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Parcial | Só há a proporção na amostra de sessões |
+| **PU-06** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Corrigido | — |
+| **PU-10** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Corrigido | — |
+| **PU-12** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Corrigido | — |
+| **PU-07** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Parcial | O tempo de uso do portal não foi coletado |
+| **PU-11** | Pedro Rocha Ferreira Lima | [Perfil do Usuário, Seção 4.5](../../analise-de-requisitos/perfil-de-usuario.md#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) | Parcial | Revisão com as sessões posteriores, sem a USR-02 |
+| **PE-01** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Pendente | Falta a foto da persona |
+| **PE-07** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Corrigido | — |
+| **PE-11** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Corrigido | — |
+| **PE-12** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Corrigido | — |
+| **PE-14** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Corrigido | — |
+| **PE-15** | Pedro Rocha Ferreira Lima | [Personas, Seção 4.2](../../analise-de-requisitos/personas.md#42-persona-2-lucas-ferreira-rocha-responsavel-pedro-rocha-ferreira-lima) | Corrigido | — |
+| **CE-05** | Pedro Rocha Ferreira Lima | [Cenário 04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) | Corrigido | — |
+| **CE-10** | Pedro Rocha Ferreira Lima | [Cenário 04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) | Corrigido | — |
+| **CE-09** | Pedro Rocha Ferreira Lima | [Cenário 04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) | Parcial | Relação reconstituída depois dos protótipos |
+| **HTA-03** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-04** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-05** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-10** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-11** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-13** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **HTA-15** | Pedro Rocha Ferreira Lima | [HTA, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **CTT-06** | Pedro Rocha Ferreira Lima | [CTT, Seção 4.2](../../analise-de-requisitos/analise-de-tarefas/ctt.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) | Corrigido | — |
+| **RL-10** | Pedro Rocha Ferreira Lima | [Planejamento do Relato, Seção 3.5](../../design-avaliacao-desenvolvimento/resultado-analise-de-tarefas.md#35-problemas-e-dificuldades-encontrados) | Corrigido | — |
+| **SB-02** | Pedro Rocha Ferreira Lima | [Cenário 04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) | Corrigido | CEN-04 remodelado |
+| **SB-08** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Parcial | Complemento em texto; falta redesenhar as telas dos quadros 2 a 4 |
+| **SB-09** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Parcial | Complemento em texto; falta redesenhar as telas dos quadros 2 a 4 |
+| **SB-10** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Parcial | Complemento em texto; falta redesenhar as telas dos quadros 2 a 4 |
+| **SB-11** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Corrigido | — |
+| **SB-12** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Corrigido | — |
+| **SB-15** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Corrigido | — |
+| **SB-13** | Pedro Rocha Ferreira Lima | [SB-02, Seção 2.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#23-complemento-do-storyboard-correcao-da-etapa-8) | Corrigido | Registrado que não houve redesenho |
+| **PP-01** | Pedro Rocha Ferreira Lima | [Papel, Seção 2](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#2-apresentacao-das-pecas-do-prototipo-de-papel) | Corrigido | Fotos extraídas das gravações |
+| **PP-02** | Pedro Rocha Ferreira Lima | [Papel, Seção 2](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#2-apresentacao-das-pecas-do-prototipo-de-papel) | Corrigido | Fotos extraídas das gravações |
+| **PP-03** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#68-limitacoes-da-avaliacao) | Limitação registrada | Houve um único avaliador |
+| **PP-04** | Pedro Rocha Ferreira Lima | [Papel, Seção 5.4](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#54-comportamento-observado-por-sessao) | Parcial | Problemas registrados por sessão; não houve correções entre elas |
+| **PP-05** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.7](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#67-priorizacao-dos-problemas-e-cobertura-da-tarefa) | Corrigido | — |
+| **PP-07** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.7](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#67-priorizacao-dos-problemas-e-cobertura-da-tarefa) | Parcial | Recorte explicitado; o fluxo completo não foi prototipado |
+| **PP-10** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#68-limitacoes-da-avaliacao) | Limitação registrada | Não ocorreu nas sessões |
+| **PP-12** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#68-limitacoes-da-avaliacao) | Limitação registrada | Não ocorreu nas sessões |
+| **PP-14** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#68-limitacoes-da-avaliacao) | Limitação registrada | Não ocorreu nas sessões |
+| **PP-15** | Pedro Rocha Ferreira Lima | [Papel, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#68-limitacoes-da-avaliacao) | Limitação registrada | Não ocorreu nas sessões |
+| **PP-11** | Pedro Rocha Ferreira Lima | [Papel, Seção 5.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#53-conducao-das-sessoes) | Parcial | Orientação registrada; faltou explicar como tocar no papel |
+| **AF-04** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.7](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#67-do-prototipo-de-papel-a-alta-fidelidade) | Corrigido | — |
+| **AF-05** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.8](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#68-registro-das-decisoes-de-design) | Corrigido | — |
+| **AF-06** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.11](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#611-melhorias-pendentes-no-prototipo) | Pendente | Depende de alteração no protótipo do Lovable |
+| **AF-07** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.11](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#611-melhorias-pendentes-no-prototipo) | Pendente | Depende de alteração no protótipo do Lovable |
+| **AF-09** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.11](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#611-melhorias-pendentes-no-prototipo) | Pendente | Depende de alteração no protótipo do Lovable |
+| **AF-10** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.11](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#611-melhorias-pendentes-no-prototipo) | Pendente | Depende de alteração no protótipo do Lovable |
+| **AF-13** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.9](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#69-comparacao-com-as-metas-de-usabilidade) | Parcial | As metas não tratam do cronograma; M6 não foi coletada |
+| **TP-01** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-05** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-06** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-10** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-12** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-15** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Limitação registrada | O piloto não teve participante |
+| **TP-03** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Parcial | Análise registrada; não houve ajustes |
+| **TP-11** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Parcial | Análise registrada; não houve ajustes |
+| **TP-07** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Corrigido | — |
+| **TP-08** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Parcial | Só o que aparece na gravação |
+| **TP-14** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 4.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#43-analise-do-teste-piloto) | Parcial | Só o que aparece na gravação |
+| **TU-01** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Limitação registrada | Não ocorreu nas sessões |
+| **TU-12** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Limitação registrada | Não ocorreu nas sessões |
+| **TU-15** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Limitação registrada | Não ocorreu nas sessões |
+| **TU-07** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Parcial | Falas registradas; gestos não foram anotados |
+| **TU-09** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Parcial | Perguntas feitas registradas; as que faltaram não podem ser refeitas |
+| **TU-10** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 5.3](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#53-desempenho-nas-tarefas-e-feedbacks-coletados) | Corrigido | — |
+| **TU-11** | Pedro Rocha Ferreira Lima | [Alta fidelidade, Seção 6.10](../../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#610-conducao-das-sessoes) | Parcial | Há apresentação inicial, sem conversa de aquecimento |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 
 </div>
 
+Resumo das 70 correções: 31 corrigidos, 19 parciais, 15 com limitação registrada, 5 pendentes.
+
 ## 6. Acompanhamento
 
-> **Nota:** a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na [Seção 4](#4-inspecao), na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.
+> **Nota:** o acompanhamento cabe ao inspetor e ainda não foi feito. As correções a conferir estão na [Seção 5](#5-correcao).
 
 O inspetor confere se cada correção resolveu o defeito correspondente. Defeitos de severidade Alta exigem nova inspeção do item; os demais podem ser aceitos pela conferência do inspetor. A decisão final é registrada na Tabela 16.
 
@@ -591,5 +662,6 @@ O inspetor confere se cada correção resolveu o defeito correspondente. Defeito
 | `1.1` | 22/11/2026 | Aplicação dos itens 06 a 10 (autoria de Arthur Sismene Carvalho) das 11 listas aos artefatos de Pedro Rocha Ferreira Lima: 110 itens no total e 42 defeitos registrados. | Daniel da Silva Batista | — |
 | `1.2` | 22/11/2026 | Aplicação dos itens 11 a 15 (autoria de Pedro Rocha Ferreira Lima) das 11 listas: 165 itens no total e 68 defeitos registrados. | Daniel da Silva Batista | — |
 | `1.3` | 22/11/2026 | Revisão dos itens PP-01 e PP-02 (fotos do protótipo de papel não carregam), nota sobre as partes incompletas do relato do protótipo de papel e inclusão dos vídeos de inspeção: 70 defeitos registrados. | Daniel da Silva Batista | — |
+| `1.4` | 30/11/2026 | Registro da correção dos 70 defeitos pelo autor dos artefatos (Seção 5 e Tabela 15); acompanhamento pendente. | Pedro Rocha Ferreira Lima | — |
 
 </div>

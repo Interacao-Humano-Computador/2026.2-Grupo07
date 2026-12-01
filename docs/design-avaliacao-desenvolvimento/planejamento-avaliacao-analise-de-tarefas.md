@@ -147,7 +147,7 @@ Entram na avaliação as **oito tarefas** da versão vigente da matriz de tarefa
 | **TAR-01** | Parametrizar busca avançada multicritério e comparar editais concorrentes lado a lado | CEN-01 | PER-01 — Maria Helena dos Santos | Daniel da Silva Batista |
 | **TAR-02** | Montar e exportar caderno personalizado de provas anteriores com gabarito comentado integrado | CEN-02 | PER-01 — Maria Helena dos Santos | Daniel da Silva Batista |
 | **TAR-03** | Explorar mapa interativo georreferenciado de oportunidades com cálculo de mobilidade | CEN-03 | PER-02 — Lucas Ferreira Rocha | Pedro Rocha Ferreira Lima |
-| **TAR-04** | Acompanhar timeline interativa de fases do certame com simulador de prazos recursais e sincronização de calendário | CEN-04 | PER-02 — Lucas Ferreira Rocha | Pedro Rocha Ferreira Lima |
+| **TAR-04** | Criar cronograma personalizado de estudo com distribuição de blocos de revisão e sincronização de lembretes | CEN-04 | PER-02 — Lucas Ferreira Rocha | Pedro Rocha Ferreira Lima |
 | **TAR-05** | Simulado online interativo com feedback automático de gabarito | CEN-05 | PER-03 — Thiago Moraes Albuquerque | Arthur Sismene Carvalho |
 | **TAR-06** | Busca de oportunidades de estágio | CEN-06 | PER-03 — Thiago Moraes Albuquerque | Arthur Sismene Carvalho |
 | **TAR-07** | Consulta a videoaulas e dicas didáticas | CEN-07 | PER-04 — Renata Cristina Freitas | Leonardo da Silva Lopes Júnior |
@@ -166,7 +166,7 @@ A inspeção por pares e as entrevistas com usuários concentram-se nas **quatro
 | Sessão | Participante | Tarefa validada | Perfil de Usuário | Entrevistador |
 | :---: | :---: | :--- | :--- | :--- |
 | **S1** | USR-06 | TAR-01 — Parametrizar busca avançada multicritério e comparar editais | Perfil 1 — Candidato/Concurseiro | Daniel da Silva Batista |
-| **S2** | USR-07 | TAR-04 — Acompanhar timeline interativa de fases do certame | Perfil 1 — Candidato/Concurseiro | Pedro Rocha Ferreira Lima |
+| **S2** | USR-07 | TAR-04 — Criar cronograma personalizado de estudo | Perfil 1 — Candidato/Concurseiro | Pedro Rocha Ferreira Lima |
 | **S3** | USR-08 | TAR-05 — Simulado online interativo com feedback automático | Perfil 1 — Candidato/Concurseiro | Arthur Sismene Carvalho |
 | **S4** | USR-09 | TAR-08 — Gerenciar Calendário Pessoal de Concursos | Perfil 1 — Candidato/Concurseiro | Leonardo da Silva Lopes Júnior |
 
@@ -393,6 +393,7 @@ A escolha das TAR-03 e TAR-04 para o piloto é deliberada: são as duas tarefas 
 | `1.0` | 13/10/2026 | Criação do planejamento da avaliação da análise de tarefas: objetivos, perguntas, métodos (framework DECIDE), questões práticas, questões éticas e teste-piloto. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `1.1` | 13/10/2026 | Atualização do escopo para a versão vigente da matriz de tarefas; vínculo de cada tarefa ao cenário e à persona; revisão do roteiro de entrevista para tarefas do sistema reprojetado; inclusão da verificação de coerência com cenário e persona (PA-07). | Daniel da Silva Batista | Arthur Sismene Carvalho |
 | `1.2` | 13/10/2026 | Padronização visual conforme o Planejamento da Avaliação do Storyboard: Tabela de Contribuição, legendas e fontes centralizadas em tabelas e figuras, numeração das seções, formatação da bibliografia e data do teste-piloto concentrada na Tabela 7; correção do link para o Planejamento do Relato dos Resultados. | Daniel da Silva Batista | Arthur Sismene Carvalho |
+| `1.3` | 30/11/2026 | Atualização do enunciado da TAR-04, remodelada em 25/10/2026. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
 

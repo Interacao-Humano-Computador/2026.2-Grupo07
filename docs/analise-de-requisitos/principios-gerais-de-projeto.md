@@ -246,7 +246,7 @@ A Figura 8 apresenta o texto teórico da referência bibliográfica:
 Conforme demonstrado nos dados da Análise Documental DOC-02 (Pedro Rocha), cerca de 80% dos editais sofrem retificações e erratas nas primeiras semanas de publicação, alterando cronogramas, requisitos ou conteúdos programáticos.
 
 #### 3.6.3 Violação Identificada
-No PCI Concursos, quando uma banca organizadora publica uma retificação de cronograma (conforme narrado no Cenário CEN-04 de Lucas Ferreira), a notícia original permanece com seu título idêntico e o aviso da retificação é simplesmente inserido como uma pequena linha de texto no rodapé da página. Não há selo cromático ou badge no topo sinalizando "EDITAL RETIFICADO", fazendo com que o candidato desavisado confie em prazos desatualizados.
+No PCI Concursos, quando uma banca organizadora publica uma retificação de cronograma (conforme a Análise Documental DOC-02 e as dores da persona Lucas Ferreira), a notícia original permanece com seu título idêntico e o aviso da retificação é simplesmente inserido como uma pequena linha de texto no rodapé da página. Não há selo cromático ou badge no topo sinalizando "EDITAL RETIFICADO", fazendo com que o candidato desavisado confie em prazos desatualizados.
 
 #### 3.6.4 Sugestão de Reprojeto
 Implementar badges visuais de alto contraste ("RETIFICADO", "PRORROGADO", "NOVO GABARITO") exibidos no topo dos cards e no cabeçalho das notícias, com destaque temporal da última alteração efetuada.

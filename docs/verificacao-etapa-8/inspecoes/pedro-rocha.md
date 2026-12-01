@@ -50,7 +50,7 @@ A Tabela 2 apresenta os artefatos inspecionados e a lista de verificação aplic
 | 2 | [Personas](../../analise-de-requisitos/personas.md#43-persona-3-thiago-moraes-albuquerque-responsavel-arthur-sismene-carvalho) — PER-03 (Thiago Moraes Albuquerque) | [Personas](../listas/personas.md) |
 | 3 | [Cenários](../../analise-de-requisitos/cenarios.md#45-cenario-05-resolucao-de-simulado-online-interativo-com-feedback-de-gabarito-no-smartphone-cen-05) — CEN-05 e CEN-06 | [Cenários](../listas/cenarios.md) |
 | 4 | [HTA](../../analise-de-requisitos/analise-de-tarefas/hta.md#51-tarefa-05-realizar-simulado-de-questoes-online-interativo-com-feedback-automatico-de-gabarito-e-diagnostico-de-desempenho-tar-05) — TAR-05 e TAR-06 | [HTA v2](../listas/hta-v2.md) |
-| 5 | [CTT](../../analise-de-requisitos/analise-de-tarefas/ctt.md#51-tarefa-05-realizar-simulado-de-questoes-online-com-feedback-de-gabarito-tar-05) — TAR-05 e TAR-06 | [CTT v2](../listas/ctt-v2.md) |
+| 5 | [CTT](../../analise-de-requisitos/analise-de-tarefas/ctt.md#51-tarefa-05-realizar-simulado-de-questoes-online-interativo-com-feedback-automatico-de-gabarito-e-diagnostico-de-desempenho-tar-05) — TAR-05 e TAR-06 | [CTT v2](../listas/ctt-v2.md) |
 | 6 | [Storyboard SB-03](../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho.md#2-storyboard-individual-sb-03) | [Storyboard v2](../listas/storyboard-v2.md) |
 | 7 | [Relato do Protótipo de Papel](../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho-prototipo-papel.md) | [Protótipo de Papel v2](../listas/prototipo-papel-v2.md) |
 | 8 | [Relato do Protótipo de Alta Fidelidade](../../design-avaliacao-desenvolvimento/etapa-5/arthur-carvalho-alta-fidelidade.md) | [Protótipo de Alta Fidelidade v2](../listas/prototipo-alta-fidelidade-v2.md) |
