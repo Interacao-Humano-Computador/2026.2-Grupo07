@@ -402,3 +402,5 @@ O inspetor confere se cada correção resolveu o defeito correspondente. Defeito
 | :---: | :---: | :--- | :---: | :---: |
 | `1.0` | 22/11/2026 | Planejamento, preparação e inspeção dos 10 artefatos de Arthur Sismene Carvalho (Seções 4.1 a 4.10) com as listas de verificação da Etapa 8, com registro dos defeitos na observação de cada item. | Pedro Rocha Ferreira Lima | — |
 | `1.1` | 30/11/2026 | Fechamento da estrutura da ficha conforme o padrão do grupo: Síntese da Inspeção (Seção 4.11), Correção (Seção 5), Acompanhamento (Seção 6), Referências e Histórico de Versões. | Arthur Sismene Carvalho | — |
+
+</div>
