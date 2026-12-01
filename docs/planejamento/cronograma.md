@@ -121,8 +121,6 @@ Na Tabela 4, tem-se o registro do cronograma real de execução das atividades d
 | Modelagem da Persona PER-03 e dos Cenários CEN-05 e CEN-06 | Início: 27/09<br>Fim: 27/09 | Arthur Sismene Carvalho | Início: 27/09<br>Fim: 27/09 | Daniel da Silva Batista |
 | Modelagem HTA e CTT das Tarefas 05 e 06 | Início: 27/09<br>Fim: 27/09 | Arthur Sismene Carvalho | Início: 27/09<br>Fim: 27/09 | Daniel da Silva Batista |
 | Gravação da Verificação do Grupo 08 | Início: 27/09<br>Fim: 27/09 | Arthur Sismene Carvalho | Início: 27/09<br>Fim: 27/09 | Daniel da Silva Batista |
-| Condução das Entrevistas Individuais USR-03 a USR-05 | *Em andamento* | Arthur Sismene, João Vitor, Leonardo Lopes | A definir | Daniel da Silva Batista |
-| Preenchimento Individual de Personas, Cenários e Tarefas (Membros 4 e 5) | *Em andamento* | João Vitor, Leonardo Lopes | A definir | Daniel da Silva Batista |
 | Reunião de Alinhamento e Ata da Etapa 2 | Início: 26/09<br>Fim: 27/09 | Todos os integrantes | Início: 27/09<br>Fim: 27/09 | Todos os integrantes |
 | Gravação da Apresentação da Etapa 2 | Início: 26/09<br>Fim: 27/09 | Todos os integrantes | Início: 27/09<br>Fim: 27/09 | Todos os integrantes |
 
@@ -452,6 +450,7 @@ Na Tabela 17, tem-se o cronograma planejado para as atividades da entrega final 
 | `2.1` | 13/11/2026 | Conclusão do registro da Etapa 6 e inclusão do Cronograma Executado da Etapa 7 (Protótipo de Alta Fidelidade no Lovable, 3 sessões presenciais e relato de Nível 3). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `2.2` | 25/11/2026 | Correção da numeração duplicada da Tabela 14 (D04), complementação das Tabelas 6 (Etapa 3) e 14 (atividades de Arthur e Pedro na Etapa 7) e inclusão do Cronograma Executado da Etapa 8 (Tabela 16) (D06). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `2.3` | 28/11/2026 | Inclusão da condução da inspeção de Fagan dos 12 artefatos de Daniel Batista por Leonardo Lopes no Cronograma Executado da Etapa 8 (Tabela 16). | Leonardo da Silva Lopes Júnior | — |
+| `2.4` | 30/11/2026 | Remoção de duas linhas obsoletas do cronograma planejado da Etapa 2 (atividades com status "Em andamento"/"A definir" atribuídas a um integrante que deixou o grupo). | Arthur Sismene Carvalho | — |
 
 </div>
 

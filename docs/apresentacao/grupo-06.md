@@ -125,7 +125,7 @@ A Tabela 3 apresenta os 12 itens de conteúdo da disciplina verificados na Entre
 
 Além dos itens acima, a lista oficial destaca como importante que cada integrante da equipe elabore ao menos um item de conteúdo da disciplina, com referência bibliográfica da fonte e foto do texto da referência.
 
-**Resposta:** *A preencher.*
+**Resposta:** **Sim.** Os itens de conteúdo da disciplina elaborados pela equipe estão reunidos na [Seção 7 (Itens Elaborados pelo Grupo)](#7-itens-elaborados-pelo-grupo): o **Item 13** (autoria de Pedro Rocha Ferreira Lima), o **Item 14** (autoria de Arthur Sismene Carvalho) e o **Item 15** (autoria de Daniel da Silva Batista) — cada um com a referência bibliográfica da fonte e a foto do trecho do livro que o fundamenta.
 
 ## 7. Itens Elaborados pelo Grupo
 
