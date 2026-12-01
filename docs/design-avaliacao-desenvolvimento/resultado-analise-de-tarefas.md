@@ -116,13 +116,15 @@ Lista de todos os problemas identificados, um por linha, com identificador no fo
 
 <p align="center"><b>Tabela 4: Modelo de Registro de Problemas</b></p>
 
-| ID | Tarefa | Notação | Descrição do problema | Tipo | Origem | Severidade | Recorrência |
-| :---: | :---: | :---: | :--- | :---: | :---: | :---: | :---: |
-| PAT-01 | | HTA / CTT / Ambas | | | Inspeção / Entrevista | | n de 4 |
+| ID | Tarefa | Notação | Descrição do problema | Evidência | Tipo | Origem | Severidade | Recorrência |
+| :---: | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
+| PAT-01 | | HTA / CTT / Ambas | | Citação do participante (com o minuto da gravação), comportamento observado ou item da lista de verificação | | Inspeção / Entrevista | | n de 4 |
 
 <p align="center"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 
 </div>
+
+A coluna **Evidência** registra o que sustenta o problema, para que a interpretação do avaliador possa ser conferida. Nenhum problema de origem "Entrevista" é aceito sem citação ou comportamento observado.
 
 A coluna **Tipo** classifica o problema em uma das cinco categorias da Tabela 5, que correspondem aos objetivos específicos da avaliação.
 
@@ -289,6 +291,7 @@ Há uma dependência que o cronograma precisa respeitar: os storyboards são con
 | `1.0` | 13/10/2026 | Criação do planejamento do relato dos resultados da avaliação da análise de tarefas: estrutura de tópicos, tipos de problema, escala de severidade, modelos de tabela, divulgação e planejamento de reprojeto. | Pedro Rocha Ferreira Lima | Arthur Sismene Carvalho |
 | `1.1` | 13/10/2026 | Alinhamento com a versão vigente da matriz de tarefas: persona de referência por participante, novo tipo de problema para incoerência com cenário ou persona, e registro da demanda real por cada tarefa proposta. | Pedro Rocha Ferreira Lima | Arthur Sismene Carvalho |
 | `1.2` | 13/10/2026 | Padronização visual conforme o Planejamento da Avaliação do Storyboard: Tabela de Contribuição, legendas e fontes centralizadas em tabelas e figuras, legenda na tabela de tipos de problema (Tabela 5) com renumeração das seguintes, numeração das seções e formatação da bibliografia; correção da autoria das fontes para Pedro Rocha Ferreira Lima. | Pedro Rocha Ferreira Lima | Arthur Sismene Carvalho |
+| `1.3` | 30/11/2026 | Correção do defeito RL-10 da inspeção da Etapa 8: inclusão da coluna Evidência na Tabela 4. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 

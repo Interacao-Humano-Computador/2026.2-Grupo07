@@ -27,7 +27,7 @@ A Tabela 1 apresenta o resumo do escopo individual de Pedro Rocha Ferreira Lima:
 | :--- | :--- |
 | **Integrante Responsável** | Pedro Rocha Ferreira Lima |
 | **Perfil de Usuário Focado** | [Perfil 1 — Candidato / Concurseiro](../../analise-de-requisitos/perfil-de-usuario.md) |
-| **Cenário de Uso** | [CEN-04 — Planejamento do Cronograma de Estudo Diante da Dispersão de Disciplinas entre Editais Concorrentes](../../analise-de-requisitos/cenarios.md) |
+| **Cenário de Uso** | [CEN-04 — Planejamento do Cronograma de Estudo Diante da Dispersão de Disciplinas entre Editais Concorrentes](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) |
 | **Tarefa Prioritária de Autoria** | [TAR-04 — Criar cronograma personalizado de estudo com distribuição de blocos de revisão e sincronização de lembretes](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) |
 | **Storyboard de Autoria** | [SB-02 — Criação de Cronograma Personalizado de Estudo](#2-storyboard-individual-sb-02) |
 | **Escopo da Inspeção** | Autoinspeção analítica dos próprios artefatos (HTA e CTT da `TAR-04` e Storyboard `SB-02`) |
@@ -41,7 +41,7 @@ A Tabela 1 apresenta o resumo do escopo individual de Pedro Rocha Ferreira Lima:
 
 ## 2. Storyboard Individual (SB-02)
 
-O Storyboard `SB-02` ilustra a jornada do usuário (Perfil 1 — Candidato/Concurseiro) utilizando a funcionalidade de criação de cronograma personalizado de estudo no portal PCI Concursos, permitindo verificar visualmente o modelo conceitual de interação concebido na `TAR-04`.
+O Storyboard `SB-02` ilustra a jornada do usuário (Perfil 1 — Candidato/Concurseiro) utilizando a funcionalidade de criação de cronograma personalizado de estudo no portal PCI Concursos, permitindo verificar visualmente o modelo conceitual de interação concebido na `TAR-04`. Ele ilustra o [CEN-04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04) e tem **caráter exploratório**: serve para discutir a história de uso com os participantes e não fará parte do produto final nem define o layout da interface.
 
 ### 2.1 Ilustração do Storyboard SB-02
 
@@ -109,16 +109,57 @@ document.addEventListener('keydown', function(event) {
 
 | Quadro | Ação Representada | Correspondência com a Tarefa TAR-04 | Legenda Textual do Quadro |
 | :---: | :--- | :--- | :--- |
-| **1** | O candidato recebe uma notificação sonoro-visual no celular informando sobre certame de seu interesse. | **Objetivo 0:** Iniciar a rotina de planejamento. | *"Lucas recebe uma notificação enquanto dorme (plim!)."* |
-| **2** | Ele acorda, consulta o celular e verifica que a notificação trata de edital compatível com sua área. | **Objetivo 0.1:** Identificar certame e disparar planejamento. | *"Acorda, olha o celular e vê que é sobre um concurso que ele tem interesse."* |
-| **3** | O usuário acessa a plataforma no computador e pesquisa detalhes do edital para dividir o conteúdo programático. | **Subtarefa 1:** Acessar a plataforma e levantar disciplinas do edital. | *"Ele entra na plataforma e vai atrás de mais informação sobre o edital."* |
-| **4** | O usuário cria e parametriza seu cronograma de estudos na plataforma, distribuindo metas e horários. | **Subtarefa 2:** Parametrizar disciplinas, meta diária e blocos de revisão. | *"Agora ele está criando o cronograma de estudos, já que ele estuda para o concurso."* |
-| **5** | O candidato sincroniza o cronograma e imprime uma via física para fixação visual no ambiente de estudos. | **Subtarefa 3:** Sincronizar e exportar cronograma consolidado. | *"Coloca o cronograma feito na plataforma de forma física na sala para facilitar."* |
-| **6** | Com o cronograma organizado e disciplinas mapeadas, desloca-se focado para adquirir novos materiais didáticos. | **Meta Atingida:** Preparação estruturada e rotina de estudos em execução. | *"Ele pega seu carro para comprar os materiais de estudo novos."* |
+| **1** | O candidato recebe uma notificação sonoro-visual no celular informando sobre certame de seu interesse. | **Gatilho** (anterior à `TAR-04`): receber a notificação. | *"Lucas recebe uma notificação enquanto dorme (plim!)."* |
+| **2** | Ele acorda, consulta o celular e verifica que a notificação trata de edital compatível com sua área. | **Gatilho** (anterior à `TAR-04`): identificar o certame e decidir planejar. | *"Acorda, olha o celular e vê que é sobre um concurso que ele tem interesse."* |
+| **3** | O usuário acessa a plataforma no computador e pesquisa detalhes do edital para dividir o conteúdo programático. | **Preparação do subobjetivo 1:** levantar as informações do edital. | *"Ele entra na plataforma e vai atrás de mais informação sobre o edital."* |
+| **4** | O usuário cria e parametriza seu cronograma de estudos na plataforma, distribuindo metas e horários. | **Subobjetivos 1 e 2:** selecionar disciplinas e organizar os blocos (detalhados na Tabela 2.1). | *"Agora ele está criando o cronograma de estudos, já que ele estuda para o concurso."* |
+| **5** | O candidato sincroniza o cronograma e imprime uma via física para fixação visual no ambiente de estudos. | **Subobjetivo 3:** levar o cronograma para fora da plataforma. | *"Coloca o cronograma feito na plataforma de forma física na sala para facilitar."* |
+| **6** | Com o cronograma organizado e disciplinas mapeadas, desloca-se focado para adquirir novos materiais didáticos. | **Epílogo** (fora da `TAR-04`): mostra o resultado na vida de Lucas. | *"Ele pega seu carro para comprar os materiais de estudo novos."* |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 
 </div>
+
+### 2.3 Complemento do Storyboard (Correção da Etapa 8)
+
+As telas dos quadros 2 a 4 foram desenhadas em branco, e o quadro 4 reúne vários passos. O desenho original foi mantido, porque foi ele que os participantes avaliaram. A Tabela 2.1 descreve, em texto, o que a tela mostraria em cada passo, para permitir percorrer a interação (*walkthrough*):
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 2.1: Passos da Interação nos Quadros 2 a 4</b></p>
+
+| Passo | O que Lucas faz | O que a tela mostra |
+| :--- | :--- | :--- |
+| **2** | Olha a notificação no celular | Nome do concurso e aviso de novo edital |
+| **3** | Busca informações sobre o edital | Página do concurso no portal |
+| **4a** | Abre o Cronograma de Estudo | Seletores vazios e grade semanal em branco |
+| **4b** | Escolhe o edital | Lista suspensa de editais |
+| **4c** | Escolhe o dia e o horário | Listas suspensas de dias e de horários |
+| **4d** | Aplica o bloco | Nome do concurso na célula escolhida |
+| **4e** | Corrige um horário errado | Seletores limpos, com a grade mantida |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026). Os passos 4a a 4e seguem o protótipo de papel, posterior ao storyboard.</p>
+
+</div>
+
+A Tabela 2.2 compara a história com o modo atual e aponta os momentos de dificuldade:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 2.2: Comparação com o Modo Atual e Pontos de Atrito</b></p>
+
+| Momento | Modo atual | SB-02 | Ponto de atrito |
+| :--- | :--- | :--- | :--- |
+| Descobrir o edital (1 e 2) | Entrar no portal e procurar | Notificação no celular | A notificação interrompe o descanso de Lucas |
+| Reunir informações (3) | Ler o edital em PDF | Consultar no portal | Trocar o celular pelo computador |
+| Montar a rotina (4) | Planilhas de Excel e agenda manual | Cronograma na plataforma | Conflito com compromissos já marcados (`OPO-E01`) |
+| Consultar a rotina (5) | Abrir a planilha | Cronograma na parede | O papel não se atualiza quando o cronograma muda (`OPO-E02`) |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026). O modo atual e os conflitos foram citados nas entrevistas (Seção 5.3); os demais atritos são análise do autor.</p>
+
+</div>
+
+**Registro das mudanças:** o storyboard **não foi redesenhado** depois das entrevistas. O que os participantes disseram foi encaminhado como `OPO-E01` e `OPO-E02` (Seção 6.6). No protótipo de alta fidelidade publicado, nenhuma das duas foi implementada: aplicar um bloco sobre uma célula ocupada substitui o anterior sem aviso, e não há exportação.
 
 ---
 
@@ -188,6 +229,8 @@ O modelo inspecionado é a **Figura 4 de HTA** e a respectiva **Tabela 5** em [A
 
 </div>
 
+> **Nota (30/11/2026):** a Tabela 4 registra a autoinspeção de 25/10/2026. A inspeção da Etapa 8 divergiu dela nos itens 7 a 10: o plano 2 usava `1+2` para passos em sequência, e a tabela da HTA não trazia o critério de parada, a entrada nem o *feedback*. Os pontos foram corrigidos na [HTA](../../analise-de-requisitos/analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04).
+
 ### 3.3 Inspeção do Modelo CTT — TAR-04: Criar Cronograma Personalizado de Estudo
 
 O modelo inspecionado é a **Figura 4 de CTT** e a respectiva **Tabela 6** em [Análise de Tarefas — CTT](../../analise-de-requisitos/analise-de-tarefas/ctt.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04), de autoria de Pedro Rocha Ferreira Lima.
@@ -201,7 +244,7 @@ O modelo inspecionado é a **Figura 4 de CTT** e a respectiva **Tabela 6** em [A
 | 1 | As tarefas foram corretamente classificadas e representadas com os ícones canônicos dos quatro tipos do CTT: tarefa do usuário (pessoa), tarefa do sistema (computador), tarefa interativa (pessoa + tela) ou tarefa abstrata (nuvem)? | Sim | Utiliza rigorosamente a iconografia de Paternò (1999): nuvem para tarefas Abstratas, pessoa para Tarefas do Usuário, computador para Tarefas do Sistema e pessoa + tela para Interação. |
 | 2 | A decomposição hierárquica está coerente entre tarefas superiores e subordinadas, garantindo que a raiz e todos os nós intermediários sejam tarefas abstratas e que nenhuma tarefa abstrata apareça como nó-folha? | Sim | A raiz (*Criar cronograma personalizado de estudo*) e as 2 subtarefas intermediárias agregadoras (*Distribuir e verificar conflitos* e *Configurar lembretes e sincronizar*) são abstratas. Nenhuma tarefa abstrata figura como folha terminal do modelo. |
 | 3 | As relações de ativação sequencial (T1 >> T2) e de ativação com passagem de informação (T1 []>> T2) indicam corretamente quando a segunda tarefa depende do término da primeira e quando há transferência obrigatória de dados? | Sim | A ativação com passagem de dados (`[]>>`) foi empregada onde parâmetros alimentam o sistema: das disciplinas/metas para o motor de geração de blocos, do ajuste manual para o editor de blocos e dos horários definidos para o exportador `.ics`. A ativação simples (`>>`) rege o fluxo sequencial entre as demais tarefas. |
-| 4 | As escolhas entre tarefas alternativas foram representadas com o operador de escolha (T1 [] T2) nos pontos em que duas opções estão disponíveis, mas o início de uma desabilita a outra no ciclo atual? | N/A | Não há, na modelagem atual, um ponto de escolha mutuamente exclusiva explícita entre dois caminhos alternativos — a opção de manter ou ajustar a distribuição automática foi modelada no HTA (`1/2`) mas ainda não está formalizada no CTT como operador `[]`. Identificado como oportunidade de reprojeto (`OPO-P03`). |
+| 4 | As escolhas entre tarefas alternativas foram representadas com o operador de escolha (T1 [] T2) nos pontos em que duas opções estão disponíveis, mas o início de uma desabilita a outra no ciclo atual? | N/A | Não há, na modelagem atual, um ponto de escolha mutuamente exclusiva explícita entre dois caminhos alternativos — a opção de manter ou ajustar a distribuição automática foi modelada no HTA (`1/2`) mas ainda não estava formalizada no CTT como operador `[]`. Corrigido em 30/11/2026, na correção do item CTT-06 da Etapa 8. |
 | 5 | Tarefas simultâneas ou realizáveis em qualquer ordem (sem dependência de dados entre si) foram identificadas como concorrentes por meio do operador de concorrência (T1 \|\|\| T2)? | Sim | O operador de concorrência pura (`\|\|\|`) foi empregado adequadamente entre *Avaliar carga horária disponível* e *Checar meta diária de estudo*, tarefas cognitivas do usuário sem dependência de dados entre si. |
 | 6 | Quando tarefas concorrentes precisam trocar informações ou sincronizar estados durante sua execução paralela, essa relação foi explicitamente representada pelo operador de concorrência e comunicação (T1 \|[]\| T2)? | N/A | Não se aplica, pois na TAR-04 as duas tarefas cognitivas paralelas não demandam sincronização contínua com troca bidirecional de parâmetros via `\|[]\|`. |
 | 7 | As tarefas que podem ser executadas em qualquer ordem, mas sem sobreposição temporal, utilizam corretamente o operador de independência (T1 \|=\| T2)? | N/A | Não se aplica, pois o autor modelou as tarefas cognitivas de avaliação como totalmente concorrentes (`\|\|\|`). |
@@ -248,6 +291,8 @@ O modelo inspecionado é o [Storyboard SB-02](#2-storyboard-individual-sb-02), e
 
 </div>
 
+> **Nota (30/11/2026):** a Tabela 6 registra a autoinspeção de 25/10/2026. A inspeção da Etapa 8 divergiu dela nos itens 5, 9 e 15: na época, o CEN-04 narrava outra tarefa, o quadro 4 condensava vários passos e as telas estavam em branco. As correções estão na Seção 2.3 e no [CEN-04](../../analise-de-requisitos/cenarios.md#44-cenario-04-planejamento-do-cronograma-de-estudo-diante-da-dispersao-de-disciplinas-entre-editais-concorrentes-cen-04).
+
 ### 3.5 Síntese de Oportunidades de Reprojeto para a TAR-04 e SB-02
 
 A Tabela 7 apresenta a síntese de oportunidades de reprojeto identificadas na autoinspeção:
@@ -271,7 +316,7 @@ A Tabela 7 apresenta a síntese de oportunidades de reprojeto identificadas na a
 
 ## 4. Teste-Piloto da Avaliação de Nível 1
 
-Conforme as diretrizes de Barbosa et al. (2021, p. 276 e 300), o teste-piloto foi planejado e executado por Pedro Rocha Ferreira Lima com o objetivo de testar os equipamentos, calibrar o roteiro de entrevista, avaliar a legibilidade do Storyboard `SB-02` e do diagrama HTA da `TAR-04`, e verificar o tempo de condução da sessão antes do início formal das entrevistas oficiais com usuários reais.
+Conforme as diretrizes de Barbosa et al. (2021, p. 300), o teste-piloto foi planejado e executado por Pedro Rocha Ferreira Lima com o objetivo de testar os equipamentos, calibrar o roteiro de entrevista, avaliar a legibilidade do Storyboard `SB-02` e do diagrama HTA da `TAR-04`, e verificar o tempo de condução da sessão antes do início formal das entrevistas oficiais com usuários reais.
 
 ### 4.1 Dados Técnicos da Sessão do Teste-Piloto
 
@@ -407,7 +452,7 @@ O Vídeo 4 apresenta a sessão de Entrevista 2 conduzida por Pedro Rocha avalian
 
 ### 5.3 Síntese dos Feedbacks Empíricos Coletados
 
-Em conformidade com a metodologia de análise qualitativa recomendada por Barbosa e Silva (2021, p. 278), os dados qualitativos das duas sessões de entrevista com usuários reais representativos do **Perfil 1 – Candidato/Concurseiro** revelaram os seguintes comportamentos e percepções essenciais:
+Em conformidade com a metodologia de análise qualitativa recomendada por Barbosa et al. (2021, p. 303), os dados qualitativos das duas sessões de entrevista com usuários reais representativos do **Perfil 1 – Candidato/Concurseiro** revelaram os seguintes comportamentos e percepções essenciais:
 
 * **Validação Conceitual e Aderência do Storyboard (`SB-02`):** Os participantes compreenderam com extrema clareza a narrativa ilustrada, validando a representação da rotina de concurseiro — desde a recepção de alertas no smartphone até a organização estruturada da grade semanal de disciplinas no computador. Relataram que o portal atual do PCI Concursos é totalmente desprovido de ferramentas de planejamento de rotina de estudo, forçando o uso disperso de planilhas de Excel e agendas manuais.
 * **Validação dos Modelos Técnicos de Tarefas (`HTA` e `CTT`):** A sequência de parametrização da TAR-04 (seleção de disciplinas → definição de carga horária diária → geração de blocos automáticos → sincronização externa) foi considerada lógica e altamente intuitiva. Os usuários elogiaram o mecanismo de sugestão automática de blocos balanceados para evitar sobrecarga em um único dia.
@@ -419,9 +464,9 @@ Em conformidade com a metodologia de análise qualitativa recomendada por Barbos
 
 ---
 
-## 6. Relato dos Resultados da Avaliação (Barbosa e Silva, 2021, p. 309)
+## 6. Relato dos Resultados da Avaliação (Barbosa et al., 2021, p. 309)
 
-Conforme a estrutura normativa preconizada por Barbosa et al. (2021, Subseção 11.7.5, p. 279 e Subseção 12.1, p. 309), esta seção consolida o **Relato dos Resultados** da avaliação dos modelos de Nível 1 (Storyboard `SB-02` e Análise de Tarefas `TAR-04`), integrando a inspeção analítica e os testes empíricos com usuários reais.
+Conforme a estrutura normativa preconizada por Barbosa et al. (2021, Subseção 11.7.5, p. 303 e Subseção 12.1, p. 309), esta seção consolida o **Relato dos Resultados** da avaliação dos modelos de Nível 1 (Storyboard `SB-02` e Análise de Tarefas `TAR-04`), integrando a inspeção analítica e os testes empíricos com usuários reais.
 
 ### 6.1 Objetivos da Avaliação
 * Avaliar a conformidade técnica, consistência hierárquica e decomposição dos modelos de tarefas HTA e CTT da `TAR-04`.
@@ -451,7 +496,7 @@ Foram combinadas duas abordagens consagradas na literatura:
 
 ### 6.6 Lista de Problemas Encontrados e Oportunidades de Reprojeto
 
-Conforme detalhado no livro de **Barbosa e Silva (2021, p. 309)**, cada problema ou oportunidade identificado deve especificar expressamente: **(1) local onde ocorre**, **(2) descrição do problema**, **(3) diretriz violada**, **(4) severidade do problema** e **(5) sugestões de solução**:
+Conforme detalhado no livro de **Barbosa et al. (2021, p. 309)**, cada problema ou oportunidade identificado deve especificar expressamente: **(1) local onde ocorre**, **(2) descrição do problema**, **(3) diretriz violada**, **(4) severidade do problema** e **(5) sugestões de solução**:
 
 ---
 
@@ -520,6 +565,7 @@ Conforme detalhado no livro de **Barbosa e Silva (2021, p. 309)**, cada problema
 | `0.1` | 23/10/2026 | Estrutura preliminar do relato individual reservada para preenchimento. | Pedro Rocha Ferreira Lima |
 | `0.2` | 25/10/2026 | Reestruturação inicial do artefato conforme o padrão da Etapa 5, atualização do escopo para a TAR-04, roteiro sequencial do Storyboard SB-02 e autoinspeção analítica de HTA e CTT. | Pedro Rocha Ferreira Lima |
 | `1.0` | 25/10/2026 | Padronização e consolidação completa da entrega: inclusão do vídeo de apresentação oral individual (YouTube: sFa95G5zAcU), correção da exibição direta do Storyboard SB-02 (sem dependência de zoom), correção e incorporação de players responsivos para todos os vídeos de autoinspeção, teste-piloto e entrevistas empíricas, registro das 2 entrevistas empíricas com usuários reais (Participantes 1 e 2 do Perfil 1 - Candidato), síntese qualitativa dos feedbacks e adição das oportunidades empíricas de reprojeto (OPO-E01 e OPO-E02). | Pedro Rocha Ferreira Lima |
+| `1.1` | 30/11/2026 | Correção dos defeitos da inspeção da Etapa 8 no SB-02 (SB-02, SB-08, SB-11, SB-12, SB-13 e SB-15; SB-09 e SB-10 em parte), notas nas autoinspeções e correção das páginas citadas do livro. | Pedro Rocha Ferreira Lima |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 

@@ -141,7 +141,7 @@ Raramente se avalia o sistema inteiro: delimita-se quais partes, caminhos de int
 | ID | Tarefa retratada | Cenário | Persona | Autor e avaliador responsável |
 | :---: | :--- | :---: | :--- | :--- |
 | **SB-01** | TAR-01 — Parametrizar busca avançada multicritério e comparar editais concorrentes lado a lado | CEN-01 | PER-01 — Maria Helena dos Santos | Daniel da Silva Batista |
-| **SB-02** | TAR-04 — Acompanhar timeline interativa de fases do certame com simulador de prazos recursais e sincronização de calendário | CEN-04 | PER-02 — Lucas Ferreira Rocha | Pedro Rocha Ferreira Lima |
+| **SB-02** | TAR-04 — Criar cronograma personalizado de estudo com distribuição de blocos de revisão e sincronização de lembretes | CEN-04 | PER-02 — Lucas Ferreira Rocha | Pedro Rocha Ferreira Lima |
 | **SB-03** | TAR-05 — Simulado online interativo com feedback automático de gabarito | CEN-05 | PER-03 — Thiago Moraes Albuquerque | Arthur Sismene Carvalho |
 | **SB-04** | TAR-08 — Gerenciar Calendário Pessoal de Concursos | CEN-08 | PER-04 — Renata Cristina Freitas | Leonardo da Silva Lopes Júnior |
 
@@ -372,6 +372,7 @@ Dois cuidados: **os dados do piloto são descartados**, por poderem estar contam
 | `1.2` | 13/10/2026 | Ajuste do cronograma aos prazos de entrega da disciplina, com as datas concentradas na Tabela 6; storyboards passam a partir da versão 1.5 da HTA e da CTT, com a Avaliação da Análise de Tarefas em paralelo. | Arthur Sismene Carvalho | — |
 | `1.3` | 13/10/2026 | Padronização visual conforme as demais páginas do projeto: Tabela de Contribuição, legendas e fontes centralizadas em tabelas e figuras, numeração das seções e formatação da bibliografia. | Arthur Sismene Carvalho | — |
 | `1.4` | 13/10/2026 | Correção dos links para o Planejamento do Relato dos Resultados e para o Planejamento da Avaliação da Análise de Tarefas, conforme a localização das páginas no site. | Arthur Sismene Carvalho | — |
+| `1.5` | 30/11/2026 | Atualização do enunciado da TAR-04, remodelada em 25/10/2026. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 

@@ -117,9 +117,47 @@ A Tabela 1 consolida a matriz de rastreabilidade do elenco, detalhando a **justi
 * **Rastreabilidade e Base Empírica:** Modelada a partir da Análise Documental `DOC-02` (dados abertos do PEP/MGI e do DODF sobre a concentração e dinâmica de certames no DF).
 
 #### 4.2.1 Objetivos e Motivações no Sistema
-* **Conquistar a Primeira Aprovação no DF:** Almeja ingressar no serviço público em cargos administrativos de nível superior ou intermediário em órgãos distritais ou federais sediados em Brasília (ex.: PPGG-DF, SLU, ministérios ou agências reguladoras), garantindo estabilidade e remuneração inicial competitiva sem necessidade de mudança de estado.
-* **Filtragem Exclusiva de Vagas Locais:** Acessa o PCI Concursos para encontrar certames com lotação estrita no Distrito Federal, necessitando de filtros que eliminem o ruído de municípios distantes da região Centro-Oeste.
-* **Monitoramento Ativo de Cronogramas e Retificações:** Precisa acompanhar com agilidade se as bancas publicaram alterações de datas de prova, prorrogações do período de inscrição ou mudanças no conteúdo programático de certames já em andamento.
+
+A Tabela 2 separa os objetivos de Lucas por tipo (Figura 1) e os descreve como fins, e não como meios (Figura 2). Meios como "filtrar vagas locais" são tarefas e aparecem na Seção 4.2.4.
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 2: Objetivos da PER-02 por Tipo</b></p>
+
+| Tipo | Objetivo |
+| :--- | :--- |
+| **Pessoal** | Conquistar a primeira aprovação no DF, com estabilidade e sem precisar mudar de estado |
+| **Pessoal** | Sentir que está no controle da própria preparação |
+| **Pessoal** | Não perder uma oportunidade por descuido com um prazo |
+| **Prático** | Saber quais concursos do DF valem o seu tempo de estudo |
+| **Prático** | Manter-se a par do que mudou nos certames em que está interessado |
+| **Prático** | Conciliar o estudo de mais de um edital com o trabalho |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 1: Referência Bibliográfica — Tipos de Objetivos</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/pe-tipos-objetivo-p182.png" alt="Trecho de Barbosa et al. (2021, p. 182) sobre objetivos pessoais, corporativos e práticos" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 182).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 2: Referência Bibliográfica — Falsos Objetivos</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/pe-falsos-objetivos-p183.png" alt="Trecho de Barbosa et al. (2021, p. 183) sobre falsos objetivos" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 183).</p>
+
+</div>
+
+Em relação ao primeiro objetivo, Lucas almeja ingressar no serviço público em cargos administrativos de nível superior ou intermediário em órgãos distritais ou federais sediados em Brasília (ex.: PPGG-DF, SLU, ministérios ou agências reguladoras), garantindo estabilidade e remuneração inicial competitiva sem necessidade de mudança de estado.
 
 #### 4.2.2 Habilidades e Atitudes Frente à Tecnologia
 * **Perfil Tecnológico:** Usuário tecnófilo, nativo digital e hiperconectado. Opera com facilidade smartphones e notebooks, utiliza múltiplos navegadores, atalhos de teclado e ferramentas de nuvem.
@@ -130,6 +168,51 @@ A Tabela 1 consolida a matriz de rastreabilidade do elenco, detalhando a **justi
 * **Mistura Regional Indesejada:** Na aba "Centro-Oeste", os concursos do DF ficam intercalados com pequenos municípios de MT, MS e GO, forçando uma varredura visual exaustiva para encontrar vagas de Brasília.
 * **Ausência de Alertas Visuais de Retificação:** O portal não sinaliza com clareza quando uma notícia de concurso foi alterada por uma retificação de edital, exigindo que o usuário abra manualmente os documentos para checar se prazos foram modificados.
 * **Interface Desatualizada para Dispositivos Móveis:** Dificuldade de navegar nas tabelas de concursos pelo smartphone durante o deslocamento de metrô ou intervalos de trabalho.
+
+#### 4.2.4 Tarefas, Frequência e Importância
+
+A Figura 3 apresenta os elementos que caracterizam uma persona, e a Tabela 3, as tarefas de Lucas:
+
+<div align="center">
+
+<p align="center"><b>Figura 3: Referência Bibliográfica — Elementos de uma Persona</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/pe-elementos-persona-p180.png" alt="Trecho de Barbosa et al. (2021, p. 180) com tarefas, relacionamentos e expectativas de uma persona" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 180).</p>
+
+</div>
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 3: Tarefas da PER-02</b></p>
+
+| Tarefa | Frequência | Importância |
+| :--- | :--- | :--- |
+| Consultar novos editais do DF | Diária, de 3 a 5 vezes ao dia | Alta |
+| Verificar retificações dos certames acompanhados | Diária | Alta |
+| Montar ou ajustar o cronograma de estudo (`TAR-04`) | Semanal, e quando um edital muda | Alta |
+| Explorar vagas por região e deslocamento (`TAR-03`) | Quando surge um edital novo | Média |
+| Resolver questões e ler editais no notebook | À noite | Média |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026), com base em DOC-02 e na rotina descrita na Seção 4.2.</p>
+
+</div>
+
+As frequências da Tabela 3, com exceção da consulta diária ao portal, são hipóteses de modelagem ainda não medidas com usuários.
+
+#### 4.2.5 Relacionamentos
+
+* **Colegas que também prestam concurso:** trocam com Lucas avisos sobre editais e retificações.
+* **Chefia do escritório:** define o horário de trabalho e, por consequência, as horas livres para estudar.
+* **Família:** divide com ele a rotina da casa, que concorre com o tempo de estudo.
+* **Banca organizadora e órgão:** publicam as informações de que ele depende, sem contato direto.
+
+#### 4.2.6 Expectativas sobre o Sistema
+
+* Espera que o portal funcione como uma agenda: escolher o edital, o dia e o horário e ver o bloco aparecer na hora.
+* Organiza as informações primeiro por **concurso** e depois por **dia da semana**.
+* Imagina que pode desfazer uma escolha sem refazer tudo.
 
 ---
 
@@ -198,13 +281,14 @@ A Tabela 1 consolida a matriz de rastreabilidade do elenco, detalhando a **justi
 > [2] COOPER, Alan. *The Inmates Are Running the Asylum: Why High Tech Products Drive Us Crazy and How to Restore the Sanity*. Indianapolis: Sams Publishing, 1999.  
 > [3] COURAGE, Catherine; BAXTER, Kathy. *Understanding Your Users: A Practical Guide to User Requirements Methods, Tools, and Techniques*. San Francisco: Morgan Kaufmann, 2005.  
 > [4] PRUITT, John; ADLIN, Tamara. *The Persona Lifecycle: Keeping People in Mind Throughout Product Design*. San Francisco: Morgan Kaufmann, 2006.  
+> [5] BARBOSA, Simone D. J. et al. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Autopublicação, 2021. ISBN: 978-65-00-19677-1.  
 
 ## 6. Histórico de Versões
 
 <div align="center" markdown="1">
 
 | Versão | Data | Descrição | Autor(es) | Revisor(es) |
-| :---: | :---: | :--- | :---: | :--- :--- |
+| :---: | :---: | :--- | :---: | :--- |
 | `1.0` | 21/09/2026 | Fundamentação teórica de personas (Cooper; Barbosa & Silva), definição do elenco com 5 personas e estruturação da Persona 1. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `1.1` | 21/09/2026 | Remoção da antipersona e ajuste do elenco para designação por membro, reservando seções para modelagem individual. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `1.2` | 25/09/2026 | Vinculação empírica da Persona 1 (Maria Helena) com a entrevista individual gravada USR-01. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
@@ -213,6 +297,7 @@ A Tabela 1 consolida a matriz de rastreabilidade do elenco, detalhando a **justi
 | `1.5` | 28/09/2026 | Modelagem integral da Persona 4 (Renata Cristina Freitas), representante do Perfil 2, fundamentada na Análise Documental DOC-04 e vinculada às tarefas TAR-07 e TAR-08. | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
 | `1.6` | 04/10/2026 | Adequação metodológica das personas ao formato narrativo de Barbosa & Silva (2010) e Pruitt & Adlin (2006), eliminação das tabelas de atributos individuais, inclusão da anatomia formal da persona e padronização tipográfica das legendas (Issue #11). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `1.7` | 09/10/2026 | Atendimento à OBS 4 da avaliação docente: consolidação do elenco com 4 personas ativas, remoção da Persona 5 pendente, explicitação da fundamentação de design para classificação de personas primárias e secundárias e justificativa da quantidade com base em Cooper (1999). | Daniel da Silva Batista | Arthur Sismene Carvalho |
+| `1.8` | 30/11/2026 | Correção dos defeitos da inspeção da Etapa 8 na PER-02 (PE-07, PE-11, PE-12, PE-14 e PE-15): objetivos por tipo, tarefas, relacionamentos e expectativas. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
 

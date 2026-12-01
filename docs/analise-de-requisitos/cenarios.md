@@ -46,7 +46,7 @@ Conforme apontam Carroll (2000) e Barbosa e Silva (2010, Cap. 8.3), **Personas e
 No projeto do **PCI Concursos**, cada persona do elenco primário/secundário protagoniza diretamente um par dedicado de cenários que cobrem tarefas fundamentais e revelam vulnerabilidades críticas da interface:
 
 * **Maria Helena dos Santos (PER-01 — Cenários CEN-01 e CEN-02):** Concurseira madura (53 anos) que busca estabilidade. No `CEN-01`, sua cautela operacional é posta à prova na busca textual de editais em meio a banners agressivos. No `CEN-02`, seu hábito de baixar provas e gabaritos em PDF para estudo impresso expõe os riscos de botões falsos de download (*dark patterns* acidentais).
-* **Lucas Ferreira Rocha (PER-02 — Cenários CEN-03 e CEN-04):** Concurseiro recém-formado (24 anos) focado exclusivamente no DF. No `CEN-03`, sua busca por agilidade colide com a mistura desorganizada de cidades do Centro-Oeste no portal. No `CEN-04`, seu rigor com prazos evidencia a carência de um cronograma visual de fases e a ausência de sinalizações destacadas de retificação.
+* **Lucas Ferreira Rocha (PER-02 — Cenários CEN-03 e CEN-04):** Concurseiro recém-formado (24 anos) focado exclusivamente no DF. No `CEN-03`, sua busca por agilidade colide com a mistura desorganizada de cidades do Centro-Oeste no portal. No `CEN-04`, o interesse em mais de um edital evidencia a falta de uma ferramenta para organizar a rotina de estudo.
 * **Thiago Moraes Albuquerque (PER-03 — Cenários CEN-05 e CEN-06):** Estudante universitário de baixa renda (21 anos). No `CEN-05`, sua necessidade de *microlearning* em transporte público enfrenta a falta de responsividade e a ausência de feedback imediato de gabarito nos simulados online. No `CEN-06`, sua busca urgente por estágio curricular revela uma **tarefa não suportada**, comprovando que o portal sequer cataloga vagas de estágio.
 * **Renata Cristina Freitas (PER-04 — Cenários CEN-07 e CEN-08):** Concurseira ativa que concilia trabalho CLT e estudos (31 anos). No `CEN-07`, o consumo de videoaulas em intervalos curtos é prejudicado pela ausência de indexação e materiais em PDF. No `CEN-08`, a gestão concorrente de múltiplos certames abertos (inscrições, vencimento de boletos bancários e datas de provas) gera alta ansiedade e risco de perda de prazos críticos devido à ausência de um painel de calendário integrado com lembretes digitais.
 
@@ -61,7 +61,7 @@ A Tabela 1 a seguir consolida a matriz formal de rastreabilidade entre Personas,
 | **CEN-01** | Parametrização de Busca Avançada e Comparação de Editais Concorrentes no DF | **Maria Helena dos Santos (PER-01)** | `TAR-01`: Parametrizar busca avançada multicritério e comparar editais concorrentes lado a lado | Daniel da Silva Batista |
 | **CEN-02** | Montagem e Exportação de Caderno Personalizado de Estudos com Gabarito Integrado | **Maria Helena dos Santos (PER-01)** | `TAR-02`: Montar e exportar caderno personalizado de provas anteriores com gabarito comentado | Daniel da Silva Batista |
 | **CEN-03** | Exploração Cartográfica Interativa e Simulação de Mobilidade de Vagas no DF e RIDE | **Lucas Ferreira Rocha (PER-02)** | `TAR-03`: Explorar mapa interativo georreferenciado com cálculo de mobilidade | Pedro Rocha Ferreira Lima |
-| **CEN-04** | Acompanhamento de Timeline de Fases com Simulador de Prazos Recursais e Sincronização | **Lucas Ferreira Rocha (PER-02)** | `TAR-04`: Acompanhar timeline interativa com simulador de prazos recursais e calendário | Pedro Rocha Ferreira Lima |
+| **CEN-04** | Planejamento do Cronograma de Estudo Diante da Dispersão de Disciplinas entre Editais Concorrentes | **Lucas Ferreira Rocha (PER-02)** | `TAR-04`: Criar cronograma personalizado de estudo com distribuição de blocos de revisão e sincronização de lembretes | Pedro Rocha Ferreira Lima |
 | **CEN-05** | Resolução de Simulado Online Interativo com Feedback de Gabarito no Smartphone | **Thiago Moraes Albuquerque (PER-03)** | `TAR-05`: Simulado online interativo com feedback automático de gabarito | Arthur Sismene Carvalho |
 | **CEN-06** | Prospecção de Vagas de Estágio de Nível Superior no DF | **Thiago Moraes Albuquerque (PER-03)** | `TAR-06`: Busca de oportunidades de estágio | Arthur Sismene Carvalho |
 | **CEN-07** | Acesso Rápido a Videoaulas de Disciplinas Básicas no Intervalo de Almoço | **Renata Cristina Freitas (PER-04)** | `TAR-07`: Consulta a videoaulas e dicas didáticas | Leonardo da Silva Lopes Júnior |
@@ -156,10 +156,13 @@ O detalhamento narrativo do Cenário 03 é apresentado na Tabela 4 a seguir:
 
 ---
 
-### 4.4 Cenário 04: Acompanhamento de Timeline de Fases com Simulador de Prazos Recursais e Sincronização (CEN-04)
-* **Responsável:** Pedro Rocha Ferreira Lima  
-* **Persona Associada:** Lucas Ferreira Rocha (PER-02 — Concurseiro Iniciante / Jovem e Recém-formado)  
-* **Validação Empírica:** Fundamentado na Análise Documental DOC-02 (dinâmica de retificações em 80% dos certames) e vinculado à Tarefa 04 (`TAR-04`: Acompanhar timeline interativa de fases do certame com simulador de prazos recursais e sincronização de calendário).
+### 4.4 Cenário 04: Planejamento do Cronograma de Estudo Diante da Dispersão de Disciplinas entre Editais Concorrentes (CEN-04)
+* **Responsável:** Pedro Rocha Ferreira Lima
+* **Persona Associada:** Lucas Ferreira Rocha (PER-02 — Concurseiro Iniciante / Jovem e Recém-formado)
+* **Tarefa Vinculada:** `TAR-04` — Criar cronograma personalizado de estudo ([HTA](analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04) e [CTT](analise-de-tarefas/ctt.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04))
+* **Validação Empírica:** Fundamentado na Análise Documental DOC-02 e nas [entrevistas da Etapa 5](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#53-sintese-dos-feedbacks-empiricos-coletados), em que os participantes relataram usar planilhas e agendas manuais.
+
+> **Nota de remodelagem (30/11/2026):** até a versão 1.8, o CEN-04 narrava a verificação de uma retificação de edital e do prazo de recurso. A `TAR-04` foi remodelada em 25/10/2026, mas o cenário não acompanhou a mudança. Esta versão foi escrita **depois** do storyboard e dos protótipos, na correção da inspeção da Etapa 8, para que todos tratem da mesma tarefa.
 
 O detalhamento narrativo do Cenário 04 é apresentado na Tabela 5 a seguir:
 
@@ -169,15 +172,75 @@ O detalhamento narrativo do Cenário 04 é apresentado na Tabela 5 a seguir:
 
 | Elemento | Descrição Narrativa |
 | :--- | :--- |
-| **Ambiente / Contexto** | Quinta-feira, às 21h15, em seu quarto em Águas Claras-DF. Lucas está estudando e foi informado por colegas que a banca organizadora do concurso no qual está inscrito publicou uma retificação de cronograma e abriu prazo extraordinário para interposição de recursos contra o gabarito preliminar. Ele precisa checar com precisão a data fatal considerando o horário limite bancário e sincronizar o alerta no Google Agenda. |
-| **Atores** | **Lucas Ferreira Rocha** (24 anos, candidato meticuloso com prazos que organiza toda a sua rotina acadêmica e de concursos no calendário digital do celular). |
-| **Objetivos** | Acessar a timeline interativa do concurso, checar a nota de retificação com visualizador de alterações (*diff* antes x depois), calcular o prazo final de recurso considerando dias úteis e expedir lembretes automáticos para sua agenda pessoal (.ics). |
-| **Planejamento** | Localizar a ficha do concurso, abrir a timeline de etapas, examinar o badge de retificação, acionar a calculadora de prazos recursais e disparar a sincronização com o calendário. |
-| **Ações** | 1. Acessa a timeline de fases do certame no portal.<br>2. Identifica o badge âmbar destacando retificação no cronograma de recursos.<br>3. Abre a ferramenta de comparação textual para checar exatamente quais cláusulas de datas foram modificadas.<br>4. Utiliza o simulador de prazos informando a data da publicação da errata para calcular a data fatal com corte no horário bancário distrital.<br>5. Clica no botão de exportação e autoriza o envio de alertas programados (24h e 2h antes) para o Google Agenda no smartphone. |
-| **Eventos** | No portal real, retificações são divulgadas como textos miúdos no rodapé sem destaque gráfico, inexiste timeline visual ou contadores regressivos, obrigando à leitura de PDFs extensos com risco de perda fatal de prazos de recurso. |
-| **Avaliação** | Lucas elogia a solução ao garantir precisão cronológica absoluta e integração com o ecossistema móvel pessoal, mitigando a insegurança jurídica recorrente em concursos com editais retificados. |
+| **Ambiente / Contexto** | Quinta-feira à noite, em casa, em Águas Claras-DF. Lucas cochila na poltrona quando o celular toca com a notificação de um concurso do seu interesse. Na mesa ao lado está o computador em que costuma estudar. |
+| **Atores** | **Lucas Ferreira Rocha** (24 anos, recém-formado em Administração, trabalha durante o dia e já estuda para outro concurso). |
+| **Objetivos** | Conciliar o estudo do novo edital com o que já está em andamento, sem perder o controle da rotina. |
+| **Planejamento** | Conferir no computador as informações do edital e, em seguida, distribuir os estudos pelos horários livres da semana. |
+| **Restrições** | Trabalha durante o dia e só tem livres as noites e o fim de semana. Não há como aumentar as horas disponíveis, apenas reorganizá-las. |
+| **Ações** | 1. Acorda com a notificação, olha o celular e vê que o concurso lhe interessa.<br>2. Vai ao computador, entra no portal e busca mais informações sobre o edital.<br>3. Abre o Cronograma de Estudo e seleciona o edital.<br>4. Escolhe o dia e o horário livres e aplica o bloco na grade semanal.<br>5. Repete a escolha para os demais blocos, limpando a seleção quando erra um horário.<br>6. Passa o cronograma para o papel e o fixa na parede da sala, para consultá-lo no dia a dia. |
+| **Eventos** | O portal atual não tem ferramenta de planejamento, e Lucas usaria planilhas e anotações manuais. Na solução proposta, o sistema mostra o bloco na grade assim que ele é aplicado. Dificuldade prevista: um bloco pode cair sobre um horário já ocupado. |
+| **Avaliação** | Lucas vê a semana inteira organizada em um só lugar, considera que os dois editais cabem na rotina e sai de carro para comprar o material de estudo. |
 
-<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026), com base na Análise Documental DOC-02 e na Persona PER-02.</p>
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026), com base na Análise Documental DOC-02, na Persona PER-02 e nas entrevistas da Etapa 5.</p>
+
+</div>
+
+#### 4.4.1 Tipos de Cenário da TAR-04
+
+As Figuras 1 e 2 apresentam os tipos de cenário do design baseado em cenários, e a Tabela 10 os aplica à `TAR-04`:
+
+<div align="center">
+
+<p align="center"><b>Figura 1: Referência Bibliográfica — Cenários de Problema e de Atividade</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/ce-tipos-cenario-p132.png" alt="Trecho de Barbosa et al. (2021, p. 132) sobre cenários de problema e de atividade" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 132).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 2: Referência Bibliográfica — Cenários de Informação e de Interação</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/ce-tipos-cenario-p133.png" alt="Trecho de Barbosa et al. (2021, p. 133) sobre cenários de informação e de interação" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 133).</p>
+
+</div>
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 10: Cenários da TAR-04 por Tipo</b></p>
+
+| Tipo | Narrativa |
+| :--- | :--- |
+| **Problema** | Lucas estuda para um concurso e descobre outro do seu interesse. Anota os horários em uma planilha e na agenda, percebe que reservou duas vezes a mesma noite e refaz tudo. |
+| **Atividade** | Lucas usa o portal para reservar, na semana, horários de estudo para cada edital, corrigir um horário escolhido errado e consultar a semana montada. |
+| **Informação** | Ao abrir o cronograma, Lucas vê a lista de editais, os dias da semana, os horários e a grade de segunda a domingo. Depois de aplicar, vê o nome do concurso na célula do dia e do horário escolhidos. |
+| **Interação** | Lucas abre o seletor `Edital` e o sistema mostra a lista; escolhe o edital, o `Dia` e o `Horário`, e o botão `Aplicar` é habilitado. Ele aciona `Aplicar` e a etiqueta aparece na grade. Ao acionar `Limpar`, os seletores voltam ao início sem alterar a grade; ao acionar `Limpar cronograma`, a grade fica vazia. |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026). O cenário de interação descreve o protótipo de alta fidelidade.</p>
+
+</div>
+
+#### 4.4.2 Uso do Cenário nas Decisões de Design
+
+A Tabela 11 relaciona os elementos do cenário às decisões já tomadas na `TAR-04`. A relação foi reconstituída na correção da Etapa 8:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 11: Relação entre o CEN-04 e as Decisões de Design</b></p>
+
+| Elemento do cenário | Artefato | Decisão relacionada |
+| :--- | :--- | :--- |
+| Mais de um edital em paralelo | Protótipos de papel e de alta fidelidade | Vincular cada bloco da grade a um **edital** |
+| Só há horários livres específicos | Protótipo de alta fidelidade | Grade com uma linha por hora, de segunda a domingo |
+| Erro na escolha do horário | Protótipos de papel e de alta fidelidade | `Limpar` separado de `Limpar cronograma` |
+| Bloco sobre horário ocupado | HTA e CTT | Verificação de conflitos (nó 2.2); não implementada no protótipo |
+| Consulta no dia a dia | SB-02 (quadro 5) e `OPO-E02` | Exportar ou imprimir o cronograma; não implementado no protótipo |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
 
 </div>
 
@@ -298,6 +361,7 @@ O detalhamento narrativo do Cenário 08, estruturado segundo os sete elementos f
 > [1] BARBOSA, Simone D. J.; SILVA, Bruno S. da. *Interação Humano-Computador*. Rio de Janeiro: Elsevier / Campus, 2010.  
 > [2] CARROLL, John M. *Making Use: Scenario-Based Design of Human-Computer Interactions*. Cambridge: MIT Press, 2000.  
 > [3] ROSSON, Mary Beth; CARROLL, John M. *Usability Engineering: Scenario-Based Development of Human-Computer Interaction*. San Francisco: Morgan Kaufmann, 2002.  
+> [4] BARBOSA, Simone D. J. et al. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Autopublicação, 2021. ISBN: 978-65-00-19677-1.  
 
 ## 6. Histórico de Versões
 
@@ -314,6 +378,7 @@ O detalhamento narrativo do Cenário 08, estruturado segundo os sete elementos f
 | `1.6` | 06/10/2026 | Enriquecimento dos cenários com funcionalidades interativas ricas: CEN-04 (timeline de fases e alertas de retificação), CEN-05 (simulado interativo com feedback e gabarito) e CEN-08 (central de alertas inteligentes e LGPD) (Issue #14). | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
 | `1.7` | 09/10/2026 | Atendimento à OBS 5 da avaliação docente: consolidação da matriz em 8 cenários completos e fechados (exatamente 2 por integrante ativo da equipe), remoção dos cenários 09 e 10 incompletos e adequação de Referências Bibliográficas. | Daniel da Silva Batista | Leonardo da Silva Lopes Júnior |
 | `1.8` | 22/10/2026 | Remodelagem do Cenário 08 (CEN-08): substituição da central de alertas por e-mail pelo Calendário Pessoal de Concursos (gestão de múltiplos certames, linha do tempo, detecção de choque de datas, alertas de boleto e sincronização com Google Agenda), em atendimento ao feedback docente. | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
+| `1.9` | 30/11/2026 | Correção dos defeitos da inspeção da Etapa 8 (CE-05, CE-09 e CE-10): remodelagem do CEN-04 para a TAR-04 vigente, cenários por tipo e relação com as decisões de design. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
 

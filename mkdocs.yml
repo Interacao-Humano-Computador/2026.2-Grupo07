@@ -1,5 +1,5 @@
 site_name: IHC - PCI Concursos
-site_description: DocumentaÃ§Ã£o do projeto da disciplina de InteraÃ§Ã£o Humano-Computador (FGA-UnB) - AnÃ¡lise e Reprojeto do PCI Concursos
+site_description: Documentação do projeto da disciplina de Interação Humano-Computador (FGA-UnB) - Análise e Reprojeto do PCI Concursos
 site_author: Equipe Grupo 07 - IHC
 site_url: https://Interacao-Humano-Computador.github.io/2026.2-Grupo07/
 
@@ -18,7 +18,7 @@ theme:
     - search.highlight
     - content.code.copy
   
-  # ConfiguraÃ§Ã£o de Cores e Contraste (Modo Claro/Escuro)
+  # Configuração de Cores e Contraste (Modo Claro/Escuro)
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default

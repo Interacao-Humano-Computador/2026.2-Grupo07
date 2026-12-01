@@ -94,6 +94,88 @@ O **Perfil 3** engloba a equipe técnica e de negócios responsável pela **esta
 
 > **Nota de Delimitação do Escopo:** Em estrita observância às diretrizes da disciplina de Interação Humano-Computador e às orientações do docente, embora o ecossistema do PCI Concursos englobe os três perfis de usuários mapeados acima, o presente projeto concentrará seus esforços de **análise empírica, elicitação de requisitos, modelagem de personas, cenários e reprojeto de interface estritamente no Perfil 1 (Candidato / Concurseiro)**. Essa decisão metodológica justifica-se pelo fato de os candidatos constituírem a imensa maioria dos usuários ativos e os atores diretamente prejudicados pelas barreiras de usabilidade, acessibilidade e poluicão visual do portal.
 
+### 4.5 Revisão do Perfil 1 com Dados das Sessões com Usuários
+
+As seções anteriores partem de dados secundários (`DOC-02`). Esta seção revisa o Perfil 1 com o que foi registrado nas sessões da `TAR-04` conduzidas por Pedro Rocha Ferreira Lima: [entrevistas da Etapa 5](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha.md#5-avaliacao-com-usuarios-entrevistas-empiricas-tar-04-e-sb-02), [protótipo de papel](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-prototipo-papel.md#5-avaliacao-com-usuarios-sessoes-empiricas) e [alta fidelidade](../design-avaliacao-desenvolvimento/etapa-5/pedro-rocha-alta-fidelidade.md#5-avaliacao-empirica-com-usuarios-reais-sessoes-presenciais). Ela **não substitui** a entrevista `USR-02`, que não foi realizada: as sessões são posteriores à primeira versão do perfil e tinham como foco avaliar artefatos. As Figuras 1 e 2 trazem os trechos do livro que orientam a revisão:
+
+<div align="center">
+
+<p align="center"><b>Figura 1: Referência Bibliográfica — Perfil de Usuário e Proporção</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/pu-perfil-p178.png" alt="Trecho de Barbosa et al. (2021, p. 178) sobre coleta de dados, agrupamento e proporção de usuários por perfil" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 178).</p>
+
+</div>
+
+<div align="center">
+
+<p align="center"><b>Figura 2: Referência Bibliográfica — Usuários fora dos Perfis</b></p>
+
+<img src="../../assets/images/correcoes-etapa-8-pedro/pu-fora-dos-perfis-p179.png" alt="Trecho de Barbosa et al. (2021, p. 179) sobre usuários que não se encaixam nos perfis" style="max-width: 90%; width: auto; border: 1px solid #d0d7de; border-radius: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin: 12px auto; display: block;">
+
+<p align="center" style="font-size: 0.85em; margin-top: 0.4em;"><b>Fonte:</b> BARBOSA et al. (2021, p. 179).</p>
+
+</div>
+
+A Tabela 6 apresenta a distribuição das sessões entre os perfis:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 6: Distribuição das Sessões da TAR-04 entre os Perfis</b></p>
+
+| Grupo | Sessões | Proporção na amostra |
+| :--- | :---: | :---: |
+| Perfil 1 — Candidato / Concurseiro | 8 (2 entrevistas, 3 de papel e 3 de alta fidelidade) | 100% |
+| Perfil 2 — Publicador | 0 (fora do escopo, Seção 4.4) | 0% |
+| Perfil 3 — Administrador | 0 (fora do escopo, Seção 4.4) | 0% |
+| Sem encaixe em nenhum perfil | 0 | 0% |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+> **Limite da amostra:** os percentuais contam **sessões**, e não usuários do portal. Só foram convidadas pessoas do Perfil 1 e, pelas gravações, um estudante de Agronomia participou tanto da rodada de papel quanto da de alta fidelidade. Por isso, a Tabela 6 não estima a proporção real de cada perfil entre os usuários do PCI Concursos.
+
+A Tabela 7 complementa as características do Perfil 1:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 7: Complemento das Características do Perfil 1</b></p>
+
+| Característica | O que foi registrado | Origem | Prioridade para o projeto |
+| :--- | :--- | :--- | :--- |
+| **Outras tecnologias usadas** | Planilhas de Excel, agendas manuais e interesse em Google Agenda e Apple Calendar | Entrevistas da Etapa 5 (Seção 5.3) | **Alta** |
+| **Dispositivo** | Computador para planejar a grade; smartphone para o acompanhamento diário | Entrevistas da Etapa 5 (Seção 5.3) | **Alta** |
+| **Experiência com concursos** | Média ("concurseiro ativo") nas duas entrevistas; nas gravações do papel e da alta fidelidade, parte dos participantes cita o concurso para o qual estuda | Relatos das Etapas 5 a 7 | **Alta** |
+| **Experiência com o PCI Concursos e tempo de uso** | Não há registro em nenhuma das sessões | — | Média (a coletar) |
+| **Rotina de estudo** | Na Sessão 1 do papel, o participante citou ter livres a sexta e o sábado | Gravação do papel | **Alta** |
+| **Faixa etária** | 23 anos nas duas entrevistas e 22 anos no papel; não coletada na alta fidelidade | Relatos das Etapas 5 a 7 | Média |
+| **Curso / formação** | Estudantes universitários de áreas variadas | Relatos das Etapas 5 a 7 | Baixa |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+As características de prioridade **alta** são as que mudam decisões da `TAR-04` (grade, dispositivo e forma de vincular editais) e devem concentrar o esforço de novas coletas (BARBOSA et al., 2021, p. 178).
+
+A Tabela 8 separa o que o candidato quer alcançar das tarefas que executa para isso:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 8: Objetivos e Tarefas do Perfil 1</b></p>
+
+| Objetivo (fim) | Tarefas (meios) |
+| :--- | :--- |
+| Ser aprovado em um concurso compatível com a sua vida | Pesquisar editais, filtrar vagas por região e comparar certames |
+| Chegar preparado à prova | Baixar provas e gabaritos, resolver simulados e assistir a videoaulas |
+| Não perder oportunidades nem prazos | Acompanhar retificações e controlar inscrições e boletos |
+| Conciliar o estudo com o restante da rotina | Montar, ajustar e consultar o cronograma de estudo (`TAR-04`) |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
 ---
 
 ## 5. Método Sem Usuário: Análise Documental Individual
@@ -180,7 +262,7 @@ Seguindo o roteiro de exame sistemático de documentos prescrito por Barbosa e S
   * [Diário Oficial do Distrito Federal - DODF](https://dodf.df.gov.br/)
 * **Tarefas de IHC Vinculadas:** 
   * `TAR-03`: Explorar mapa interativo georreferenciado de oportunidades com cálculo de mobilidade (DF e RIDE);
-  * `TAR-04`: Acompanhar timeline interativa de fases do certame com simulador de prazos recursais e sincronização de calendário.
+  * `TAR-04`: Criar cronograma personalizado de estudo com distribuição de blocos de revisão e sincronização de lembretes *(remodelada em 25/10/2026; na data desta análise, a `TAR-04` era a timeline de fases do certame)*.
 * **Foco da Investigação:** Concentração geográfica de oportunidades públicas na macrorregião Centro-Oeste e dinâmica de publicação de retificações e alterações de prazos em diários oficiais.
 * **Pergunta de Pesquisa:** *Qual o grau de concentração de vagas públicas no Distrito Federal frente aos demais estados do Centro-Oeste e qual a frequência de retificações de cronograma enfrentadas pelos candidatos nas primeiras semanas após o edital?*
 
@@ -209,7 +291,7 @@ A análise seguiu o método sistemático de Barbosa e Silva (2010):
 
 #### 5.2.5 Embasamento para o Perfil de Usuário, Personas e IHC
 * **Sustentação da Persona PER-02:** Os dados comprovam a rotina de concurseiros recém-formados em Brasília, embasando **Lucas Ferreira Rocha (PER-02)** (24 anos, administrador, focado em vagas locais).
-* **Fundamentação dos Cenários CEN-03 e CEN-04:** Justifica a formulação de cenários voltados à filtragem sem ruído no DF (`CEN-03`) e ao acompanhamento ágil de erratas (`CEN-04`).
+* **Fundamentação dos Cenários CEN-03 e CEN-04:** Justifica a formulação de cenários voltados à filtragem sem ruído no DF (`CEN-03`) e, na sua primeira versão, ao acompanhamento ágil de erratas (`CEN-04`). Desde a remodelagem da `TAR-04`, o `CEN-04` trata do cronograma de estudo.
 * **Diretrizes de Usabilidade:** Demonstra a relevância de permitir a seleção direta por Unidade Federativa (DF) sem misturar cidades do interior da macrorregião, bem como a necessidade de sinalização visual clara e imediata de editais retificados (evitando que o usuário precise abrir e ler todo o corpo da notícia para identificar alterações em prazos cruciais).
 
 ---
@@ -383,6 +465,8 @@ Para que a avaliação e o subsequente reprojeto ofereçam valor ergonômico sub
    * **`TAR-07` — Plataforma Pedagógica com Modo Foco e Trilhas Didáticas em Videoaulas:** Player educacional responsivo com eliminação de sobreposição de anúncios (*Modo Foco*), trilhas sequenciais de estudo e download integrado de material esquemático em PDF;
    * **`TAR-09` — Módulo de Reserva de Vagas e Acessibilidade:** Filtragem dedicada e transparente para cotas e pessoas com deficiência (PcD).
 
+> **Nota de atualização (30/11/2026):** a `TAR-04` descrita acima e na Tabela 4 é a da versão de 06/10/2026. Desde 25/10/2026, a `TAR-04` vigente é **Criar cronograma personalizado de estudo** ([HTA](analise-de-tarefas/hta.md#42-tarefa-04-criar-cronograma-personalizado-de-estudo-com-distribuicao-de-blocos-de-revisao-e-sincronizacao-de-lembretes-tar-04)).
+
 A Tabela 4 a seguir sintetiza a evolução do escopo da equipe, evidenciando como a abordagem do Grupo 07 transcende tarefas operacionais rasas em favor de um ecossistema interativo robusto:
 
 <div align="center" markdown="1">
@@ -414,7 +498,7 @@ A Tabela 5 apresenta o registro de gravações de entrevistas com usuários reai
 | Entrevistador | Código do Entrevistado | Perfil Escolhido pelo Entrevistador | Tarefas Avaliadas | Data da Sessão | Duração | Link da Gravação |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
 | **Daniel da Silva Batista** | `USR-01` | Perfil 1: Concurseiro Ativo / Adulto e Maduro | **Tarefa 01:** Busca por palavra-chave / órgão<br>**Tarefa 02:** Download de prova e gabarito em PDF | 25/09/2026 | 06 min 19 s | [Vídeo da Entrevista (USR-01)](https://youtu.be/YkYvCZDidaY) |
-| **Pedro Rocha Ferreira Lima** | `USR-02` | Perfil 1: Estudante Universitário / Iniciante e Recém-formado | **Tarefa 03:** Filtragem por região Centro-Oeste / DF<br>**Tarefa 04:** Cronograma visual e timeline interativa de fases do certame | 27/09/2026 | N/A (Método Sem Usuário) | [Análise Documental DOC-02](#52-analise-documental-02-responsavel-pedro-rocha-ferreira-lima) |
+| **Pedro Rocha Ferreira Lima** | `USR-02` | Perfil 1: Estudante Universitário / Iniciante e Recém-formado | **Tarefa 03:** Filtragem por região Centro-Oeste / DF<br>**Tarefa 04:** Criação de cronograma personalizado de estudo | 27/09/2026 | N/A (Método Sem Usuário) | [Análise Documental DOC-02](#52-analise-documental-02-responsavel-pedro-rocha-ferreira-lima) |
 | **Arthur Sismene Carvalho** | `USR-03` | Perfil 1: Estudante Universitário / Iniciante | **Tarefa 05:** Simulado online interativo com feedback automático de gabarito<br>**Tarefa 06:** Busca de vagas de estágio no DF | 27/09/2026 | N/A (Método Sem Usuário) | *Vídeo não disponível* — ver [Análise Documental DOC-03](#53-analise-documental-03-responsavel-arthur-sismene-carvalho) |
 | **Leonardo da Silva Lopes Júnior** | `USR-04` | Perfil 1: Concurseiro Ativo / Adulto e Maduro | **Tarefa 07:** Videoaulas e dicas didáticas de disciplinas<br>**Tarefa 08:** Gerenciar Calendário Pessoal de Concursos | 28/09/2026 | N/A (Método Sem Usuário) | [Análise Documental DOC-04](#54-analise-documental-04-responsavel-leonardo-da-silva-lopes-junior) |
 
@@ -422,7 +506,7 @@ A Tabela 5 apresenta o registro de gravações de entrevistas com usuários reai
 
 </div>
 
-> **Nota Metodológica sobre USR-02:** Conforme preceitua Barbosa e Silva (2010), na ausência de sessão síncrona gravada para o perfil `USR-02`, a modelagem de Pedro Rocha Ferreira Lima fundamentou-se integralmente no método sem usuário através da **Análise Documental DOC-02** (dados abertos do PEP/MGI e do DODF), conferindo embasamento empírico secundário para a Persona PER-02 e os Cenários CEN-03 e CEN-04.
+> **Nota Metodológica sobre USR-02:** Conforme preceitua Barbosa e Silva (2010), na ausência de sessão síncrona gravada para o perfil `USR-02`, a modelagem de Pedro Rocha Ferreira Lima fundamentou-se integralmente no método sem usuário através da **Análise Documental DOC-02** (dados abertos do PEP/MGI e do DODF), conferindo embasamento empírico secundário para a Persona PER-02 e os Cenários CEN-03 e CEN-04. A ausência da entrevista é uma limitação do artefato; a [Seção 4.5](#45-revisao-do-perfil-1-com-dados-das-sessoes-com-usuarios) reúne o que as sessões posteriores permitiram revisar.
 
 > **Nota Metodológica sobre USR-03:** Pela mesma razão, a sessão síncrona gravada correspondente ao perfil `USR-03` não foi realizada e o respectivo vídeo não está disponível. A modelagem de Arthur Sismene Carvalho apoia-se integralmente no método sem usuário através da **Análise Documental DOC-03** (Censo da Educação Superior do INEP, Estatísticas de Estágio da ABRES e PNAD Contínua do IBGE), complementada pela inspeção direta da arquitetura de informação do portal, o que fundamenta a Persona PER-03 e os Cenários CEN-05 e CEN-06 em evidência documental secundária.
 
@@ -446,6 +530,7 @@ A Tabela 5 apresenta o registro de gravações de entrevistas com usuários reai
 > [12] IPEA. *Atlas do Estado Brasileiro*. Brasília: Instituto de Pesquisa Econômica Aplicada, 2024. Disponível em: <https://www.ipea.gov.br/atlasestado/>. Acesso em: 09 out. 2026.  
 > [13] NIELSEN, Jakob. *Usability Engineering*. San Francisco: Morgan Kaufmann, 1993.  
 > [14] SOMMERVILLE, Ian. *Engenharia de Software*. 9. ed. São Paulo: Pearson, 2011.  
+> [15] BARBOSA, Simone D. J. et al. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Autopublicação, 2021. ISBN: 978-65-00-19677-1.  
 
 ## 9. Histórico de Versões
 
@@ -464,6 +549,7 @@ A Tabela 5 apresenta o registro de gravações de entrevistas com usuários reai
 | `1.8` | 04/10/2026 | Inclusão de Foco da Investigação e Perguntas de Pesquisa em DOC-01 a DOC-04, substituição de listas de requisitos por embasamento empírico de IHC e atualização da matriz documental (Issue #13). | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
 | `1.9` | 06/10/2026 | Inclusão da Seção 6 formal de Delimitação e Enriquecimento do Escopo Funcional de IHC em 3 camadas ergonômicas, superando tarefas rasas com simulados online interativos, timeline visual e alertas inteligentes (Issue #14). | Leonardo da Silva Lopes Júnior | Daniel da Silva Batista |
 | `2.0` | 09/10/2026 | Atendimento à OBS 8 da avaliação docente: caracterização aprofundada dos três perfis com papéis distintos no sistema (subseções 4.1 a 4.4), consolidação dos registros dos 4 membros ativos (DOC-01 a DOC-04 e USR-01 a USR-04) e adequação das Referências Bibliográficas em conformidade com a ABNT. | Daniel da Silva Batista | Pedro Rocha Ferreira Lima |
+| `2.1` | 30/11/2026 | Correção dos defeitos da inspeção da Etapa 8 (PU-03, PU-06, PU-07, PU-10, PU-11, PU-12 e PU-14): inclusão da Seção 4.5 e alinhamento das menções à TAR-04 vigente. | Pedro Rocha Ferreira Lima | — |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Daniel da Silva Batista (2026).</p>
 
