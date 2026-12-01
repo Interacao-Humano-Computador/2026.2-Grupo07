@@ -317,3 +317,90 @@ A Tabela 12 apresenta a inspeção da sessão com usuário com a [Lista de Verif
 | :---: | :--- | :---: | :--- |
 | **TU-11** | Conversa inicial para deixar o participante à vontade | **Não** | A Seção 5.1 registra o esclarecimento do objetivo, o TCLE e a explicação de que se avalia a interface, mas não uma conversa inicial. Dos 4 min 15 s da sessão, 3 min 40 s foram de tarefas (Tabela 7). Severidade: **Baixa**. |
 | **TU-12** | Questionário inicial (pré-teste) | **Incompleto** | A Tabela 5 traz ocupação (estudante de Direito) e dispositivo habitual (computador), mas a idade está "não informada" e a rotina com concursos foi deduzida da matéria que ele escolheu no protótipo. Não há registro de perguntas sobre experiência com tecnologia, embora o Bloco 2 do planejamento previsse a entrevista pré-teste. Severidade: **Baixa**. |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+### 4.11 Síntese da Inspeção
+
+> **Nota:** a consolidação quantitativa das respostas (Tabela 13) está pendente de preenchimento a partir das Seções 4.1 a 4.10.
+
+A Tabela 13 consolida o resultado da inspeção dos artefatos de Arthur Sismene Carvalho:
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 13: Síntese das Respostas</b></p>
+
+| Artefato | Sim | Incompleto | Não | Não se aplica |
+| :--- | :---: | :---: | :---: | :---: |
+| Perfil do Usuário |  |  |  |  |
+| Persona PER-03 |  |  |  |  |
+| Cenários CEN-05 e CEN-06 |  |  |  |  |
+| HTA da TAR-05 e da TAR-06 |  |  |  |  |
+| CTT da TAR-05 e da TAR-06 |  |  |  |  |
+| Storyboard SB-03 |  |  |  |  |
+| Relato do Protótipo de Papel |  |  |  |  |
+| Relato do Protótipo de Alta Fidelidade |  |  |  |  |
+| Teste-Piloto |  |  |  |  |
+| Teste de Usabilidade |  |  |  |  |
+| **Total** |  |  |  |  |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+A severidade de cada defeito segue a escala de três níveis usada nos planejamentos de relato do grupo: **Alta** (compromete a validade do artefato), **Média** (o artefato continua válido, mas a falha se propaga para outros artefatos) e **Baixa** (ajuste de forma). Ela é indicada na observação de cada item com resposta "Não" ou "Incompleto".
+
+## 5. Correção
+
+> **Nota:** a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na [Seção 4](#4-inspecao), na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.
+
+O autor corrige os itens com resposta "Não" ou "Incompleto" e registra, para cada um, o link da correção (commit ou pull request) na Tabela 14.
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 14: Correção dos Defeitos</b></p>
+
+| Defeito | Responsável | Correção (link) | Situação |
+| :---: | :--- | :--- | :---: |
+| Itens com resposta Não ou Incompleto | Arthur Sismene Carvalho | — | Pendente |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+## 6. Acompanhamento
+
+> **Nota:** a correção e o acompanhamento serão feitos após a entrega da Etapa 8. Até lá, os defeitos ficam registrados na [Seção 4](#4-inspecao), na observação de cada item com resposta "Não" ou "Incompleto", junto com a sua severidade.
+
+O inspetor confere se cada correção resolveu o defeito correspondente. Defeitos de severidade Alta exigem nova inspeção do item; os demais podem ser aceitos pela conferência do inspetor. A decisão final é registrada na Tabela 15.
+
+<div align="center" markdown="1">
+
+<p align="center"><b>Tabela 15: Acompanhamento</b></p>
+
+| Defeito | Conferido por | Data | Resultado |
+| :---: | :--- | :---: | :---: |
+| Itens com resposta Não ou Incompleto | Pedro Rocha Ferreira Lima | — | Pendente |
+
+<p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Pedro Rocha Ferreira Lima (2026).</p>
+
+</div>
+
+## 7. Referências Bibliográficas
+
+> [1] BARBOSA, Simone D. J.; SILVA, Bruno S. da; SILVEIRA, Milene S.; GASPARINI, Isabela; DARIN, Ticianne; BARBOSA, Gabriel D. J. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Autopublicação, 2021. ISBN: 978-65-00-19677-1.  
+> [2] FAGAN, Michael E. Design and code inspections to reduce errors in program development. *IBM Systems Journal*, v. 15, n. 3, p. 182-211, 1976.  
+> [3] SALES, André Barros de. *Plano de ensino FIHC 022026 – Turma 01*. Brasília: FCTE/UnB, 2026.
+
+## 8. Histórico de Versões
+
+<div align="center" markdown="1">
+
+| Versão | Data | Descrição | Autor(es) | Revisor(es) |
+| :---: | :---: | :--- | :---: | :---: |
+| `1.0` | 22/11/2026 | Planejamento, preparação e inspeção dos 10 artefatos de Arthur Sismene Carvalho (Seções 4.1 a 4.10) com as listas de verificação da Etapa 8, com registro dos defeitos na observação de cada item. | Pedro Rocha Ferreira Lima | — |
+| `1.1` | 30/11/2026 | Fechamento da estrutura da ficha conforme o padrão do grupo: Síntese da Inspeção (Seção 4.11), Correção (Seção 5), Acompanhamento (Seção 6), Referências e Histórico de Versões. | Arthur Sismene Carvalho | — |
+
+</div>

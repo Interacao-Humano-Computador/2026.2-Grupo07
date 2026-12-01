@@ -507,15 +507,7 @@ A Tabela 11 apresenta o cronograma de reprojeto:
 
 ---
 
-## 7. Agradecimentos e Declaração de Uso de Inteligência Artificial Generativa
-
-O protótipo de alta fidelidade foi construído na plataforma **Lovable**, cujo agente gera o código da aplicação a partir de instruções em linguagem natural. A especificação funcional, o recorte de escopo, as decisões de projeto registradas na Tabela 2, a autoinspeção da Tabela 3 e a condução das sessões são de autoria do integrante responsável. A redação e a diagramação desta página contaram com o apoio do assistente **Claude (Anthropic)**, que também intermediou as instruções enviadas ao agente da plataforma. O uso está declarado conforme a política de uso de IA generativa adotada pelo grupo.
-
-Agradece-se aos participantes das sessões, que cederam seu tempo voluntariamente, e aos colegas de grupo pelo apoio na logística das gravações.
-
----
-
-## 8. Referências Bibliográficas
+## 7. Referências Bibliográficas
 
 > [1] BARBOSA, Simone Diniz Junqueira et al. *Interação Humano-Computador e Experiência do Usuário*. 1. ed. Rio de Janeiro: Autopublicação, 2021. ISBN: 978-65-00-19677-1.
 > [2] BRASIL. Conselho Nacional de Saúde. *Resolução nº 466, de 12 de dezembro de 2012*. Brasília, DF: Diário Oficial da União, 2013.
@@ -528,16 +520,17 @@ Agradece-se aos participantes das sessões, que cederam seu tempo voluntariament
 
 ---
 
-## 9. Histórico de Versões
+## 8. Histórico de Versões
 
 <div align="center" markdown="1">
 
-| Versão | Data | Descrição | Autor(es) | Revisor(es) |
-| :---: | :---: | :--- | :---: | :---: |
-| `1.0` | 15/11/2026 | Criação da página: escopo individual, apresentação do protótipo de alta fidelidade, rastreio dos achados do protótipo de papel, autoinspeção analítica e estrutura do relato dos resultados. | Arthur Sismene Carvalho | _(a preencher)_ |
-| `1.1` | 15/11/2026 | Padronização visual conforme a entrega do Daniel (contribuição centralizada, tabelas e figuras em `<div align="center">` com modais de zoom, referências em blockquote); organização das imagens no subfolder `prototipo-alta-fidelidade/`. Campos empíricos reservados. | Arthur Sismene Carvalho | _(a preencher)_ |
-| `1.2` | 15/11/2026 | Inclusão da Figura 5 (questão do gabarito expandida, com alternativa correta, questão em branco e comentário) com modal de zoom; integração da página ao site (entrada no `nav` e publicação em `docs/`). | Arthur Sismene Carvalho | _(a preencher)_ |
-| `1.3` | 15/11/2026 | Preenchimento do teste-piloto e da Sessão 1 (participante estudante de Direito); **redução da avaliação empírica a um participante**; consolidação da Seção 6 (resultados confrontados com os objetivos, `OPO-AF02`/`VAL-AF01` e cronograma de reprojeto). | Arthur Sismene Carvalho | _(a preencher)_ |
+| Versão | Data | Descrição | Autor(es) |
+| :---: | :---: | :--- | :---: |
+| `1.0` | 15/11/2026 | Criação da página: escopo individual, apresentação do protótipo de alta fidelidade, rastreio dos achados do protótipo de papel, autoinspeção analítica e estrutura do relato dos resultados. | Arthur Sismene Carvalho |
+| `1.1` | 15/11/2026 | Padronização visual conforme a entrega do Daniel (contribuição centralizada, tabelas e figuras em `<div align="center">` com modais de zoom, referências em blockquote); organização das imagens no subfolder `prototipo-alta-fidelidade/`. Campos empíricos reservados. | Arthur Sismene Carvalho |
+| `1.2` | 15/11/2026 | Inclusão da Figura 5 (questão do gabarito expandida, com alternativa correta, questão em branco e comentário) com modal de zoom; integração da página ao site (entrada no `nav` e publicação em `docs/`). | Arthur Sismene Carvalho |
+| `1.3` | 15/11/2026 | Preenchimento do teste-piloto e da Sessão 1 (participante estudante de Direito); **redução da avaliação empírica a um participante**; consolidação da Seção 6 (resultados confrontados com os objetivos, `OPO-AF02`/`VAL-AF01` e cronograma de reprojeto). | Arthur Sismene Carvalho |
+| `1.4` | 30/11/2026 | Padronização conforme o padrão do grupo: remoção da seção de agradecimentos/declaração de IA (mantida na Tabela de Contribuição) e da coluna de revisor do histórico. | Arthur Sismene Carvalho |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 
