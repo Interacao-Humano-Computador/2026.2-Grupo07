@@ -464,9 +464,10 @@ A Tabela 13 apresenta o histórico de versões da página:
 
 <p align="center"><b>Tabela 13: Histórico de Versões da Página</b></p>
 
-| Versão | Data | Descrição | Autor(es) | Revisor(es) |
-| :--- | :--- | :--- | :--- | :--- |
-| `1.0` | 08/11/2026 | Criação da página: lista de 20 itens em dois blocos, verificação dos três artefatos do Grupo 05 e síntese dos resultados | Arthur Sismene Carvalho | _(a preencher)_ |
+| Versão | Data | Descrição | Autor(es) |
+| :--- | :--- | :--- | :--- |
+| `1.0` | 08/11/2026 | Criação da página: lista de 20 itens em dois blocos, verificação dos três artefatos do Grupo 05 e síntese dos resultados | Arthur Sismene Carvalho |
+| `1.1` | 30/11/2026 | Padronização do histórico conforme o padrão do grupo: remoção da coluna de revisor. | Arthur Sismene Carvalho |
 
 <p align="center" style="font-size: 0.85em; margin-top: -0.6em;"><b>Fonte:</b> Arthur Sismene Carvalho (2026).</p>
 
